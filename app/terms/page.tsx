@@ -17,7 +17,7 @@ export default function TermsPage() {
         <h1 className="mt-5 font-display text-4xl sm:text-5xl leading-tight tracking-tight text-ink">
           Terms of Service and Compliance
         </h1>
-        <p className="mt-4 text-sm text-muted">Effective date: 5th July 2026 · Updated: 17th November 2026</p>
+        <p className="mt-4 text-sm text-muted">Effective date: 5th July 2026 · Updated: 26th November 2026</p>
 
         <div className="mt-10 flex flex-col gap-10 text-base leading-7 text-muted">
           <section className="bg-sand/40 border border-line rounded-xl p-6">
@@ -74,10 +74,10 @@ export default function TermsPage() {
           <section>
             <h2 className="font-display text-2xl text-ink">3. Local SEO Promise</h2>
             <p className="mt-3">
-              Maps Rank costs $750 per month. The service covers Google Maps, local search and basic AI visibility. Regicore will work to place the Client in the top 3 on Google Maps for one agreed keyword and location within 90 days. The keyword and location will be agreed in the proposal or order form before work starts.
+              Maps Rank costs $750 per month and includes one specific keyword per location, agreed in the proposal or order form before work starts. Additional keywords cost extra. The service covers local search and basic AI visibility. Regicore will work to make the Client visible in Google Search within 90 days for the agreed keyword and location.
             </p>
             <p className="mt-3">
-              If the top 3 target is missed after 90 days, Regicore will continue the agreed SEO work free for up to 40 additional days.
+              If the Client is not on the first page of Google Search for the agreed keyword and location after 90 days, Regicore will continue the agreed SEO work free for up to 30 additional days, stopping if the first page is reached sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Regicore will also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.
             </p>
             <p className="mt-3">This promise applies only when all of the following conditions are satisfied:</p>
             <ol className="mt-3 list-decimal list-inside space-y-2 pl-2">
@@ -89,7 +89,7 @@ export default function TermsPage() {
               <li>The Client pays all fees due for the initial ninety day service period and all approved outside expenses.</li>
             </ol>
             <p className="mt-3">
-              During the additional period, Regicore will waive the SEO service fee for the agreed work for up to 40 days. Previous payments are not refunded. Advertising, software, listing, telecommunications and other third party charges are not included.
+              During the additional period, Regicore will waive the SEO service fee for the agreed work for up to 30 days. Previous payments are not refunded. Advertising, software, listing, telecommunications and other third party charges are not included.
             </p>
             <p className="mt-3">
               Regicore accepts one business per niche in each city for one keyword under Maps Rank. Search engines control their own rankings, algorithms, suspensions, and displayed results. Regicore does not claim to control any search engine or to have a special relationship with one. Regicore does not promise that a ranking will remain unchanged after it is achieved.

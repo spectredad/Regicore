@@ -60,17 +60,14 @@ export default function Pricing() {
               <div className="mb-6">
                 <div className="flex flex-wrap items-baseline justify-between gap-3 mb-2">
                   <h3 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-ink">
-                    Top 3 on Google Maps in 90 Days
+                    Visibility within 90 days
                   </h3>
                   <span className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
                     $750 <span className="text-xs font-mono text-muted uppercase font-normal">/ MONTH</span>
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed text-muted mb-3">
-                  Get your business into the top 3 on Google Maps for an agreed keyword and location within 90 days.
-                </p>
-                <p className="text-sm leading-relaxed text-muted">
-                  If we miss the target, we’ll continue the agreed SEO work free for up to 40 additional days.
+                  We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.
                 </p>
               </div>
 

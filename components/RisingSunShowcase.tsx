@@ -9,7 +9,7 @@ export default function RisingSunShowcase() {
               Rising Sun Clocks &amp; Gifts
             </h2>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">
-              Regicore ranked Rising Sun in the top 3 on Google Maps for “clocks in Bangalore” for over 7 months.
+              Regicore reports that Rising Sun ranked in the top 3 on Google Maps for “clocks in Bangalore” for over 7 months.
             </p>
             <div className="mt-7 grid grid-cols-2 gap-5 border-y border-line py-6">
               <div>

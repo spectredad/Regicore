@@ -13,7 +13,7 @@ export const services = [
   { icon: "03", title: "AI Voice Callers", desc: "Every call is answered, qualified, and booked around the clock, including the late call from a family that just lost someone." },
   { icon: "04", title: "Booking and Conversion Systems", desc: "Website visitors become booked consults. Pages are built around how people actually decide to hire a trust attorney." },
   { icon: "05", title: "Custom CRM", desc: "Every case is tracked from intake through administration to closing so nothing falls between paralegal and partner." },
-  { icon: "06", title: "SEO ranking", desc: "Get listed in top 3 in Google Maps within 90 days guaranteed. All AI chatbots list you when people ask about law firms in your area." },
+  { icon: "06", title: "SEO ranking", desc: "Improve local search visibility for an agreed keyword and location." },
 ];
 
 export const agents = [
@@ -102,7 +102,7 @@ export const plans = [
       "Measurable results inside 30 days",
       "One AI workflow or agent",
       "One core integration",
-      "SEO ranking guaranteed in top 3 Google Maps in 90 days",
+      "Local search visibility for an agreed keyword and location",
       "Ongoing tuning and monthly performance review",
       "Your data stays yours"
     ],
@@ -121,7 +121,7 @@ export const plans = [
       "Up to three connected workflows or agents",
       "Voice, email, and operations layers as needed",
       "Up to two core integrations",
-      "SEO ranking guaranteed in top 3 Google Maps in 90 days",
+      "Local search visibility for an agreed keyword and location",
       "Continuous optimization plus monthly strategy call",
       "Your data stays yours"
     ],
@@ -139,7 +139,7 @@ export const plans = [
       "Measurable results inside 30 days",
       "Multi team or multi workflow rollout",
       "Priority support and faster delivery",
-      "SEO ranking guaranteed in top 3 Google Maps in 90 days",
+      "Local search visibility for an agreed keyword and location",
       "Shared planning rhythm",
       "Custom integrations and quarterly roadmap reviews",
       "Your data stays yours"

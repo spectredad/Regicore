@@ -63,6 +63,7 @@ export default function Home() {
           Meet the SEO behind Regicore <span aria-hidden="true">→</span>
         </a>
       </div>
+      <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="font-display text-3xl font-medium">About the founder</h2><p className="mt-4 text-muted">Varun has e-commerce experience and spent one year in Meta ads before moving into local SEO and AI solutions for businesses.</p></section>
       <FAQ />
       <CTABanner />
       <Footer tagline="Give them a time" taglineAccent="while you’ve got them on the phone." />

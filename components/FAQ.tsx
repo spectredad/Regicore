@@ -22,7 +22,7 @@ const faqList: FAQItem[] = [
   },
   {
     q: "How soon will I see results?",
-    a: "The AI starts booking within days of going live. With Maps Rank, we aim for the top 3 on Google Maps within 90 days for an agreed keyword and location. If we miss it after 90 days, we continue the agreed SEO work free for up to 40 additional days. Allow 60 to 120 days for AI mentions.",
+    a: "We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.",
   },
   {
     q: "What does the AI say to callers?",

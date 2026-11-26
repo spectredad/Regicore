@@ -56,7 +56,7 @@ const steps = [
         <path d="M76 18L86 24L77 30" />
       </svg>
     ),
-    body: "The answering system starts booking consultations in the first days. Map rankings move over 60 to 90 days. AI mentions follow over 60 to 120. One monthly report shows calls answered, consultations booked, and cases signed.",
+    body: "We report on calls, consultations and search visibility as the work progresses.",
   },
 ];
 

@@ -22,7 +22,7 @@ const faqList: FAQItem[] = [
   },
   {
     q: "How fast will I see results?",
-    a: "Two timelines. The answering system starts booking consultations within days of going live. Map rankings move over 60 to 90 days, and AI mentions follow over 60 to 120. Your first report shows calls answered and consultations booked while the ranking work builds.",
+    a: "We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.",
   },
   {
     q: "Is the AI compliant with my bar rules?",
