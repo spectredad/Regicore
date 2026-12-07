@@ -9,7 +9,6 @@ import IntakeSystem from "@/components/IntakeSystem";
 import Pricing from "@/components/Pricing";
 import RisingSunShowcase from "@/components/RisingSunShowcase";
 import WhatWeDo from "@/components/WhatWeDo";
-import ROICalculator from "@/components/ROICalculator";
 import FAQ from "@/components/FAQ";
 import CTABanner from "@/components/CTABanner";
 import Footer from "@/components/Footer";
@@ -54,7 +53,6 @@ export default function Home() {
       <RisingSunShowcase />
       <Pricing />
       <WhatWeDo />
-      <ROICalculator />
       <div className="px-5 py-12 sm:py-16 text-center">
         <a
           href="/hardest-working-seo-expert-bangalore"
