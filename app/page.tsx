@@ -13,7 +13,7 @@ import FAQ from "@/components/FAQ";
 import CTABanner from "@/components/CTABanner";
 import Footer from "@/components/Footer";
 
-const title = "Local SEO & AI Receptionist for Local Businesses | Regicore";
+const title = "Best Local and AI SEO Company in the World | Regicore";
 const description =
   "Get found on Google Maps and in AI answers. Regicore’s AI receptionist answers calls and books appointments day and night. Start with a free market check.";
 
