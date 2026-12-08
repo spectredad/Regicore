@@ -19,8 +19,8 @@ const afterMetrics = [
 ];
 
 const comparisonImages = {
-  before: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/BEfore-BSIvpPlit17qgpO9EQJm6SeDzwj1pj.avif",
-  after: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/After.-TrmIyJhPws7LglZl0T5eGdquB2aSOI.avif",
+  before: "/before-maps-rank.avif",
+  after: "/after-maps-rank.avif",
 };
 
 export default function Difference() {
