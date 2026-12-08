@@ -24,7 +24,7 @@ export default function StartHere({ law = false }: { law?: boolean }) {
     e.preventDefault();
     setStatus("loading");
     try {
-      const response = await fetch("https://regicore-lead-handler.carbonfinter44.workers.dev/", {
+      const response = await fetch("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

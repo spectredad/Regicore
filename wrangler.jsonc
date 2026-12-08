@@ -13,5 +13,12 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "regicore"
     }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "regicore-leads",
+      "database_id": "a83ee92e-7fa7-4393-aafb-5ae7a466441a"
+    }
   ]
 }

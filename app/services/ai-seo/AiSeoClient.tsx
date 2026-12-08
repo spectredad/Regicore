@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const LEAD_ENDPOINT = "https://regicore-lead-handler.carbonfinter44.workers.dev/";
+const LEAD_ENDPOINT = "/api/leads";
 
 const AI_NAMES = ["ChatGPT", "Gemini", "Google", "Perplexity", "Claude", "Copilot"];
 const ASK_EXAMPLES = [
