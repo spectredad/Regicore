@@ -9,10 +9,20 @@ interface D1DatabaseLike {
   prepare(query: string): D1PreparedStatementLike;
 }
 
+interface RateLimitLike {
+  limit(options: { key: string }): Promise<{ success: boolean }>;
+}
+
 interface LeadsEnv {
   DB?: D1DatabaseLike;
+  LEAD_RATE_LIMITER?: RateLimitLike;
   DISCORD_WEBHOOK_URL?: string;
 }
+
+const ALLOWED_ORIGINS = new Set([
+  "https://www.regicore.com",
+  "https://regicore.com",
+]);
 
 const MAX_BODY_BYTES = 8192;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -71,6 +81,14 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const origin = request.headers.get("Origin");
+  if (origin) {
+    const requestOrigin = new URL(request.url).origin;
+    if (origin !== requestOrigin && !ALLOWED_ORIGINS.has(origin)) {
+      return json({ message: "Origin not allowed" }, 403);
+    }
+  }
+
   if (!request.headers.get("Content-Type")?.toLowerCase().startsWith("application/json")) {
     return json({ message: "Invalid content type" }, 415);
   }
@@ -112,6 +130,17 @@ export async function POST(request: Request) {
   try {
     const { env, ctx } = await getCloudflareContext({ async: true });
     const leadsEnv = env as unknown as LeadsEnv;
+
+    if (leadsEnv.LEAD_RATE_LIMITER) {
+      const ip =
+        request.headers.get("CF-Connecting-IP") ||
+        request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+        "unknown";
+      const { success } = await leadsEnv.LEAD_RATE_LIMITER.limit({ key: ip });
+      if (!success) {
+        return json({ message: "Please try again later" }, 429);
+      }
+    }
 
     if (!leadsEnv.DB) {
       console.error("D1 binding DB is not configured.");
