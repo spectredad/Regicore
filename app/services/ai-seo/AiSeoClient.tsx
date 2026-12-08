@@ -75,7 +75,7 @@ const STEPS: StepDef[] = [
   { id: "customers", q: "Where are your customers?", line: { label: "City or area" } },
   { id: "website", q: "Your website?", line: { label: "Website", inputmode: "url", autocomplete: "url" } },
   { id: "blocker", q: "Who does ChatGPT name now?", hint: 'A competitor\'s name, or "no idea". Both are fine.', line: { label: "Competitor" } },
-  { id: "fee", knockout: "No", options: ["Yes", "No"], q: "AI SEO is $750 a month, month to month. Does that work for you?" },
+  { id: "fee", knockout: "No", options: ["Yes", "No"], q: "AI SEO is $1,100 a month, month to month. Does that work for you?" },
   {
     id: "contact",
     q: "Where do we send your check?",
@@ -103,8 +103,6 @@ export default function AiSeoClient() {
   const [answerVisible, setAnswerVisible] = useState(true);
   const [shownMonth, setShownMonth] = useState<MonthKey>(1);
   const [counts, setCounts] = useState({ named: 3, clicks: 41, leads: 6 });
-  const [priceText, setPriceText] = useState("2,500");
-  const [priceDone, setPriceDone] = useState(false);
   const [askValue, setAskValue] = useState("");
   const [askPlaceholder, setAskPlaceholder] = useState(ASK_EXAMPLES[0]);
 
@@ -120,7 +118,6 @@ export default function AiSeoClient() {
   const resultsRef = useRef<HTMLElement>(null);
   const howRef = useRef<HTMLElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
-  const amountRef = useRef<HTMLSpanElement>(null);
   const askInputRef = useRef<HTMLInputElement>(null);
   const autoCycleRef = useRef(true);
   const monthRef = useRef<MonthKey>(1);
@@ -294,45 +291,7 @@ export default function AiSeoClient() {
     };
   }, []);
 
-  // 6. Price countdown ($2,500 -> $750)
-  useEffect(() => {
-    const amt = amountRef.current;
-    if (!amt) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let counted = false;
-    let timer = 0;
-    const io = new IntersectionObserver(
-      (entries) => {
-        if (!entries[0].isIntersecting || counted) return;
-        counted = true;
-        io.disconnect();
-        const fin = () => {
-          setPriceText("750");
-          setPriceDone(true);
-        };
-        if (reduce) return fin();
-        timer = window.setTimeout(() => {
-          const t0 = performance.now();
-          const step = (t: number) => {
-            const p = Math.min((t - t0) / 1400, 1);
-            const v = Math.round((2500 - 1750 * (1 - Math.pow(1 - p, 3))) / 10) * 10;
-            setPriceText(v.toLocaleString("en-US"));
-            if (p < 1) requestAnimationFrame(step);
-            else fin();
-          };
-          requestAnimationFrame(step);
-        }, 500);
-      },
-      { threshold: 0.5 }
-    );
-    io.observe(amt);
-    return () => {
-      io.disconnect();
-      window.clearTimeout(timer);
-    };
-  }, []);
-
-  // 7. Closing box animated placeholder
+  // 6. Closing box animated placeholder
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let ei = 0;
@@ -1000,42 +959,18 @@ export default function AiSeoClient() {
           </div>
         </section>
 
-        {/* FOUNDER */}
-        <section className="pad founder" id="varun">
-          <div className="wrap">
-            <h2 className="rv">
-              hey, it&apos;s <span className="face" aria-hidden="true" /> Varun :)
-            </h2>
-            <div className="story rv">
-              <p>
-                I run <b>Regicore</b> in Bangalore. Local SEO, AI visibility, and AI intake for local businesses. Before this I worked in
-                e-commerce and Meta ads.
-              </p>
-              <p>
-                Your customers used to scroll ten blue links. Now they ask ChatGPT and Google who to call, and they call whoever gets named.
-              </p>
-              <p>
-                We don&apos;t sell AI hype. We publish clear factual pages, fix your listings and schema, and check what the AIs actually
-                say about you every month.
-              </p>
-              <p className="last">Regicore gets your business named in the answer.</p>
-            </div>
-          </div>
-        </section>
-
         {/* PRICE */}
         <section className="pad" id="price">
           <div className="wrap">
             <div className="pricegrid">
               <div className="rv">
-                <p className="was" hidden={priceDone}>Our full done-for-you systems start at</p>
-                <div className="launch" hidden={!priceDone}>
+                <div className="launch">
                   <span className="tag">AI SEO on its own</span>
                   <s>$2,500 a month</s>
                 </div>
-                <div className="amount" aria-live="off">
-                  <sup>$</sup>
-                  <span ref={amountRef}>{priceText}</span>
+                <div className="amount">
+                  <span className="currency">$</span>
+                  <span>1,100</span>
                 </div>
                 <p className="per">a month</p>
                 <p className="terms">
@@ -1057,20 +992,6 @@ export default function AiSeoClient() {
                 <li><span className="ico"><Icon id="i-refresh" /></span>Re-check all 50 questions<span className="mono">Every month</span></li>
                 <li><span className="ico"><Icon id="i-eye" /></span>Watch your rivals<span className="mono">Every week</span></li>
               </ul>
-            </div>
-            <div className="guar">
-              <div className="rv">
-                <h3>One business per niche, per city</h3>
-                <p>We don&apos;t take your direct local competitor while working with you.</p>
-              </div>
-              <div className="rv">
-                <h3>Clear scope before we start</h3>
-                <p>Every deliverable, page target, and reporting date is agreed up front.</p>
-              </div>
-              <div className="rv">
-                <h3>What we don&apos;t promise</h3>
-                <p>Nobody controls what an AI says. Anyone who guarantees a mention is lying. We promise the work, on schedule.</p>
-              </div>
             </div>
           </div>
         </section>

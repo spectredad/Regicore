@@ -12,7 +12,7 @@ const sourceSerif = Source_Serif_4({
 
 const title = "Get Your Business Recommended by ChatGPT | Regicore";
 const description =
-  "When your customers ask ChatGPT, Gemini or Google's AI who to call, Regicore does the work to make the answer you. $750 a month. Free AI check first.";
+  "When your customers ask ChatGPT, Gemini or Google's AI who to call, Regicore does the work to make the answer you. $1,100 a month. Free AI check first.";
 
 export const metadata: Metadata = {
   title,
