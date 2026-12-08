@@ -39,7 +39,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <section aria-label="Working with" className="border-t border-line-low bg-paper px-5 py-8 sm:py-10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 sm:flex-row sm:gap-12">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-4 sm:flex-row sm:gap-10">
           <p className="text-sm text-muted">Working with...</p>
           <a href="#rising-sun-heading" aria-label="Read the Rising Sun Clocks and Gifts result" className="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal">
             <Image src="/rising-sun-logo.jpg" alt="Rising Sun Clocks and Gifts" width={177} height={70} className="h-auto w-36 mix-blend-multiply sm:w-40" />
@@ -61,7 +61,6 @@ export default function Home() {
           Meet the SEO behind Regicore <span aria-hidden="true">→</span>
         </a>
       </div>
-      <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="font-display text-3xl font-medium">About the founder</h2><p className="mt-4 text-muted">Varun has e-commerce experience and spent one year in Meta ads before moving into local SEO and AI solutions for businesses.</p></section>
       <FAQ />
       <CTABanner />
       <Footer tagline="Give them a time" taglineAccent="while you’ve got them on the phone." />

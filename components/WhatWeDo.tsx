@@ -1,17 +1,5 @@
 const services = [
   {
-    name: "Google Ads",
-    description: "Show up when someone searches Google for the service you sell. Track which searches turn into calls and enquiries.",
-  },
-  {
-    name: "Meta Ads",
-    description: "Run ads on Facebook and Instagram for people in the areas you serve.",
-  },
-  {
-    name: "SEO",
-    description: "Make the pages about your services easier to find in Google Search.",
-  },
-  {
     name: "AI Automation",
     description: "Connect your forms, calendar and CRM so new enquiries get a follow-up and your team has the details.",
   },
@@ -35,7 +23,7 @@ export default function WhatWeDo() {
         >
           What we do
         </h2>
-        <div className="grid grid-cols-2 items-start gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">
+        <div className="mx-auto grid max-w-2xl grid-cols-1 items-start gap-3 sm:grid-cols-2 sm:gap-4">
           {services.map(({ name, description }) => (
             <details key={name} name="homepage-services" className="group rounded-2xl border border-line-low bg-surface-elevated">
               <summary className="cursor-pointer list-none rounded-2xl px-4 py-5 transition-colors hover:text-teal sm:px-5 sm:py-6 [&::-webkit-details-marker]:hidden">

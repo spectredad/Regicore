@@ -29,14 +29,14 @@ export default function Pricing() {
         {/* Section Headline */}
         <div className="reveal text-center mb-4">
           <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-[-0.035em] text-ink leading-[1.08]">
-            Google Maps or the full system?
+            Get found on Google Maps.
           </h2>
         </div>
 
         {/* Intro line */}
         <div className="reveal text-center mb-8 sm:mb-10 max-w-2xl mx-auto">
           <p className="text-base sm:text-lg text-muted leading-relaxed">
-            If you need more people to find you, start with Maps Rank. If you need the phone answered and appointments booked too, get the Full System.
+            If you need more local customers to find you, start with Maps Rank.
           </p>
         </div>
 
@@ -52,8 +52,8 @@ export default function Pricing() {
 
 
 
-        {/* Two Side-by-Side Pricing Cards */}
-        <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        {/* Centered Pricing Card */}
+        <div className="reveal mx-auto max-w-2xl">
 
           {/* LEFT CARD — Maps Rank */}
           <div className="rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-7 lg:p-9 shadow-[0_4px_30px_rgba(15,23,42,0.04)] flex flex-col justify-between h-full">
@@ -86,65 +86,6 @@ export default function Pricing() {
                 <div className="py-3.5 flex items-center justify-between gap-3">
                   <span className="text-muted">Exclusivity</span>
                   <span className="font-medium text-ink text-right">One business per niche in each city</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Bottom Action */}
-            <div className="mt-8 pt-2">
-              <a
-                href="/start"
-                className="flex items-center justify-center gap-2 w-full rounded-xl bg-ink text-paper font-sans text-sm font-semibold uppercase tracking-wider py-4 px-6 shadow hover:bg-teal transition-colors duration-200 text-center"
-              >
-                <span>Get your free market check</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </div>
-
-          {/* RIGHT CARD — Full System */}
-          <div className="rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-7 lg:p-9 shadow-[0_4px_30px_rgba(15,23,42,0.04)] flex flex-col justify-between h-full">
-            <div>
-              {/* Header & Price */}
-              <div className="mb-6">
-                <div className="flex items-center justify-between mb-2">
-                  <h3 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-ink">
-                    Full System
-                  </h3>
-                  <span className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
-                    $3,500 <span className="text-xs font-mono text-muted uppercase font-normal">/ MONTH</span>
-                  </span>
-                </div>
-                <p className="text-sm leading-relaxed text-muted">
-                  We work on getting you found on Maps and in AI answers. Your AI receptionist takes calls and books appointments. The website and content are yours, along with the reviews and data.
-                </p>
-              </div>
-
-              {/* Spec Table Rows */}
-              <div className="border-t border-line-low divide-y divide-line-low text-sm">
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Price</span>
-                  <span className="font-medium text-ink">From $3,500 per month</span>
-                </div>
-
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Focus</span>
-                  <span className="font-medium text-ink text-right">AI intake and local SEO</span>
-                </div>
-
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Ownership</span>
-                  <span className="font-medium text-ink text-right">Your website, content, reviews and data</span>
-                </div>
-
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Answer time</span>
-                  <span className="font-medium text-ink">Under 60 seconds (24/7)</span>
-                </div>
-
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Exclusivity</span>
-                  <span className="font-medium text-ink">One business per niche in each city</span>
                 </div>
               </div>
             </div>

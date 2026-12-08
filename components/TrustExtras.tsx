@@ -98,19 +98,19 @@ export default function TrustExtras() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="bg-navy text-ink px-5 pt-16 pb-14 sm:pt-24 sm:pb-20 lg:pt-28 lg:pb-24">
-      <div className="mx-auto max-w-6xl">
-        <div className="mx-auto max-w-3xl text-center reveal">
+    <section ref={sectionRef} className="bg-navy text-ink px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-2xl text-center reveal">
           <p className="section-label text-ink/55">Where the calls go</p>
-          <h2 className="mt-5 font-display text-balance text-4xl font-medium leading-[1.08] tracking-[-0.03em] sm:text-5xl lg:text-6xl">
+          <h2 className="mt-3 font-display text-balance text-3xl font-medium leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-5xl">
             Fix voicemail before you buy another click.
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-ink/65 sm:text-lg">
+          <p className="mx-auto mt-3.5 max-w-xl text-pretty text-sm leading-relaxed text-ink/65 sm:mt-4 sm:text-base">
             You already paid to make the phone ring. What happens next?
           </p>
         </div>
 
-        <div className="mt-14 overflow-hidden rounded-3xl border border-midnight/10 bg-navy-elevated reveal sm:mt-18 shadow-[0_4px_30px_rgba(15,23,42,0.04)]">
+        <div className="mt-8 overflow-hidden rounded-2xl border border-midnight/10 bg-navy-elevated reveal sm:mt-10 sm:rounded-3xl lg:mt-12 shadow-[0_4px_30px_rgba(15,23,42,0.04)]">
           <div className="grid md:grid-cols-3">
             {leakCards.map((card, index) => {
               const isActive =
@@ -127,7 +127,7 @@ export default function TrustExtras() {
                   onMouseEnter={() => setHoverIndex(index)}
                   onMouseLeave={() => setHoverIndex(null)}
                   onClick={() => setMobileActiveIndex(index)}
-                  className={`relative overflow-hidden flex min-h-[340px] flex-col justify-between p-7 sm:p-9 lg:min-h-[390px] lg:p-10 cursor-pointer transition-colors duration-500 ${
+                  className={`relative overflow-hidden flex min-h-[210px] flex-col justify-between gap-6 p-6 sm:min-h-[240px] sm:p-7 md:min-h-[270px] lg:min-h-[290px] lg:p-8 cursor-pointer transition-colors duration-500 ${
                     index > 0 ? "border-t border-midnight/10 md:border-l md:border-t-0" : ""
                   }`}
                 >
@@ -143,14 +143,14 @@ export default function TrustExtras() {
                   {/* Top Content: Number and Title */}
                   <div className="relative z-10">
                     <p
-                      className={`font-display text-5xl font-medium tracking-[-0.05em] sm:text-6xl transition-colors duration-500 ${
+                      className={`font-display text-3xl font-medium tracking-[-0.04em] sm:text-4xl lg:text-5xl transition-colors duration-500 ${
                         isActive ? "text-white" : "text-ink"
                       }`}
                     >
                       {card.number}
                     </p>
                     <h3
-                      className={`mt-8 max-w-[15rem] font-display text-2xl font-medium leading-tight tracking-[-0.02em] sm:text-3xl transition-colors duration-500 ${
+                      className={`mt-4 sm:mt-5 max-w-[16rem] font-display text-xl font-medium leading-snug tracking-[-0.02em] sm:text-2xl transition-colors duration-500 ${
                         isActive ? "text-white" : "text-ink"
                       }`}
                     >
@@ -160,7 +160,7 @@ export default function TrustExtras() {
 
                   {/* Bottom Content: Body */}
                   <p
-                    className={`relative z-10 max-w-sm text-sm leading-relaxed sm:text-[15px] transition-colors duration-500 ${
+                    className={`relative z-10 max-w-sm text-sm leading-relaxed transition-colors duration-500 ${
                       isActive ? "text-white/90" : "text-ink/65"
                     }`}
                   >
