@@ -15,7 +15,7 @@ export default function Pricing() {
   }, []);
 
   return (
-    <section id="pricing" className="scroll-mt-20 bg-paper px-5 pt-8 pb-20 sm:pt-10 sm:pb-28 lg:pt-12 lg:pb-36 text-ink border-t border-line-low" ref={sectionRef}>
+    <section id="pricing" className="scroll-mt-20 bg-paper px-5 pt-8 pb-10 sm:pt-10 sm:pb-14 lg:pt-12 lg:pb-16 text-ink border-t border-line-low" ref={sectionRef}>
       <div className="mx-auto max-w-7xl">
 
         {/* Minimal Anthropic-style top sprout icon */}

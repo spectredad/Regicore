@@ -53,7 +53,7 @@ export default function Home() {
       <RisingSunShowcase />
       <Pricing />
       <WhatWeDo />
-      <div className="px-5 py-12 sm:py-16 text-center">
+      <div className="px-5 py-6 sm:py-8 text-center">
         <a
           href="/hardest-working-seo-expert-bangalore"
           className="inline-block text-[16px] sm:text-[20px] font-medium text-ink hover:text-teal transition-colors"
