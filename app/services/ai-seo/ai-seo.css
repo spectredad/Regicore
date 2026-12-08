@@ -1,24 +1,24 @@
 /* Scoped styles for /services/ai-seo */
 .aiseo-root {
-  --bg: #f7f2ea;
-  --bg2: #efebe5;
+  --bg: #faf9f5;
+  --bg2: #f1efe9;
   --panel: #ffffff;
-  --panel2: #efebe5;
-  --ink: #0b0b0a;
-  --paper: #f7f2ea;
-  --cream: #0b0b0a;
-  --cream2: #efebe5;
-  --muted: #5d5850;
-  --dim: #8a8378;
-  --line: rgba(11, 11, 10, 0.1);
-  --line2: rgba(11, 11, 10, 0.16);
-  --blue: #0099ff;
-  --blue2: #0077c7;
-  --blue3: #005fa3;
-  --navy: #dff1ff;
-  --navy2: #efebe5;
-  --green: #1f8a4c;
-  --red: #c8402f;
+  --panel2: #f1efe9;
+  --ink: #0f1d1c;
+  --paper: #faf9f5;
+  --cream: #0f1d1c;
+  --cream2: #f1efe9;
+  --muted: #52605e;
+  --dim: #7b8886;
+  --line: rgba(15, 29, 28, 0.1);
+  --line2: rgba(15, 29, 28, 0.16);
+  --blue: #1d635e;
+  --blue2: #154b47;
+  --blue3: #0f3835;
+  --navy: #e7f2f0;
+  --navy2: #f1efe9;
+  --green: #1d635e;
+  --red: #c2592b;
   --serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
   --sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
@@ -199,7 +199,7 @@
   height: 0.62em;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 35%, var(--blue2), var(--blue) 60%, #0060b0);
-  box-shadow: 0 0 40px rgba(0, 153, 255, 0.45);
+  box-shadow: 0 0 40px rgba(29, 99, 94, 0.38);
   flex: none;
 }
 .aiseo-root .caret {
@@ -269,7 +269,7 @@
   font-weight: 500;
 }
 .aiseo-root .float mark {
-  background: rgba(0, 153, 255, 0.3);
+  background: rgba(29, 99, 94, 0.22);
   color: var(--cream);
   border-radius: 4px;
   padding: 0 3px;
@@ -458,8 +458,8 @@
   font-weight: 500;
 }
 .aiseo-root .answer.you mark {
-  background: rgba(0, 153, 255, 0.18);
-  color: #004f8a;
+  background: rgba(29, 99, 94, 0.14);
+  color: #154b47;
 }
 .aiseo-root .srcs {
   margin-top: 16px;
@@ -546,7 +546,7 @@
   transition: all 0.4s;
 }
 .aiseo-root .chips span.on {
-  background: rgba(0, 153, 255, 0.22);
+  background: rgba(29, 99, 94, 0.16);
   color: var(--blue3);
 }
 .aiseo-root .refs {
@@ -616,7 +616,7 @@
   overflow: hidden;
 }
 .aiseo-root .win.a {
-  background: #dff1ff;
+  background: #e7f2f0;
 }
 .aiseo-root .win.b {
   background: #0b0b0a;
@@ -676,7 +676,7 @@
 }
 .aiseo-root .win.a .ans {
   background: #fff;
-  border: 1px solid rgba(0, 119, 199, 0.18);
+  border: 1px solid rgba(29, 99, 94, 0.18);
 }
 .aiseo-root .win.b .ans {
   background: rgba(247, 242, 234, 0.07);
@@ -694,7 +694,7 @@
   margin-bottom: 8px;
 }
 .aiseo-root .win.a mark {
-  background: rgba(0, 153, 255, 0.25);
+  background: rgba(29, 99, 94, 0.2);
   color: #0b0b0a;
   border-radius: 4px;
   padding: 0 4px;
@@ -850,7 +850,7 @@
   margin: 10px;
   border-radius: 10px;
   padding: 10px 12px;
-  background: rgba(0, 153, 255, 0.16);
+  background: rgba(29, 99, 94, 0.12);
   color: var(--blue3);
   display: flex;
   gap: 8px;
@@ -1013,16 +1013,16 @@
   background: rgba(127, 127, 127, 0.18);
 }
 .aiseo-root .c1 {
-  background: #dff1ff;
+  background: #e7f2f0;
   border-color: transparent;
 }
 .aiseo-root .c1 .mono,
 .aiseo-root .c1 svg.i {
-  color: #0067b3;
+  color: #1d635e;
 }
 .aiseo-root .c2 {
-  background: #0b0b0a;
-  color: #f7f4ec;
+  background: #0f1d1c;
+  color: #faf9f5;
   border-color: transparent;
 }
 .aiseo-root .c2 h3 {
@@ -1030,7 +1030,7 @@
 }
 .aiseo-root .c2 .mono,
 .aiseo-root .c2 svg.i {
-  color: #6cc2ff;
+  color: #9ed4cc;
 }
 .aiseo-root .c3 {
   background: #fff;
@@ -1049,7 +1049,7 @@
 }
 .aiseo-root .c4 .mono,
 .aiseo-root .c4 svg.i {
-  color: #dff1ff;
+  color: #e7f2f0;
 }
 .aiseo-root .c5 {
   background: #e9e2d6;
@@ -1065,7 +1065,7 @@
 }
 .aiseo-root .c6 .mono,
 .aiseo-root .c6 svg.i {
-  color: #0067b3;
+  color: #1d635e;
 }
 .aiseo-root .num {
   font-variant-numeric: tabular-nums;
@@ -1277,7 +1277,7 @@
   height: 16px;
 }
 .aiseo-root .fi.k1 {
-  background: rgba(0, 153, 255, 0.16);
+  background: rgba(29, 99, 94, 0.12);
   color: var(--blue2);
 }
 .aiseo-root .fi.k2 {
@@ -1462,7 +1462,7 @@
 .aiseo-root .fields input:focus {
   outline: none;
   border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(0, 153, 255, 0.25);
+  box-shadow: 0 0 0 3px rgba(29, 99, 94, 0.22);
 }
 .aiseo-root .opts {
   display: grid;

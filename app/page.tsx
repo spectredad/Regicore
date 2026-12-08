@@ -5,7 +5,6 @@ import Hero from "@/components/Hero";
 import TrustExtras from "@/components/TrustExtras";
 import Difference from "@/components/Difference";
 import HowItWorks from "@/components/HowItWorks";
-import IntakeSystem from "@/components/IntakeSystem";
 import Pricing from "@/components/Pricing";
 import RisingSunShowcase from "@/components/RisingSunShowcase";
 import WhatWeDo from "@/components/WhatWeDo";
@@ -49,7 +48,6 @@ export default function Home() {
       <TrustExtras />
       <Difference />
       <HowItWorks />
-      <IntakeSystem />
       <RisingSunShowcase />
       <Pricing />
       <WhatWeDo />

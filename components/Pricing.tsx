@@ -29,14 +29,14 @@ export default function Pricing() {
         {/* Section Headline */}
         <div className="reveal text-center mb-4">
           <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-[-0.035em] text-ink leading-[1.08]">
-            Get found on Google Maps.
+            Local SEO or AI SEO?
           </h2>
         </div>
 
         {/* Intro line */}
         <div className="reveal text-center mb-8 sm:mb-10 max-w-2xl mx-auto">
           <p className="text-base sm:text-lg text-muted leading-relaxed">
-            If you need more local customers to find you, start with Maps Rank.
+            Start with Maps Rank to win Google Maps, or choose AI SEO to get recommended by ChatGPT, Gemini, and Perplexity.
           </p>
         </div>
 
@@ -52,8 +52,8 @@ export default function Pricing() {
 
 
 
-        {/* Centered Pricing Card */}
-        <div className="reveal mx-auto max-w-2xl">
+        {/* Two Side-by-Side Pricing Cards */}
+        <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
 
           {/* LEFT CARD — Maps Rank */}
           <div className="rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-7 lg:p-9 shadow-[0_4px_30px_rgba(15,23,42,0.04)] flex flex-col justify-between h-full">
@@ -97,6 +97,57 @@ export default function Pricing() {
                 className="flex items-center justify-center gap-2 w-full rounded-xl bg-ink text-paper font-sans text-sm font-semibold uppercase tracking-wider py-4 px-6 shadow hover:bg-teal transition-colors duration-200 text-center"
               >
                 <span>Get your free market check</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          {/* RIGHT CARD — AI SEO */}
+          <div className="rounded-3xl border border-teal/25 bg-surface-elevated p-5 sm:p-7 lg:p-9 shadow-[0_4px_30px_rgba(15,29,28,0.05)] flex flex-col justify-between h-full">
+            <div>
+              {/* Header & Price */}
+              <div className="mb-6">
+                <div className="flex flex-wrap items-baseline justify-between gap-3 mb-2">
+                  <h3 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-ink">
+                    AI SEO
+                  </h3>
+                  <span className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
+                    $1,100 <span className="text-xs font-mono text-muted uppercase font-normal">/ MONTH</span>
+                  </span>
+                </div>
+                <p className="text-sm leading-relaxed text-muted mb-3">
+                  We audit 50 real buyer questions across ChatGPT, Gemini, Perplexity, Claude, and Google AI, then publish targeted articles and local comparison pages, fix your listings and schema, and re-check every AI platform each month so your business is the one recommended.
+                </p>
+              </div>
+
+              {/* Spec Table Rows */}
+              <div className="border-t border-line-low divide-y divide-line-low text-sm">
+                <div className="py-3.5 flex items-center justify-between gap-3">
+                  <span className="text-muted">Platforms</span>
+                  <span className="font-medium text-ink text-right">ChatGPT, Gemini, Perplexity, Claude &amp; Google AI</span>
+                </div>
+                <div className="py-3.5 flex items-center justify-between gap-3">
+                  <span className="text-muted">Deliverables</span>
+                  <span className="font-medium text-ink text-right">20 articles, 10 comparison pages, schema &amp; mentions</span>
+                </div>
+                <div className="py-3.5 flex items-center justify-between gap-3">
+                  <span className="text-muted">Terms</span>
+                  <span className="font-medium text-ink text-right">Month to month · Free AI check first</span>
+                </div>
+                <div className="py-3.5 flex items-center justify-between gap-3">
+                  <span className="text-muted">Exclusivity</span>
+                  <span className="font-medium text-ink text-right">One business per niche in each city</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Action */}
+            <div className="mt-8 pt-2">
+              <a
+                href="/services/ai-seo"
+                className="flex items-center justify-center gap-2 w-full rounded-xl bg-teal text-paper font-sans text-sm font-semibold uppercase tracking-wider py-4 px-6 shadow hover:bg-ink transition-colors duration-200 text-center"
+              >
+                <span>Explore AI SEO</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>

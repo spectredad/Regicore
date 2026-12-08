@@ -4,32 +4,33 @@
   --font-display: var(--font-fraunces), Georgia, serif;
   --font-body: var(--font-inter), system-ui, sans-serif;
 
-  /* Midnight Editorial Design System Tokens */
-  --color-midnight: #f9f8f5;
-  --color-navy: #f0efe9;
+  /* Warm Editorial Forest Design System Tokens */
+  --color-midnight: #faf9f5;
+  --color-navy: #f1efe9;
   --color-navy-elevated: #ffffff;
-  --color-soft-white: #0f172a;
-  --color-muted-light: #475569;
-  --color-dusty-blue: #334155;
+  --color-soft-white: #0f1d1c;
+  --color-muted-light: #52605e;
+  --color-dusty-blue: #2f4543;
   --color-teal: #1d635e;
-  --color-coral: #c05621;
-  --color-sand: #d4a373;
-  --color-fine-line: rgba(15, 23, 42, 0.1);
-  --color-low-line: rgba(15, 23, 42, 0.05);
+  --color-teal-soft: #e7f2f0;
+  --color-coral: #c2592b;
+  --color-sand: #d4c9b8;
+  --color-fine-line: rgba(15, 29, 28, 0.1);
+  --color-low-line: rgba(15, 29, 28, 0.06);
 
   /* Re-mapped semantic tokens for backward compatibility */
-  --color-paper: #f9f8f5;
-  --color-surface: #f0efe9;
+  --color-paper: #faf9f5;
+  --color-surface: #f1efe9;
   --color-surface-elevated: #ffffff;
-  --color-ink: #0f172a;
-  --color-muted: #475569;
+  --color-ink: #0f1d1c;
+  --color-muted: #52605e;
   --color-rust: #1d635e;
-  --color-coral-accent: #c05621;
-  --color-line: rgba(15, 23, 42, 0.1);
-  --color-line-low: rgba(15, 23, 42, 0.05);
+  --color-coral-accent: #c2592b;
+  --color-line: rgba(15, 29, 28, 0.1);
+  --color-line-low: rgba(15, 29, 28, 0.06);
 
-  --color-background: #f9f8f5;
-  --color-foreground: #0f172a;
+  --color-background: #faf9f5;
+  --color-foreground: #0f1d1c;
   --color-accent: #1d635e;
 }
 

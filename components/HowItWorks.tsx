@@ -30,7 +30,7 @@ const steps = [
         <path d="M50 30L35 65L45 55L55 70L60 67L50 52L62 52Z" />
       </svg>
     ),
-    body: "We check where your business appears on Google Maps and what AI says when people search for your service. We’ll walk you through the findings for free.",
+    body: "We check where your business appears on Google Maps and what AI says, and we run a detailed heatmap to show where you’re ranking.",
   },
   {
     stepLabel: "Step 3",
@@ -56,7 +56,7 @@ const steps = [
         <path d="M76 18L86 24L77 30" />
       </svg>
     ),
-    body: "We work on your Google presence and local search visibility, then report on your progress each month. If you choose the Full System, we also set up your AI receptionist.",
+    body: "We work on your Google presence and local search visibility, then report on your progress each month.",
   },
 ];
 

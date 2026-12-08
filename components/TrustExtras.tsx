@@ -7,15 +7,13 @@ const leakCards = [
     number: "01",
     title: "They call whoever shows up.",
     body: "Someone searches “emergency plumber near me.” Three businesses come up on the map. If the first one answers and has a slot today, how far down do you think that person scrolls?",
-    // Dark pastel slate-blue smoke
+    // Warm Editorial Forest — Deep Signature Teal
     gradientStyle: {
-      backgroundColor: "#3a5175",
+      backgroundColor: "#1d635e",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(205, 225, 250, 0.78) 0%, transparent 50%),
-        radial-gradient(circle 190px at 15% 85%, rgba(24, 36, 56, 0.92) 0%, transparent 60%),
-        radial-gradient(ellipse 80% 50% at 45% 60%, rgba(140, 180, 230, 0.55) 0%, transparent 60%),
-        radial-gradient(circle 130px at 70% 80%, rgba(195, 220, 248, 0.45) 0%, transparent 50%),
-        linear-gradient(135deg, #3d557a 0%, #4e6c96 45%, #2b3e5a 100%)
+        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(231, 242, 240, 0.35) 0%, transparent 55%),
+        radial-gradient(circle 190px at 15% 85%, rgba(15, 29, 28, 0.72) 0%, transparent 65%),
+        linear-gradient(135deg, #1d635e 0%, #164e4a 55%, #0f1d1c 100%)
       `,
     },
   },
@@ -23,15 +21,13 @@ const leakCards = [
     number: "02",
     title: "They hear the beep.",
     body: "It’s lunchtime. Your front desk is already on a call, and you’re with a customer. The person who wanted to book hangs up and tries the next number.",
-    // Dark pastel rose-terracotta smoke
+    // Warm Editorial Forest — Deep Pine
     gradientStyle: {
-      backgroundColor: "#783847",
+      backgroundColor: "#144743",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(255, 210, 220, 0.78) 0%, transparent 50%),
-        radial-gradient(circle 190px at 15% 85%, rgba(65, 20, 30, 0.92) 0%, transparent 60%),
-        radial-gradient(ellipse 80% 50% at 45% 60%, rgba(220, 130, 150, 0.55) 0%, transparent 60%),
-        radial-gradient(circle 130px at 70% 80%, rgba(250, 195, 210, 0.45) 0%, transparent 50%),
-        linear-gradient(135deg, #7c3a4a 0%, #984c60 45%, #592431 100%)
+        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(196, 224, 219, 0.3) 0%, transparent 55%),
+        radial-gradient(circle 190px at 15% 85%, rgba(12, 26, 25, 0.8) 0%, transparent 65%),
+        linear-gradient(135deg, #18534e 0%, #123e3b 55%, #0f1d1c 100%)
       `,
     },
   },
@@ -39,15 +35,13 @@ const leakCards = [
     number: "03",
     title: "AI gives them somebody else’s name.",
     body: "“Who installs heat pumps in Bristol?” That’s the whole question. If AI gives them another business to call, that business gets the shot.",
-    // Dark pastel olive-sage smoke
+    // Warm Editorial Forest — Forest Charcoal
     gradientStyle: {
-      backgroundColor: "#4c633c",
+      backgroundColor: "#0f1d1c",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(225, 245, 200, 0.78) 0%, transparent 50%),
-        radial-gradient(circle 190px at 15% 85%, rgba(32, 48, 22, 0.92) 0%, transparent 60%),
-        radial-gradient(ellipse 80% 50% at 45% 60%, rgba(150, 185, 125, 0.55) 0%, transparent 60%),
-        radial-gradient(circle 130px at 70% 80%, rgba(215, 240, 185, 0.45) 0%, transparent 50%),
-        linear-gradient(135deg, #4f683f 0%, #638250 45%, #35472a 100%)
+        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(29, 99, 94, 0.55) 0%, transparent 55%),
+        radial-gradient(circle 190px at 15% 85%, rgba(10, 20, 19, 0.9) 0%, transparent 65%),
+        linear-gradient(135deg, #163331 0%, #112624 50%, #0f1d1c 100%)
       `,
     },
   },
