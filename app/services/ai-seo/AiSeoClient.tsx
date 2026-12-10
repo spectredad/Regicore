@@ -523,10 +523,6 @@ export default function AiSeoClient() {
                 Get started
                 <Icon id="i-arrow" />
               </button>
-              <div className="who">
-                <span className="face" aria-hidden="true" />
-                Varun &amp; team
-              </div>
             </div>
             <div className="ais">
               <p>We check what these say about you</p>
@@ -1034,8 +1030,8 @@ export default function AiSeoClient() {
                 <p>It&apos;s month to month. Stop anytime. Every page, schema update, and listing we built stays on your site and keeps working.</p>
               </details>
               <details>
-                <summary><span className="fi k3"><Icon id="i-files" /></span>Do you also handle Google Maps &amp; AI call answering?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Yes — our Maps Rank and AI Receptionist services pair directly with AI SEO so when buyers find you, every call gets answered and booked.</p>
+                <summary><span className="fi k3"><Icon id="i-files" /></span>Do you also handle Google Maps?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Yes — our Maps Rank service pairs directly with AI SEO so your business shows up at the top of Google Maps as well as in AI answers.</p>
               </details>
             </div>
           </div>
