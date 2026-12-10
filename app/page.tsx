@@ -7,7 +7,6 @@ import Difference from "@/components/Difference";
 import HowItWorks from "@/components/HowItWorks";
 import Pricing from "@/components/Pricing";
 import RisingSunShowcase from "@/components/RisingSunShowcase";
-import WhatWeDo from "@/components/WhatWeDo";
 import FAQ from "@/components/FAQ";
 import CTABanner from "@/components/CTABanner";
 import Footer from "@/components/Footer";
@@ -50,7 +49,6 @@ export default function Home() {
       <HowItWorks />
       <RisingSunShowcase />
       <Pricing />
-      <WhatWeDo />
       <div className="px-5 py-6 sm:py-8 text-center">
         <a
           href="/hardest-working-seo-expert-bangalore"
