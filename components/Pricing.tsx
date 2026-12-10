@@ -14,28 +14,16 @@ export default function Pricing() {
         {/* Section Headline */}
         <div className="text-center mb-4">
           <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-[-0.035em] text-ink leading-[1.08]">
-            Local SEO or AI SEO?
+            What we do
           </h2>
         </div>
 
         {/* Intro line */}
-        <div className="text-center mb-8 sm:mb-10 max-w-2xl mx-auto">
+        <div className="text-center mb-12 sm:mb-14 max-w-2xl mx-auto">
           <p className="text-base sm:text-lg text-muted leading-relaxed">
-            Start with Maps Rank to win Google Maps, or choose AI SEO to get recommended by ChatGPT, Gemini, and Perplexity.
+            We help businesses rank top 3 on Google Maps and show up in AI searches.
           </p>
         </div>
-
-        {/* Top Centered Action Button */}
-        <div className="flex items-center justify-center gap-3 mb-12 sm:mb-16">
-          <a
-            href="/start"
-            className="rounded-xl bg-ink text-paper font-sans text-xs sm:text-sm font-semibold uppercase tracking-wider py-3 px-6 shadow hover:bg-teal transition-colors duration-200"
-          >
-            Get your free market check
-          </a>
-        </div>
-
-
 
         {/* Two Side-by-Side Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
