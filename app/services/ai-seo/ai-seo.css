@@ -1289,13 +1289,13 @@
   color: var(--cream);
 }
 .aiseo-root .fi.k3 {
-  background: rgba(108, 194, 255, 0.12);
+  background: rgba(29, 99, 94, 0.14);
   color: var(--blue3);
 }
 
 /* closing */
 .aiseo-root .closing {
-  background: linear-gradient(180deg, var(--bg) 0%, #e6f2fb 60%, #d6ebfa 100%);
+  background: linear-gradient(180deg, var(--bg) 0%, #e7f2f0 60%, #d2e7e3 100%);
   padding: 120px 0 140px;
 }
 .aiseo-root .closing h2 {
@@ -1353,7 +1353,7 @@
   outline: none;
 }
 .aiseo-root footer {
-  background: #d6ebfa;
+  background: #d2e7e3;
   color: var(--dim);
   font-size: 13px;
   padding: 0 0 40px;
