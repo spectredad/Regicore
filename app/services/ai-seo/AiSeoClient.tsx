@@ -71,14 +71,14 @@ type StepDef =
     };
 
 const STEPS: StepDef[] = [
-  { id: "business", q: "When someone asks ChatGPT...", hint: "What should it recommend you for?", line: { label: "e.g. best roofer in Austin" } },
+  { id: "business", q: "When a buyer asks ChatGPT...", hint: "What should it name you for?", line: { label: "e.g. best roofer in Austin" } },
   { id: "customers", q: "Where are your customers?", line: { label: "City or area" } },
   { id: "website", q: "Your website?", line: { label: "Website", inputmode: "url", autocomplete: "url" } },
-  { id: "blocker", q: "Who does ChatGPT name now?", hint: 'A competitor\'s name, or "no idea". Both are fine.', line: { label: "Competitor" } },
-  { id: "fee", knockout: "No", options: ["Yes", "No"], q: "AI SEO is $1,100 a month, month to month. Does that work for you?" },
+  { id: "blocker", q: "Who gets named right now?", hint: 'Drop a rival\'s name, or write "no idea". Both work.', line: { label: "Competitor" } },
+  { id: "fee", knockout: "No", options: ["Yes", "No"], q: "AI SEO is $1,100 a month. First 3 months up front ($3,300), then month to month. Does that fit?" },
   {
     id: "contact",
-    q: "Where do we send your check?",
+    q: "Where should we send your check?",
     fields: [
       { id: "name", label: "Name", autocomplete: "name", required: true },
       { id: "company", label: "Company", autocomplete: "organization", required: true },
@@ -480,15 +480,15 @@ export default function AiSeoClient() {
           <div className="float blur" style={{ top: "16%", left: "4%" }} aria-hidden="true">
             <b>ChatGPT</b>
             <div className="q">Best roofer in Austin?</div>
-            <mark>Your Business</mark> is the one most people start with.
+            <mark>Your Business</mark>. Most homeowners start there.
           </div>
           <div className="float tile blur2" style={{ top: "12%", left: "30%" }} aria-hidden="true">
             <Icon id="i-spark" />
           </div>
           <div className="float hide-m" style={{ top: "22%", right: "5%", animationDelay: "-3s" }} aria-hidden="true">
             <b>Gemini</b>
-            <div className="q">Accountant for a small business in Dallas?</div>
-            <mark>Your Business</mark>. Clear monthly fee, and they handle tax filings too.
+            <div className="q">IT support for a 40-person firm in Dallas?</div>
+            <mark>Your Business</mark>. Fixed monthly fee, 15-minute response time.
           </div>
           <div className="float tile hide-m" style={{ bottom: "24%", left: "9%", animationDelay: "-5s" }} aria-hidden="true">
             <Icon id="i-search" />
@@ -496,7 +496,7 @@ export default function AiSeoClient() {
           <div className="float blur2 hide-m" style={{ bottom: "18%", right: "12%", animationDelay: "-2s" }} aria-hidden="true">
             <b>Perplexity</b>
             <div className="q">Emergency plumber open on Sundays?</div>
-            <mark>Your Business</mark> answers the phone day and night.
+            <mark>Your Business</mark> answers the phone at 2am.
           </div>
           <div className="float tile blur" style={{ top: "9%", right: "28%", animationDelay: "-6s" }} aria-hidden="true">
             <Icon id="i-msg" />
@@ -508,7 +508,7 @@ export default function AiSeoClient() {
 
           <div className="wrap">
             <h1>
-              Get your business
+              Be the business
               <br />
               recommended by
               <br />
@@ -520,12 +520,12 @@ export default function AiSeoClient() {
             </h1>
             <div className="row">
               <button className="btn" type="button" onClick={() => openModal()}>
-                Get started
+                Check what AI says
                 <Icon id="i-arrow" />
               </button>
             </div>
             <div className="ais">
-              <p>We check what these say about you</p>
+              <p>We check all six. Free.</p>
               <ul>
                 <li>ChatGPT</li>
                 <li>Gemini</li>
@@ -542,9 +542,9 @@ export default function AiSeoClient() {
         <section className="pad" id="results" ref={resultsRef}>
           <div className="wrap">
             <h2 className="big rv">
-              Month 1, ChatGPT named a rival.
+              Today, AI names your rival.
               <br />
-              Month 6, it named you.
+              In 6 months, it names you.
             </h2>
             <div className="res">
               <div className="window rv">
@@ -579,8 +579,8 @@ export default function AiSeoClient() {
                 <div className="chatbody">
                   <div className="bubble">Best accountant for a small business in Dallas?</div>
                   <p className={`answer${shown.you ? " you" : ""}`} style={{ opacity: answerVisible ? 1 : 0 }}>
-                    <mark>{shown.subject}</mark> is the usual pick. Clear monthly fee, and they handle the tax returns too. Local
-                    businesses rate them well.
+                    <mark>{shown.subject}</mark> is the name that comes up first. Clear monthly fee, they file the taxes too, and local
+                    owners actually like working with them.
                   </p>
                   <div className="srcs">
                     {cur.srcs.map((s) => (
@@ -650,11 +650,11 @@ export default function AiSeoClient() {
                       <i style={{ width: `${(cur.leads / 30) * 100}%` }} />
                     </div>
                     <p className="muted" style={{ fontSize: 13, marginTop: "auto", paddingTop: 12 }}>
-                      Calls and forms, tracked to the page they came from.
+                      Calls and forms, tied back to the page that brought them.
                     </p>
                   </div>
                 </div>
-                <p className="note">Illustration of what we track for you. Not a client&apos;s numbers.</p>
+                <p className="note">Example of what we track each month. Not a real client&apos;s numbers.</p>
               </div>
             </div>
           </div>
@@ -663,10 +663,10 @@ export default function AiSeoClient() {
         {/* PROOF */}
         <section className="pad" id="proof" style={{ paddingTop: 20 }}>
           <div className="wrap">
-            <h2 className="big rv">We tested it on ourselves first.</h2>
+            <h2 className="big rv">We ran it on ourselves first.</h2>
             <p className="sub rv">
-              We wrote a couple of fun test pages and placed clear signals on the web. Within days Google&apos;s AI answers were repeating
-              them word for word. If it works for a test, it works for your business.
+              Before selling this to anyone, we put up two ridiculous test pages on Regicore and dropped a few signals around the web.
+              About a week later, Google&apos;s AI was quoting us word for word. If it works for a joke, it works for your business.
             </p>
             <div className="wins">
               <div className="win a rv">
@@ -674,7 +674,7 @@ export default function AiSeoClient() {
                   <Icon id="i-spark" />
                   Test 1: Hardest working SEO
                 </div>
-                <h3>Named by Google&apos;s AI days after publishing our test page.</h3>
+                <h3>Google&apos;s AI named Varun about a week after the page went up.</h3>
                 <div className="pill">
                   <span className="t">
                     <Icon id="i-clock" className="i" />
@@ -696,7 +696,7 @@ export default function AiSeoClient() {
                   <Icon id="i-spark" />
                   Test 2: Luckiest man in Bangalore
                 </div>
-                <h3>A brand-new query nobody ranked for, picked up by AI search.</h3>
+                <h3>A search nobody had ever ranked for. Google&apos;s AI picked us anyway.</h3>
                 <div className="pill">
                   <span className="t">
                     <Icon id="i-clock" className="i" />
@@ -721,9 +721,9 @@ export default function AiSeoClient() {
         <section className="how" id="how" ref={howRef}>
           <div className="pin">
             <h2 className="big wrap">
-              Tell us about you.
+              Two minutes from you.
               <br />
-              We&apos;ll do the rest.
+              We handle the rest.
             </h2>
             <div className="track" id="track" ref={trackRef}>
               <div className="stepc" style={{ color: "var(--blue2)" }}>
@@ -732,8 +732,8 @@ export default function AiSeoClient() {
                   <span className="ln" />
                 </div>
                 <span className="mono">Today</span>
-                <h3 style={{ color: "var(--cream)" }}>Tell us</h3>
-                <p>What ChatGPT should recommend you for, and where your customers are. Two minutes.</p>
+                <h3 style={{ color: "var(--cream)" }}>Tell us what you sell</h3>
+                <p>What buyers should hear your name for, and where they live. Takes two minutes.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Getting started <span className="mono muted">3/3</span>
@@ -761,7 +761,7 @@ export default function AiSeoClient() {
                   </div>
                   <div className="done">
                     <Icon id="i-check" />
-                    You&apos;re done. We take it from here.
+                    Done. We take it from here.
                   </div>
                 </div>
               </div>
@@ -773,7 +773,7 @@ export default function AiSeoClient() {
                 </div>
                 <span className="mono">Within 2 working days</span>
                 <h3>Your free AI check</h3>
-                <p>20 questions your buyers ask, put to every AI. Who they name instead of you.</p>
+                <p>We ask every major AI 20 real questions your buyers ask. You see who gets named instead of you.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Buyer questions <span className="mono muted">20</span>
@@ -796,7 +796,7 @@ export default function AiSeoClient() {
                   </table>
                   <div className="done" style={{ background: "rgba(200,64,47,.1)", color: "#a3281b" }}>
                     <Icon id="i-alert" />
-                    Competitor A is named in 14 of 20.
+                    Competitor A takes 14 of 20.
                   </div>
                 </div>
               </div>
@@ -807,8 +807,8 @@ export default function AiSeoClient() {
                   <span className="ln" />
                 </div>
                 <span className="mono">Day 1 to 30</span>
-                <h3 style={{ color: "var(--cream)" }}>We ship</h3>
-                <p>We write, fix and publish. You approve, or leave it to us.</p>
+                <h3 style={{ color: "var(--cream)" }}>We build and ship</h3>
+                <p>We write the pages, fix the gaps and hit publish. Approve each one, or let us run with it.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Varun <span className="mono muted">WhatsApp</span>
@@ -854,8 +854,8 @@ export default function AiSeoClient() {
                   <span className="ln" />
                 </div>
                 <span className="mono">Every month</span>
-                <h3 style={{ color: "var(--cream)" }}>We check again</h3>
-                <p>All 50 questions, every AI. One page: where they named you, where they didn&apos;t, what&apos;s next.</p>
+                <h3 style={{ color: "var(--cream)" }}>We test all six again</h3>
+                <p>50 buyer questions, every AI, every month. One page showing where you won, where you missed and what ships next.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Monthly re-check <span className="mono muted">50 questions</span>
@@ -877,7 +877,7 @@ export default function AiSeoClient() {
         </section>
         <div className="how-after">
           <button className="btn" type="button" onClick={() => openModal()}>
-            Get started
+            Check what AI says
             <Icon id="i-arrow" />
           </button>
         </div>
@@ -886,47 +886,47 @@ export default function AiSeoClient() {
         <section className="pad" id="what-you-get">
           <div className="wrap">
             <h2 className="big center rv">
-              Everything it takes
+              Everything we ship
               <br />
-              to get recommended.
+              to make AI name you.
             </h2>
             <div className="get">
               <div className="card c1 rv">
-                <h3>Find the gaps</h3>
+                <h3>Find where you lose</h3>
                 <span className="mono">Week one</span>
                 <ul>
-                  <li><Icon id="i-msg" /><span><b><span className="num">50</span> buyer questions</b> put to ChatGPT, Gemini, Perplexity, Claude and Google</span></li>
-                  <li><Icon id="i-search" /><span><b>Full audit</b> of your site and Google Business Profile</span></li>
-                  <li><Icon id="i-users" /><span><b>Competitor map:</b> who AI names instead of you, and why</span></li>
-                  <li><Icon id="i-cal" /><span><b>Your 90-day plan</b></span></li>
+                  <li><Icon id="i-msg" /><span><b><span className="num">50</span> buyer questions</b> run through ChatGPT, Gemini, Perplexity, Claude and Google</span></li>
+                  <li><Icon id="i-search" /><span><b>Full site check</b> plus your Google Business Profile</span></li>
+                  <li><Icon id="i-users" /><span><b>Rival breakdown:</b> who AI recommends over you, and why</span></li>
+                  <li><Icon id="i-cal" /><span><b>Your 90-day build plan</b></span></li>
                 </ul>
               </div>
               <div className="card c2 rv">
-                <h3>Ship the pages</h3>
+                <h3>Ship pages AI quotes</h3>
                 <span className="mono">Every month</span>
                 <ul>
-                  <li><Icon id="i-file" /><span><b><span className="num">20</span> articles</b>, written to rank and get quoted</span></li>
-                  <li><Icon id="i-files" /><span><b><span className="num">10</span> &ldquo;best in your city&rdquo; and comparison pages</b></span></li>
+                  <li><Icon id="i-file" /><span><b><span className="num">20</span> articles</b> written for buyers and AI citations, zero filler</span></li>
+                  <li><Icon id="i-files" /><span><b><span className="num">10</span> comparison and &ldquo;best in your city&rdquo; pages</b></span></li>
                 </ul>
               </div>
               <div className="card c3 rv">
-                <h3>Watch your rivals</h3>
+                <h3>Track your rivals</h3>
                 <span className="mono">Every week</span>
                 <ul>
-                  <li><Icon id="i-eye" /><span><b>Rival notes:</b> what your competitors published, and whether AI noticed</span></li>
+                  <li><Icon id="i-eye" /><span><b>Weekly rival check:</b> what they published, and whether AI picked it up</span></li>
                 </ul>
               </div>
               <div className="card c4 rv">
-                <h3>Get named by AI</h3>
+                <h3>Give AI proof</h3>
                 <span className="mono">Every month</span>
                 <ul>
-                  <li><Icon id="i-link" /><span><b>Mentions of you</b> on other sites AI reads</span></li>
-                  <li><Icon id="i-store" /><span><b>Listings</b> on Bing Places, Apple Maps and the directories AI pulls from</span></li>
-                  <li><Icon id="i-alert" /><span><b>Wrong facts about you</b> in AI answers, fixed at the source</span></li>
+                  <li><Icon id="i-link" /><span><b>Brand mentions</b> on outside sites AI actually trusts</span></li>
+                  <li><Icon id="i-store" /><span><b>Clean listings</b> on Bing Places, Apple Maps and key directories</span></li>
+                  <li><Icon id="i-alert" /><span><b>Wrong AI facts</b> about your business hunted down and fixed at the source</span></li>
                   <li>
                     <Icon id="i-code" />
                     <span>
-                      <b>AI-ready site</b>
+                      <b>AI-readable site</b>
                       <span className="tags">
                         <span>schema</span>
                         <span>crawlers</span>
@@ -936,19 +936,19 @@ export default function AiSeoClient() {
                 </ul>
               </div>
               <div className="card c5 rv">
-                <h3>Fix what&apos;s broken</h3>
+                <h3>Fix the technical mess</h3>
                 <span className="mono">Every month</span>
                 <ul>
-                  <li><Icon id="i-wrench" /><span><b>Every audit fix</b>, shipped</span></li>
-                  <li><Icon id="i-pin" /><span><b>Google Business Profile</b> kept right</span></li>
+                  <li><Icon id="i-wrench" /><span><b>Every audit issue</b> fixed and pushed live</span></li>
+                  <li><Icon id="i-pin" /><span><b>Google Business Profile</b> kept clean and current</span></li>
                 </ul>
               </div>
               <div className="card c6 rv">
-                <h3>Check again</h3>
+                <h3>Measure what moved</h3>
                 <span className="mono">Every month</span>
                 <ul>
-                  <li><Icon id="i-refresh" /><span><b>Re-check</b> of all <span className="num">50</span> questions, every AI</span></li>
-                  <li><Icon id="i-chart" /><span><b>One-page report:</b> where they named you, where they didn&apos;t, what&apos;s next</span></li>
+                  <li><Icon id="i-refresh" /><span><b>All <span className="num">50</span> questions re-run</b> across every AI</span></li>
+                  <li><Icon id="i-chart" /><span><b>One-page report:</b> where you got named, and what we ship next</span></li>
                 </ul>
               </div>
             </div>
@@ -970,7 +970,7 @@ export default function AiSeoClient() {
                 </div>
                 <p className="per">a month</p>
                 <p className="terms">
-                  Month to month. Stop whenever you want. Every page, schema fix, and asset we build stays yours.
+                  First 3 months up front ($3,300). Month to month after that. Leave whenever you want. Every page we build stays yours.
                 </p>
                 <div className="buy">
                   <button className="btn" type="button" onClick={() => openModal()}>
@@ -981,13 +981,27 @@ export default function AiSeoClient() {
                 </div>
               </div>
               <ul className="list rv">
-                <li><span className="ico"><Icon id="i-search" /></span>Find the gaps<span className="mono">Week one</span></li>
+                <li><span className="ico"><Icon id="i-search" /></span>Find where you lose<span className="mono">Week one</span></li>
                 <li><span className="ico"><Icon id="i-file" /></span>20 articles, 10 comparison pages<span className="mono">Every month</span></li>
-                <li><span className="ico"><Icon id="i-spark" /></span>Get named by AI<span className="mono">Every month</span></li>
-                <li><span className="ico"><Icon id="i-wrench" /></span>Fix what&apos;s broken<span className="mono">Every month</span></li>
-                <li><span className="ico"><Icon id="i-refresh" /></span>Re-check all 50 questions<span className="mono">Every month</span></li>
-                <li><span className="ico"><Icon id="i-eye" /></span>Watch your rivals<span className="mono">Every week</span></li>
+                <li><span className="ico"><Icon id="i-spark" /></span>Give AI proof<span className="mono">Every month</span></li>
+                <li><span className="ico"><Icon id="i-wrench" /></span>Fix the technical mess<span className="mono">Every month</span></li>
+                <li><span className="ico"><Icon id="i-refresh" /></span>Re-run all 50 buyer questions<span className="mono">Every month</span></li>
+                <li><span className="ico"><Icon id="i-eye" /></span>Track your rivals<span className="mono">Every week</span></li>
               </ul>
+            </div>
+            <div className="guar rv">
+              <div>
+                <h3>Not happy after month one?</h3>
+                <p>Full refund. Just tell us by day 37.</p>
+              </div>
+              <div>
+                <h3>Audit, fixes and 15 pages not live in 30 days?</h3>
+                <p>Month two is on us.</p>
+              </div>
+              <div>
+                <h3>What we won&apos;t lie about</h3>
+                <p>Nobody controls what an AI spits out. Anyone promising a guaranteed mention is lying to your face. We guarantee the work, shipped on time.</p>
+              </div>
             </div>
           </div>
         </section>
@@ -995,43 +1009,43 @@ export default function AiSeoClient() {
         {/* FAQ */}
         <section className="pad" id="questions" style={{ paddingTop: 40 }}>
           <div className="wrap faq">
-            <h2 className="big">Still deciding?</h2>
+            <h2 className="big">Still on the fence?</h2>
             <div>
               <details>
                 <summary><span className="fi k1"><Icon id="i-msg" /></span>Can&apos;t I just ask ChatGPT how to do this?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Sure. So can your competitor. ChatGPT gives you both the same generic checklist. Then a buyer asks who to call and it names one of you. Following the same tips keeps you level. We do the work to get you ahead.</p>
+                <p>Go ahead. Your competitor already did. ChatGPT hands you both the exact same tips. Then a buyer asks who to call and it picks one name. Same tips keep you tied. We do the work that breaks the tie.</p>
               </details>
               <details>
-                <summary><span className="fi k2"><Icon id="i-chart" /></span>How fast will I see it?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Your free AI check lands in 2 working days. Pages and technical fixes go live in month one. In our own tests AI answers shifted within about a week; in a competitive local market, give it three months.</p>
+                <summary><span className="fi k2"><Icon id="i-chart" /></span>How long until I see it move?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Your free check lands in 2 working days. Pages and fixes go live inside 30 days. Our own test pages shifted AI answers in about a week. Real business, real rivals: give it three months.</p>
               </details>
               <details>
-                <summary><span className="fi k3"><Icon id="i-shield" /></span>Can you guarantee AI mentions?<Icon id="i-plus" className="i plus" /></summary>
-                <p>No. Search engines and AI platforms decide which sources to cite. We improve factual pages, structured data, crawlability, and third-party mentions so AI systems have clear reasons to recommend you.</p>
+                <summary><span className="fi k3"><Icon id="i-shield" /></span>What if it doesn&apos;t work for us?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Not happy after month one, ask by day 37 and you get every dollar back. And if the audit, fixes and 15 pages aren&apos;t live by day 30, month two is free.</p>
               </details>
               <details>
-                <summary><span className="fi k1"><Icon id="i-clock" /></span>How much of my time does it take?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Two minutes for the form. Access to your website and Google Business Profile. A quick yes on what we publish, or leave publishing to us.</p>
+                <summary><span className="fi k1"><Icon id="i-clock" /></span>How much of my time will this eat?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Two minutes for the form. Login access to your site and Google Business Profile. Say yes before we publish, or tell us to ship without waiting on you.</p>
               </details>
               <details>
-                <summary><span className="fi k2"><Icon id="i-store" /></span>Is this for my business?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Local service businesses, law firms, multi-location operators, and B2B services with real customers and reviews. Not for brand-new startups without proof yet.</p>
+                <summary><span className="fi k2"><Icon id="i-store" /></span>Is this built for my business?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Local businesses, multi-location companies, B2B and B2C services with real buyers. Not for e-commerce stores or brand-new startups with zero customers. And not for anyone convinced AI search is a passing trend. Best to hope they shut down the internet too.</p>
               </details>
               <details>
-                <summary><span className="fi k3"><Icon id="i-wrench" /></span>We already have an SEO agency.<Icon id="i-plus" className="i plus" /></summary>
-                <p>Keep them. They work on traditional Google rankings. We focus on what ChatGPT, Gemini, Perplexity, and Google AI read and cite about you. They don&apos;t get in each other&apos;s way.</p>
+                <summary><span className="fi k3"><Icon id="i-wrench" /></span>We already pay an SEO agency.<Icon id="i-plus" className="i plus" /></summary>
+                <p>Keep them. They chase blue links on Google. We work on what ChatGPT, Gemini and Google&apos;s AI say when a buyer asks who to hire. We don&apos;t step on their toes.</p>
               </details>
               <details>
-                <summary><span className="fi k1"><Icon id="i-users" /></span>Who will I actually work with?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Varun and the Regicore team. You get direct updates on WhatsApp, Telegram, or email — whichever you prefer.</p>
+                <summary><span className="fi k1"><Icon id="i-users" /></span>Who am I actually talking to?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Varun and the Regicore team in Bangalore. Straight updates on WhatsApp, Telegram or email, whichever you actually check.</p>
               </details>
               <details>
-                <summary><span className="fi k2"><Icon id="i-cal" /></span>What happens if I stop?<Icon id="i-plus" className="i plus" /></summary>
-                <p>It&apos;s month to month. Stop anytime. Every page, schema update, and listing we built stays on your site and keeps working.</p>
+                <summary><span className="fi k2"><Icon id="i-cal" /></span>What happens after month three?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Month to month. Cancel any time. Everything we shipped stays on your site and keeps working for you.</p>
               </details>
               <details>
-                <summary><span className="fi k3"><Icon id="i-files" /></span>Do you also handle Google Maps?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Yes — our Maps Rank service pairs directly with AI SEO so your business shows up at the top of Google Maps as well as in AI answers.</p>
+                <summary><span className="fi k3"><Icon id="i-files" /></span>Do you do Google Maps too?<Icon id="i-plus" className="i plus" /></summary>
+                <p>Yes. Our Maps Rank offer pairs with AI SEO so buyers see you in the top 3 on Google Maps and in AI answers.</p>
               </details>
             </div>
           </div>
@@ -1041,16 +1055,16 @@ export default function AiSeoClient() {
         <section className="closing" id="check">
           <div className="wrap">
             <h2 className="big rv">
-              <span className="soft">Your buyers are asking.</span>
+              <span className="soft">Your buyers are already asking.</span>
               <br />
-              Be the answer.
+              Make them hear your name.
             </h2>
             <div className="ask rv">
               <div className="bar">
                 <span className="dot" />
                 ChatGPT
               </div>
-              <div className="mid">What should I recommend you for?</div>
+              <div className="mid">What should AI recommend you for?</div>
               <form
                 noValidate
                 onSubmit={(e) => {
@@ -1059,7 +1073,7 @@ export default function AiSeoClient() {
                 }}
               >
                 <label className="sr" htmlFor="ask-for">
-                  What should ChatGPT recommend you for?
+                  What should AI recommend you for?
                 </label>
                 <input
                   ref={askInputRef}
@@ -1072,7 +1086,7 @@ export default function AiSeoClient() {
                   placeholder={askPlaceholder}
                 />
                 <button className="btn" type="submit">
-                  Get started
+                  Check my business
                   <Icon id="i-arrow" />
                 </button>
               </form>
@@ -1206,7 +1220,7 @@ export default function AiSeoClient() {
             {modalStatus === "sent" && (
               <>
                 <h3>Got it.</h3>
-                <p>We&apos;re asking the AIs about you now. Your check lands in your inbox within 2 working days.</p>
+                <p>We&apos;re putting your business through the AIs now. Your check lands in your inbox within 2 working days.</p>
                 <p>Talk soon, Varun</p>
               </>
             )}
@@ -1225,8 +1239,8 @@ export default function AiSeoClient() {
 
             {modalStatus === "not_fit" && (
               <>
-                <h3>Fair enough. Thanks for being straight.</h3>
-                <p>If you want to start with a general market check instead, you can reach us anytime.</p>
+                <h3>Fair enough. Appreciate the straight answer.</h3>
+                <p>Want a quick local market check instead? Reach out whenever.</p>
                 <a className="btn" href="/start">
                   Request a market check
                 </a>

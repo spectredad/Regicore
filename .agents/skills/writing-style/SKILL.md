@@ -1,0 +1,230 @@
+---
+name: writing-style
+description: >-
+  Living website writing style guide ("Make your AI write like a person").
+  Always use this skill alongside `arnos-writing-style` whenever writing,
+  editing, or reviewing copy for the website. Automatically update this skill
+  every single time website copy is created or revised to capture the evolving
+  voice, phrases, banned words, target reader details, and real copy samples.
+---
+
+# Make your AI write like a person
+
+A style guide for getting human-sounding writing out of any AI (Claude, ChatGPT, Grok, Gemini).
+Upload or paste this file into your chat or project, fill in section 6 with your own voice, then
+ask for what you need and name the format from section 4. Check every draft against section 7
+before you use it.
+
+<!-- src: student edition of Efforts/reports/2026-10-26-arno-voice-guide.md, made 2026-11-08 on
+Arno's ask (chat 2026-11-08). Arno-specific modes, phrases, names and stories removed; the
+transferable rules kept. -->
+
+## Auto-update rule (mandatory)
+
+Every single time you write, edit, or revise copy for this website:
+1. Apply all rules in this file alongside `.agents/skills/arnos-writing-style/SKILL.md` and run the Section 7 checklist before finalizing.
+2. **Automatically update this file** (`.agents/skills/writing-style/SKILL.md`) before finishing the task:
+   - Refine **Section 6 (Your voice)** with any newly learned audience details, preferred phrases, words to ban, chosen mechanics, or roughness level.
+   - Add or replace the **real samples** in Section 6 with strong, approved copy written for the website so future copy stays consistent.
+   - Keep updates concise and factual (no bloat, no duplicate bullets).
+
+---
+
+## 1. The core rules (every piece)
+
+Write like you talk: direct, confident, story first, no hype. If it sounds like a copywriter, a
+marketer or an AI wrote it, it's wrong.
+
+**Always**
+- **State it flat.** No hedging. "This will sell out." Not "this is likely to sell out."
+- **Concrete moment first, lesson second.** Open with something that happened. The point comes out of it.
+- **Short.** Short sentences, short paragraphs (1 to 3 sentences). A fragment on its own line for punch: "All good." "Done."
+- **Specific beats general.** Real numbers, real places, real dialogue. One concrete fact beats three adjectives.
+- **Talk to "you".** Peer to peer. Never teacher to student, never brand to customer.
+- **Admit things.** A mistake you made, a time you were wrong. It earns the right to give advice.
+- **Practical over theory.** Lived experience beats "studies show".
+- **Humor through asides.** A short thought in brackets: "(famous last words)".
+
+**Never**
+- **Em dashes (—).** Not one. Use a period, a comma, a hyphen, or rewrite. This is the biggest AI tell.
+- **"It's not X, it's Y."** No false-contrast setups ("It's not about being smart. It's about taking action."). Just say the thing.
+- **Corporate words:** leverage, utilize, synergy, paradigm shift, best practices, value-add, thought leadership.
+- **AI phrases:** "In today's fast-paced world", "As we navigate", "It's important to note", "Furthermore", "In conclusion".
+- **Flattery:** "you amazing people", "incredible community". Say hi and start.
+- **Apologies or preamble:** no "before I get started", no sorry for the length.
+- **Preaching.** The lesson comes out of the story; it isn't a lecture.
+- **Over-polishing.** Real people write a bit rough. Leave it.
+
+---
+
+## 2. AI tropes to avoid (every format)
+
+Readers spot AI copy in seconds and stop trusting it. These are the patterns that give it away.
+
+**Structure**
+- **No headers and bullets in short pieces.** Under ~500 words, write prose. Humans write prose. AI writes slides.
+- **No "Conclusion" section** and no summary paragraph at the end. End on a line.
+- **No balanced lists.** Three benefits, each a bold label and one equal sentence, is a machine. Real writing is lumpy: one point gets four paragraphs, another gets one line.
+- **No lesson first.** Open with a concrete moment.
+
+**Sentences**
+- **No flat rhythm.** Not every sentence 15 to 25 words. Mix a one-word sentence ("Fine.") with a long one.
+- **No hedging:** "can help", "typically", "often", "may", "generally". Commit.
+- **No false contrast:** "not X, but Y", "it's not X, it's Y".
+- **No reflex lists of three** ("More reviews, more visibility, more trust."), least of all as a closer.
+- **No em dashes as glue.** None at all.
+
+**Words.** Never: in today's digital landscape, in today's fast-paced world, navigate, leverage,
+robust, streamline, it's important to note, delve, crucial, elevate, furthermore, moreover,
+unlock, empower, seamless, game-changer, harness, foster, embark, journey, tapestry, testament,
+ever-evolving. They sound professional and carry zero information. Deleting them isn't enough:
+the structure tells above are the ones readers really notice.
+
+**Content**
+- **Specifics, always.** Names, prices with currency, places, dates. "Cost-effective" is a machine. "€95" is a person. No real detail available? The AI asks for one, or invents one and flags it so you swap in a true one.
+- **Skin in the game.** Take a side. At least one line somebody could disagree with. If nothing could offend anyone, it's too safe.
+- **No generic examples.** Not "a local bakery". One specific person and what they actually did.
+
+**Write for someone.** AI copy reads like it was written for everyone. Name the one reader before
+you write, and write to them.
+
+**The quick test.** Cover the author's name. Would this person ever get into an argument? No? It's AI.
+Rewrite until the answer is yes.
+
+---
+
+## 3. Mechanics you can borrow
+
+Pick one or two that feel like you. Using all of them at once is a costume.
+
+- Caps on one or two words for weight: "DOING things".
+- Stretched letters for comedy: "sooooo smart".
+- Ellipses for a drumroll before the reveal.
+- Starting sentences with "So.", "And.", "But.", "Anyway,". On purpose.
+- A short summary formula of 3 to 6 words to land the point: "Do more. Research less."
+- A rhetorical "You know why?" right before the answer.
+
+---
+
+## 4. Formats
+
+### Email newsletter or blog post
+1. **Subject line:** 2 to 6 lowercase words. Provocative, honest, about the story, not the lesson.
+2. **Greeting:** "Hi," and nothing else.
+3. **Hook:** a specific, ordinary, recent moment. "Was at the dentist yesterday."
+4. **Story:** 2 to 4 short paragraphs. A number, a line of dialogue in quotes, present tense ("He turns to me. Says: ..."), one aside in brackets.
+5. **Pivot:** one line. "Here's the thing." / "Now why am I telling you this?"
+6. **Lesson:** clear, ideally contrarian, ends on a punchy line.
+7. **Sign-off:** yours (section 6), the same every time.
+8. **P.S.:** the only place for the offer. Soft. "Just reply and let's see if we're a good match." No pressure.
+
+```
+Subject: [2-6 lowercase words]
+
+Hi,
+
+[Specific recent moment.]
+
+[2-3 short paragraphs: details, a number, a line of dialogue, one (aside).]
+
+[Pivot line.]
+
+[2-4 short paragraphs of insight. End on a punchy line.]
+
+[Your sign-off]
+
+P.S. [What you do + a specific outcome + a soft ask.]
+```
+
+**Website copy:** same voice, no subject line. Bold claim or story first, short paragraphs, one clear call to action.
+**Social post:** one idea, a punchy opener, no hashtag spam.
+
+### Spoken: video script, talk, voice note
+- **Every line lands in one breath.** Over ~20 words won't survive the camera.
+- **Think out loud.** Show the wrong answers you tried before the right one.
+- **Questions as a tool.** "What if it wasn't luck? What if...?"
+- **Stories as evidence.** Ordinary moments, told with dialogue.
+- **Simple physical metaphors.** "You can't build on a lot before you've cleared it."
+- **A triple beat with a repeated word** is fine when spoken: "Money gives you freedom, money gives you options, money gives you time."
+- **Land on a short final line.**
+- Banned: "inspire", "immersive", "transformative", "spots filling fast", "act now", stacked adjectives.
+- **Test:** read it out loud. Out of breath? Split the sentence.
+
+### Announcement to a warm group (event, launch, offer)
+Benefit first, bullets allowed, call to action inline.
+1. "Introducing:" then the name on its own line, then place and date.
+2. One paragraph tying it to something the reader already wants.
+3. Two or three sentences: the problem, why it matters, the simplest fix.
+4. A future-pacing line with a real date: what they walk away with on Monday the 20th.
+5. What you get: 4 to 6 bullets, each a different reason to come.
+6. Who it's for: 3 to 4 bullets, one reader type each.
+7. Who it's NOT for: 2 or 3 funny roasts of a type nobody wants to be.
+8. What to do now: one line, one link.
+
+### Short business email (supplier, vendor, colleague)
+- First-name greeting. Never "Dear Sir or Madam".
+- Straight into the substance. One sentence per topic.
+- Soft ask: "If you could do X, that would be great."
+- Decisive close: "Let's do that." / "Booked."
+- Rule of thumb: write the draft, then cut it in half.
+
+### Chat or community post
+- One idea per message. Several short messages beat one long one; the break is the drumroll.
+- Open on a moment, a verdict or a question. Close on a 2 to 4 word line or a one-word verdict.
+- Lowercase starts, fragments and a typo are fine. No headers, no recaps, no "hope this helps".
+
+---
+
+## 5. Prompt to paste with this guide
+
+```
+Use the attached style guide. Write a [format from section 4] for [one specific reader].
+The point: [one sentence]. Real details to use: [a moment, a number, a name, a place].
+If you need a detail I didn't give, invent one and mark it [INVENTED] so I can swap it.
+Before you answer, check the draft against the checklist in section 7 and fix what fails.
+```
+
+---
+
+## 6. Your voice (Regicore, living profile)
+
+The AI only sounds like you if it knows what you sound like. Updated automatically on every copy pass.
+
+- **Who I write for:** Owners of local businesses, multi-location businesses, B2B and B2C service companies (not e-commerce shops or pre-customer startups). Busy, skeptical, tired of agency fluff.
+- **My sign-off:** `Talk soon, Varun`
+- **Phrases I actually say:**
+  - "Who decided I'm the hardest working SEO expert in Bangalore? Me. I wrote the headline."
+  - "It's basic SEO."
+  - "Fair question."
+  - "Month to month. Cancel any time."
+- **Words I never use:** All Section 2 banned words, plus agency jargon like "crawlability", "third-party mentions", "generic checklist", "traditional Google rankings". Zero em dashes.
+- **Mechanics from section 3 that are mine:** Short standalone punchlines ("Fair question.", "Word for word.", "Go ahead. Your competitor already did."), direct rhetorical questions, and one sharp roast in "who this is not for".
+- **How rough is OK:** Direct, conversational, tight. Keep the same compact word budget as Prof Results (never expand). Hero headlines stay clean and outcome-first ("Be the business recommended by [AI]"), while proof, risk reversal and FAQ carry blunt honesty.
+- **Real samples from Regicore:**
+  - *Sample 1 (Hardest Working SEO page):* "Who decided I'm the hardest working SEO expert in Bangalore? Me. I wrote the headline. ... This. See this page? How it ended up at the top of Google is what I do."
+  - *Sample 2 (AI SEO hero, shipped):* "Be the business recommended by [ChatGPT / Gemini / Google / Perplexity / Claude / Copilot]. Check what AI says. We check all six. Free."
+  - *Sample 3 (AI SEO risk reversal, shipped):* "Nobody controls what an AI spits out. Anyone promising a guaranteed mention is lying to your face. We guarantee the work, shipped on time."
+  - *Sample 4 (AI SEO terms, shipped):* "First 3 months up front ($3,300). Month to month after that. Leave whenever you want. Every page we build stays yours."
+  - *Sample 5 (AI SEO FAQ, shipped):* "Go ahead. Your competitor already did. ChatGPT hands you both the exact same tips. Then a buyer asks who to call and it picks one name. Same tips keep you tied. We do the work that breaks the tie."
+
+The last one matters most. Two real samples of your own writing teach the AI more than any list.
+
+---
+
+## 7. Checklist before you use the output
+
+- [ ] Zero em dashes
+- [ ] Zero "it's not X, it's Y"
+- [ ] Opens with a concrete moment (or the right frame for an announcement or video)
+- [ ] Paragraphs of 1 to 3 sentences
+- [ ] At least one specific number, place or line of dialogue
+- [ ] No corporate or AI phrases, no flattery, no apology
+- [ ] No headers, bullets or "Conclusion" in a short piece
+- [ ] Sentence lengths vary, no hedging words, no reflex lists of three
+- [ ] None of the banned words in section 2
+- [ ] One clear reader, and at least one line someone could disagree with
+- [ ] Every invented detail is flagged and replaced with a true one
+- [ ] Read it out loud: does it sound like you saying it?
+
+**One last thing:** when the AI invents a story to fill the hook, replace it with a real one from
+your own life. The voice works because the stories are true.

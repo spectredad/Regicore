@@ -116,7 +116,7 @@ export default function Pricing() {
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed text-muted mb-3">
-                  We audit 50 real buyer questions across ChatGPT, Gemini, Perplexity, Claude, and Google AI, then publish targeted articles and local comparison pages, fix your listings and schema, and re-check every AI platform each month so your business is the one recommended.
+                  We put 50 real buyer questions to ChatGPT, Gemini, Perplexity, Claude and Google AI. Then we publish the pages, fix your listings and schema, and re-check every AI each month so the answer is you.
                 </p>
               </div>
 
@@ -132,7 +132,7 @@ export default function Pricing() {
                 </div>
                 <div className="py-3.5 flex items-center justify-between gap-3">
                   <span className="text-muted">Terms</span>
-                  <span className="font-medium text-ink text-right">Month to month · Free AI check first</span>
+                  <span className="font-medium text-ink text-right">First 3 months up front ($3,300), then month to month · Free AI check first</span>
                 </div>
                 <div className="py-3.5 flex items-center justify-between gap-3">
                   <span className="text-muted">Exclusivity</span>

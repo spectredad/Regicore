@@ -10,9 +10,9 @@ const sourceSerif = Source_Serif_4({
   display: "swap",
 });
 
-const title = "Get Your Business Recommended by ChatGPT | Regicore";
+const title = "Be the Business Recommended by ChatGPT | Regicore";
 const description =
-  "When your customers ask ChatGPT, Gemini or Google's AI who to call, Regicore does the work to make the answer you. $1,100 a month. Free AI check first.";
+  "When buyers ask ChatGPT, Gemini or Google's AI who to hire, Regicore does the work so they hear your name. $1,100 a month ($3,300 first 3 months up front). Free AI check first.";
 
 export const metadata: Metadata = {
   title,
@@ -20,16 +20,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/ai-seo" },
   openGraph: {
     type: "website",
-    title: "Get your business recommended by ChatGPT",
-    description: "Your customers ask AI who to call. Regicore makes the answer you. Free AI check first.",
+    title: "Be the business recommended by ChatGPT",
+    description: "Your buyers ask AI who to hire. Regicore makes them hear your name. Free AI check first.",
     url: "/services/ai-seo",
     siteName: "Regicore",
     images: [{ url: "/icon-512.png", width: 512, height: 512, alt: "Regicore" }],
   },
   twitter: {
     card: "summary",
-    title: "Get your business recommended by ChatGPT",
-    description: "Your customers ask AI who to call. Regicore makes the answer you. Free AI check first.",
+    title: "Be the business recommended by ChatGPT",
+    description: "Your buyers ask AI who to hire. Regicore makes them hear your name. Free AI check first.",
     images: ["/icon-512.png"],
   },
 };
