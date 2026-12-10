@@ -107,10 +107,6 @@ export default function Pricing() {
                   <span className="text-muted">Terms</span>
                   <span className="font-medium text-ink text-right">First 3 months up front ($3,300), then month to month · Free AI check first</span>
                 </div>
-                <div className="py-3.5 flex items-center justify-between gap-3">
-                  <span className="text-muted">Exclusivity</span>
-                  <span className="font-medium text-ink text-right">One business per niche in each city</span>
-                </div>
               </div>
             </div>
 
