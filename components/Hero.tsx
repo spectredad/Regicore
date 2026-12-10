@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 const QUERY_EXAMPLES = [
   "top best clocks in Austin, Texas",
@@ -35,7 +35,6 @@ function GoogleMapsPin() {
 }
 
 export default function Hero() {
-  const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
   const [placeholder, setPlaceholder] = useState(QUERY_EXAMPLES[0]);
@@ -80,11 +79,8 @@ export default function Hero() {
     return () => window.clearTimeout(timer);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const trimmed = query.trim();
-    router.push(trimmed ? `/start?q=${encodeURIComponent(trimmed)}` : "/start");
-  };
+  const trimmed = query.trim();
+  const startHref = trimmed ? `/start?q=${encodeURIComponent(trimmed)}` : "/start";
 
   return (
     <section className="bg-midnight px-4 pt-24 pb-12 sm:px-6 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20">
@@ -111,7 +107,8 @@ export default function Hero() {
           </p>
 
           <form
-            onSubmit={handleSubmit}
+            action="/start"
+            method="get"
             className="flex flex-col items-stretch gap-2.5 rounded-[14px] border border-ink/10 bg-paper p-2 transition-colors focus-within:border-ink/25 focus-within:bg-surface-elevated sm:flex-row sm:items-center sm:p-1.5 sm:pl-3.5"
           >
             <div className="flex min-w-0 flex-1 items-center gap-2.5 px-1.5 py-1 sm:px-0 sm:py-0">
@@ -134,6 +131,7 @@ export default function Hero() {
               <input
                 ref={inputRef}
                 id="hero-maps-query"
+                name="q"
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
@@ -142,13 +140,13 @@ export default function Hero() {
               />
             </div>
 
-            <button
-              type="submit"
+            <Link
+              href={startHref}
               className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-ink px-4.5 py-2.5 text-[13.5px] font-medium text-paper transition-opacity hover:opacity-85"
             >
               <span>Get started</span>
               <span aria-hidden="true">→</span>
-            </button>
+            </Link>
           </form>
         </div>
 
