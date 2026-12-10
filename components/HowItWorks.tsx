@@ -1,7 +1,3 @@
-"use client";
-
-import { useEffect, useRef } from "react";
-
 const steps = [
   {
     stepLabel: "Step 1",
@@ -61,23 +57,12 @@ const steps = [
 ];
 
 export default function HowItWorks() {
-  const sectionRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")),
-      { threshold: 0.08 }
-    );
-    sectionRef.current?.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <section id="how-it-works" className="scroll-mt-20 bg-paper px-5 pt-8 pb-10 sm:pt-10 sm:pb-12 lg:pt-12 lg:pb-14 border-t border-line-low" ref={sectionRef}>
+    <section id="how-it-works" className="scroll-mt-20 bg-paper px-5 pt-8 pb-10 sm:pt-10 sm:pb-12 lg:pt-12 lg:pb-14 border-t border-line-low">
       <div className="mx-auto max-w-7xl">
 
         {/* Section eyebrow pill */}
-        <div className="reveal flex justify-center mb-8">
+        <div className="flex justify-center mb-8">
           <span className="inline-flex items-center gap-2 rounded-full border border-line bg-surface-elevated px-4 py-1.5 text-[11px] font-semibold uppercase tracking-widest text-ink/55">
             <svg className="w-3.5 h-3.5 text-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
@@ -87,14 +72,14 @@ export default function HowItWorks() {
         </div>
 
         {/* Headline */}
-        <div className="reveal text-center mb-4">
+        <div className="text-center mb-4">
           <h2 className="font-display text-4xl sm:text-5xl font-medium leading-[1.1] tracking-[-0.03em] text-ink">
             From market check to <em>monthly results</em>
           </h2>
         </div>
 
         {/* Intro line */}
-        <div className="reveal text-center mb-14 sm:mb-16">
+        <div className="text-center mb-14 sm:mb-16">
           <p className="text-base sm:text-lg text-muted leading-relaxed max-w-xl mx-auto">
             Here’s how Maps Rank works.
           </p>
@@ -102,11 +87,10 @@ export default function HowItWorks() {
 
         {/* 4-Column Card Grid (matching the second reference image) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 lg:gap-6">
-          {steps.map((step, i) => (
+          {steps.map((step) => (
             <div
               key={step.num}
-              className="reveal rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-6 xl:p-8 flex flex-col shadow-[0_4px_24px_rgba(15,23,42,0.04)] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(15,23,42,0.08)] hover:-translate-y-1"
-              style={{ transitionDelay: `${i * 90}ms` }}
+              className="rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-6 xl:p-8 flex flex-col shadow-[0_4px_24px_rgba(15,23,42,0.04)] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(15,23,42,0.08)] hover:-translate-y-1"
             >
               {/* Step indicator */}
               <div>

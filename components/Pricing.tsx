@@ -1,25 +1,10 @@
-"use client";
-
-import { useEffect, useRef } from "react";
-
 export default function Pricing() {
-  const sectionRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")),
-      { threshold: 0.08 }
-    );
-    sectionRef.current?.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <section id="pricing" className="scroll-mt-20 bg-paper px-5 pt-8 pb-10 sm:pt-10 sm:pb-14 lg:pt-12 lg:pb-16 text-ink border-t border-line-low" ref={sectionRef}>
+    <section id="pricing" className="scroll-mt-20 bg-paper px-5 pt-8 pb-10 sm:pt-10 sm:pb-14 lg:pt-12 lg:pb-16 text-ink border-t border-line-low">
       <div className="mx-auto max-w-7xl">
 
         {/* Minimal Anthropic-style top sprout icon */}
-        <div className="reveal flex justify-center mb-6">
+        <div className="flex justify-center mb-6">
           <svg className="w-9 h-9 text-ink/75" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5">
             <path strokeLinecap="round" strokeLinejoin="round" d="M16 27V13M16 13C16 8.5 11 6.5 6.5 9.5C6.5 14.5 11.5 16.5 16 13ZM16 13C16 8.5 21 6.5 25.5 9.5C25.5 14.5 20.5 16.5 16 13Z" />
             <path strokeLinecap="round" strokeLinejoin="round" d="M11 27H21" />
@@ -27,21 +12,21 @@ export default function Pricing() {
         </div>
 
         {/* Section Headline */}
-        <div className="reveal text-center mb-4">
+        <div className="text-center mb-4">
           <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-[-0.035em] text-ink leading-[1.08]">
             Local SEO or AI SEO?
           </h2>
         </div>
 
         {/* Intro line */}
-        <div className="reveal text-center mb-8 sm:mb-10 max-w-2xl mx-auto">
+        <div className="text-center mb-8 sm:mb-10 max-w-2xl mx-auto">
           <p className="text-base sm:text-lg text-muted leading-relaxed">
             Start with Maps Rank to win Google Maps, or choose AI SEO to get recommended by ChatGPT, Gemini, and Perplexity.
           </p>
         </div>
 
         {/* Top Centered Action Button */}
-        <div className="reveal flex items-center justify-center gap-3 mb-12 sm:mb-16">
+        <div className="flex items-center justify-center gap-3 mb-12 sm:mb-16">
           <a
             href="/start"
             className="rounded-xl bg-ink text-paper font-sans text-xs sm:text-sm font-semibold uppercase tracking-wider py-3 px-6 shadow hover:bg-teal transition-colors duration-200"
@@ -53,7 +38,7 @@ export default function Pricing() {
 
 
         {/* Two Side-by-Side Pricing Cards */}
-        <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
 
           {/* LEFT CARD — Maps Rank */}
           <div className="rounded-3xl border border-line-low bg-surface-elevated p-5 sm:p-7 lg:p-9 shadow-[0_4px_30px_rgba(15,23,42,0.04)] flex flex-col justify-between h-full">

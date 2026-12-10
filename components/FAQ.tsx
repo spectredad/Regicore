@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 
 interface FAQItem {
   q: string;
@@ -51,28 +51,18 @@ const faqList: FAQItem[] = [
 ];
 
 export default function FAQ() {
-  const sectionRef = useRef<HTMLElement>(null);
   const [openIndex, setOpenIndex] = useState<number | null>(0); // First item open by default like screenshot
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")),
-      { threshold: 0.08 }
-    );
-    sectionRef.current?.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
 
   const toggle = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
   return (
-    <section id="faq" className="bg-paper px-5 py-20 sm:py-28 lg:py-36 text-ink border-t border-line-low" ref={sectionRef}>
+    <section id="faq" className="bg-paper px-5 py-20 sm:py-28 lg:py-36 text-ink border-t border-line-low">
       <div className="mx-auto max-w-6xl">
         
         {/* Section Eyebrow */}
-        <div className="reveal mb-6">
+        <div className="mb-6">
           <p className="section-label text-ink/55">08 FREQUENTLY ASKED QUESTIONS</p>
         </div>
 
@@ -80,7 +70,7 @@ export default function FAQ() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           
           {/* Left Column (Sticky Title & Support link) */}
-          <div className="lg:col-span-4 reveal lg:sticky lg:top-24">
+          <div className="lg:col-span-4 lg:sticky lg:top-24">
             <h2 className="font-display text-4xl sm:text-5xl font-medium tracking-tight text-ink leading-[1.08] mb-6">
               A few things <br className="hidden sm:block" />
               you’ll want to know
@@ -97,7 +87,7 @@ export default function FAQ() {
           </div>
 
           {/* Right Column (Accordion List) */}
-          <div className="lg:col-span-8 reveal border-t border-line-low divide-y divide-line-low">
+          <div className="lg:col-span-8 border-t border-line-low divide-y divide-line-low">
             {faqList.map((item, i) => {
               const isOpen = openIndex === i;
               return (

@@ -48,19 +48,9 @@ const leakCards = [
 ];
 
 export default function TrustExtras() {
-  const sectionRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLElement | null)[]>([]);
   const [hoverIndex, setHoverIndex] = useState<number | null>(null);
   const [mobileActiveIndex, setMobileActiveIndex] = useState<number | null>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => entries.forEach((entry) => entry.isIntersecting && entry.target.classList.add("in")),
-      { threshold: 0.1 },
-    );
-    sectionRef.current?.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-    return () => observer.disconnect();
-  }, []);
 
   // IntersectionObserver for mobile scroll activation
   useEffect(() => {
@@ -92,9 +82,9 @@ export default function TrustExtras() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="bg-navy text-ink px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+    <section className="bg-navy text-ink px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-5xl">
-        <div className="mx-auto max-w-2xl text-center reveal">
+        <div className="mx-auto max-w-2xl text-center">
           <p className="section-label text-ink/55">Where the calls go</p>
           <h2 className="mt-3 font-display text-balance text-3xl font-medium leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-5xl">
             Fix voicemail before you buy another click.
@@ -104,7 +94,7 @@ export default function TrustExtras() {
           </p>
         </div>
 
-        <div className="mt-8 overflow-hidden rounded-2xl border border-midnight/10 bg-navy-elevated reveal sm:mt-10 sm:rounded-3xl lg:mt-12 shadow-[0_4px_30px_rgba(15,23,42,0.04)]">
+        <div className="mt-8 overflow-hidden rounded-2xl border border-midnight/10 bg-navy-elevated sm:mt-10 sm:rounded-3xl lg:mt-12 shadow-[0_4px_30px_rgba(15,23,42,0.04)]">
           <div className="grid md:grid-cols-3">
             {leakCards.map((card, index) => {
               const isActive =
