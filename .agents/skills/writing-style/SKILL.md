@@ -206,7 +206,7 @@ The AI only sounds like you if it knows what you sound like. Updated automatical
   - *Sample 3 (AI SEO risk reversal, shipped):* "Nobody controls what an AI spits out. Anyone promising a guaranteed mention is lying to your face. We guarantee the work, shipped on time."
   - *Sample 4 (AI SEO terms, shipped):* "First 3 months up front ($3,300). Month to month after that. Leave whenever you want. Every page we build stays yours."
   - *Sample 5 (AI SEO FAQ, shipped):* "Go ahead. Your competitor already did. ChatGPT hands you both the exact same tips. Then a buyer asks who to call and it picks one name. Same tips keep you tied. We do the work that breaks the tie."
-  - *Sample 6 (Homepage, shipped):* "Your buyers are searching. They just aren't seeing you. ... Show up first. Let your rivals fight over page two." (Note: say "startups without customers yet", not "without proof yet".)
+  - *Sample 6 (Homepage, shipped):* "Your buyers already searched. They called someone else. ... Wrong opening hours and 4 reviews from 2022. People skip straight to the business right above you." (Watch-outs learned: kill hidden contrast setups like "They're searching. They just aren't seeing you" or "They don't X. They Y", kill 3-item lists like "old hours, blurry photos and stale reviews", and say "startups without customers yet", not "without proof yet".)
 
 The last one matters most. Two real samples of your own writing teach the AI more than any list.
 

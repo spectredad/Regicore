@@ -6,7 +6,7 @@ const leakCards = [
   {
     number: "01",
     title: "They call the top three.",
-    body: "Someone searches “emergency plumber near me.” Three businesses show up on Google Maps. If you’re number seven, you might as well be closed.",
+    body: "Someone types “emergency plumber near me.” Three businesses show up on Google Maps. Number seven gets zero calls.",
     // Warm Editorial Forest — Deep Signature Teal
     gradientStyle: {
       backgroundColor: "#1d635e",
@@ -19,8 +19,8 @@ const leakCards = [
   },
   {
     number: "02",
-    title: "Your profile looks dead.",
-    body: "Old hours, three blurry photos and a handful of stale reviews. The buyer doesn’t dig deeper. They tap the competitor right above you.",
+    title: "Half-built profile.",
+    body: "Wrong opening hours and 4 reviews from 2022. People skip straight to the business right above you.",
     // Warm Editorial Forest — Deep Pine
     gradientStyle: {
       backgroundColor: "#144743",
@@ -33,8 +33,8 @@ const leakCards = [
   },
   {
     number: "03",
-    title: "AI names someone else.",
-    body: "“Best roofer in Austin?” That’s the whole prompt. ChatGPT picks one name, and that business gets the call.",
+    title: "AI picks one name.",
+    body: "“Best roofer in Austin?” ChatGPT gives them one name to call. If it names your rival, they get the job.",
     // Warm Editorial Forest — Forest Charcoal
     gradientStyle: {
       backgroundColor: "#0f1d1c",
@@ -85,12 +85,12 @@ export default function TrustExtras() {
     <section className="bg-navy text-ink px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-5xl">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="section-label text-ink/55">Where your buyers go</p>
+          <p className="section-label text-ink/55">Why they call your rival</p>
           <h2 className="mt-3 font-display text-balance text-3xl font-medium leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-5xl">
-            Your buyers are searching. They just aren&apos;t seeing you.
+            Your buyers already searched. They called someone else.
           </h2>
           <p className="mx-auto mt-3.5 max-w-xl text-pretty text-sm leading-relaxed text-ink/65 sm:mt-4 sm:text-base">
-            Three places you lose the job before your phone even rings.
+            Here is where the calls actually go.
           </p>
         </div>
 
