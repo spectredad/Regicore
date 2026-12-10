@@ -7,13 +7,13 @@ const leakCards = [
     number: "01",
     title: "They call the top three.",
     body: "Someone types “emergency plumber near me.” Three businesses show up on Google Maps. Number seven gets zero calls.",
-    // Warm Editorial Forest — Deep Signature Teal
+    // Warm Editorial Forest — Light Mint Teal
     gradientStyle: {
-      backgroundColor: "#1d635e",
+      backgroundColor: "#e7f2f0",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(231, 242, 240, 0.35) 0%, transparent 55%),
-        radial-gradient(circle 190px at 15% 85%, rgba(15, 29, 28, 0.72) 0%, transparent 65%),
-        linear-gradient(135deg, #1d635e 0%, #164e4a 55%, #0f1d1c 100%)
+        radial-gradient(ellipse 85% 70% at 85% 15%, rgba(255, 255, 255, 0.85) 0%, transparent 60%),
+        radial-gradient(circle 200px at 15% 85%, rgba(29, 99, 94, 0.16) 0%, transparent 70%),
+        linear-gradient(135deg, #f1f8f6 0%, #dfeeea 55%, #cce3dd 100%)
       `,
     },
   },
@@ -21,13 +21,13 @@ const leakCards = [
     number: "02",
     title: "Half-built profile.",
     body: "Wrong opening hours and 4 reviews from 2022. People skip straight to the business right above you.",
-    // Warm Editorial Forest — Deep Pine
+    // Warm Editorial Forest — Light Sage
     gradientStyle: {
-      backgroundColor: "#144743",
+      backgroundColor: "#eaf4f1",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(196, 224, 219, 0.3) 0%, transparent 55%),
-        radial-gradient(circle 190px at 15% 85%, rgba(12, 26, 25, 0.8) 0%, transparent 65%),
-        linear-gradient(135deg, #18534e 0%, #123e3b 55%, #0f1d1c 100%)
+        radial-gradient(ellipse 85% 70% at 85% 15%, rgba(255, 255, 255, 0.85) 0%, transparent 60%),
+        radial-gradient(circle 200px at 15% 85%, rgba(29, 99, 94, 0.14) 0%, transparent 70%),
+        linear-gradient(135deg, #f3f9f7 0%, #e3f1ed 55%, #d2e7e2 100%)
       `,
     },
   },
@@ -35,13 +35,13 @@ const leakCards = [
     number: "03",
     title: "AI picks one name.",
     body: "“Best roofer in Austin?” ChatGPT gives them one name to call. If it names your rival, they get the job.",
-    // Warm Editorial Forest — Forest Charcoal
+    // Warm Editorial Forest — Pale Eucalyptus
     gradientStyle: {
-      backgroundColor: "#0f1d1c",
+      backgroundColor: "#e4f1ee",
       backgroundImage: `
-        radial-gradient(ellipse 90% 70% at 85% 20%, rgba(29, 99, 94, 0.55) 0%, transparent 55%),
-        radial-gradient(circle 190px at 15% 85%, rgba(10, 20, 19, 0.9) 0%, transparent 65%),
-        linear-gradient(135deg, #163331 0%, #112624 50%, #0f1d1c 100%)
+        radial-gradient(ellipse 85% 70% at 85% 15%, rgba(255, 255, 255, 0.85) 0%, transparent 60%),
+        radial-gradient(circle 200px at 15% 85%, rgba(29, 99, 94, 0.18) 0%, transparent 70%),
+        linear-gradient(135deg, #eff7f5 0%, #dcece8 55%, #c7e0da 100%)
       `,
     },
   },
@@ -115,9 +115,9 @@ export default function TrustExtras() {
                     index > 0 ? "border-t border-midnight/10 md:border-l md:border-t-0" : ""
                   }`}
                 >
-                  {/* Dark Pastel Smoky Aura Overlay */}
+                  {/* Light Mint Green Aura Overlay */}
                   <div
-                    className={`absolute inset-0 transition-opacity duration-600 ease-out pointer-events-none ${
+                    className={`absolute inset-0 transition-opacity duration-500 ease-out pointer-events-none ${
                       isActive ? "opacity-100" : "opacity-0"
                     }`}
                     style={card.gradientStyle}
@@ -128,16 +128,12 @@ export default function TrustExtras() {
                   <div className="relative z-10">
                     <p
                       className={`font-display text-3xl font-medium tracking-[-0.04em] sm:text-4xl lg:text-5xl transition-colors duration-500 ${
-                        isActive ? "text-white" : "text-ink"
+                        isActive ? "text-teal" : "text-ink"
                       }`}
                     >
                       {card.number}
                     </p>
-                    <h3
-                      className={`mt-4 sm:mt-5 max-w-[16rem] font-display text-xl font-medium leading-snug tracking-[-0.02em] sm:text-2xl transition-colors duration-500 ${
-                        isActive ? "text-white" : "text-ink"
-                      }`}
-                    >
+                    <h3 className="mt-4 sm:mt-5 max-w-[16rem] font-display text-xl font-medium leading-snug tracking-[-0.02em] sm:text-2xl text-ink">
                       {card.title}
                     </h3>
                   </div>
@@ -145,7 +141,7 @@ export default function TrustExtras() {
                   {/* Bottom Content: Body */}
                   <p
                     className={`relative z-10 max-w-sm text-sm leading-relaxed transition-colors duration-500 ${
-                      isActive ? "text-white/90" : "text-ink/65"
+                      isActive ? "text-ink/85" : "text-ink/65"
                     }`}
                   >
                     {card.body}
