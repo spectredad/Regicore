@@ -1,10 +1,11 @@
 // lib/content.ts — single source of truth for all Regicore copy
 
 export const nav = [
-  { label: "AI Intake", href: "/#intake" },
   { label: "How It Works", href: "/#how-it-works" },
+  { label: "Results", href: "/#rising-sun-heading" },
+  { label: "AI SEO", href: "/services/ai-seo" },
   { label: "Pricing", href: "/#pricing" },
-  { label: "Company", href: "/company" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 export const services = [

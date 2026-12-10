@@ -73,11 +73,16 @@ export default function Difference() {
             </div>
 
             <div className="rounded-2xl bg-surface p-3 sm:p-4">
-              <div className="overflow-hidden rounded-xl border border-line-low bg-paper" aria-label={`${isAfter ? "After" : "Before"} Regicore comparison result`}>
+              <div className="relative overflow-hidden rounded-xl border border-line-low bg-paper" aria-label={`${isAfter ? "After" : "Before"} Regicore comparison result`}>
                 <img
-                  src={isAfter ? comparisonImages.after : comparisonImages.before}
-                  alt={`${isAfter ? "After" : "Before"} Regicore map ranking comparison`}
-                  className="block h-auto w-full object-cover"
+                  src={comparisonImages.before}
+                  alt="Before Regicore map ranking comparison"
+                  className={`block h-auto w-full object-cover ${isAfter ? "hidden" : ""}`}
+                />
+                <img
+                  src={comparisonImages.after}
+                  alt="After Regicore map ranking comparison"
+                  className={`block h-auto w-full object-cover ${isAfter ? "" : "hidden"}`}
                 />
               </div>
             </div>

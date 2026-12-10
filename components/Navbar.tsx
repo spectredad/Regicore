@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { nav } from "@/lib/content";
 
 export default function Navbar() {
@@ -65,17 +66,17 @@ export default function Navbar() {
         } ${isScrolled ? "scrolled" : ""}`}
       >
         <div className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-          <a
+          <Link
             href="/"
             className="font-display text-[20px] font-semibold text-ink tracking-[-0.01em] hover:text-teal transition-colors duration-300"
             aria-label="Regicore home"
           >
             Regicore
             <span className="text-teal">.</span>
-          </a>
+          </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
+          <nav className="hidden md:flex items-center gap-6 lg:gap-8" aria-label="Main navigation">
             {nav.map((item, i) => (
               <a
                 key={item.href}
@@ -93,19 +94,25 @@ export default function Navbar() {
             ))}
             <a
               href="/start"
-              className="bg-soft-white text-midnight text-[12px] font-semibold tracking-[0.08em] uppercase px-5 py-2.5 hover:bg-sand transition-colors duration-300"
+              className="rounded-full bg-ink text-paper text-[12px] font-semibold tracking-[0.06em] uppercase px-5 py-2.5 hover:bg-teal transition-colors duration-300"
             >
-              Work with us
+              Free market check
             </a>
           </nav>
 
           {/* Mobile CTA */}
-          <div className="md:hidden flex items-center">
+          <div className="md:hidden flex items-center gap-4">
+            <a
+              href="/services/ai-seo"
+              className="text-[13px] font-medium text-muted hover:text-ink transition-colors"
+            >
+              AI SEO
+            </a>
             <a
               href="/start"
-              className="bg-soft-white text-midnight text-[12px] font-semibold tracking-[0.08em] uppercase px-4 py-2 hover:bg-sand transition-colors duration-300"
+              className="rounded-full bg-ink text-paper text-[12px] font-semibold tracking-[0.06em] uppercase px-4 py-2 hover:bg-teal transition-colors duration-300"
             >
-              Contact
+              Get started
             </a>
           </div>
         </div>
