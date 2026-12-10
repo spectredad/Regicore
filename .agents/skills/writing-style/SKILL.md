@@ -197,7 +197,7 @@ The AI only sounds like you if it knows what you sound like. Updated automatical
   - "It's basic SEO."
   - "Fair question."
   - "Month to month. Cancel any time."
-- **Words I never use:** All Section 2 banned words, plus agency jargon like "crawlability", "third-party mentions", "generic checklist", "traditional Google rankings". Zero em dashes.
+- **Words I never use:** All Section 2 banned words, plus agency jargon like "crawlability", "third-party mentions", "generic checklist", "traditional Google rankings". Zero em dashes. Never mention retired offers (AI receptionist, AI voice callers, missed-call answering, call recordings, or the old $3,500 Full System). Active offers only: Maps Rank ($750/mo) and AI SEO ($1,100/mo, $3,300 first 3 months up front).
 - **Mechanics from section 3 that are mine:** Short standalone punchlines ("Fair question.", "Word for word.", "Go ahead. Your competitor already did."), direct rhetorical questions, and one sharp roast in "who this is not for".
 - **How rough is OK:** Direct, conversational, tight. Keep the same compact word budget as Prof Results (never expand). Hero headlines stay clean and outcome-first ("Be the business recommended by [AI]"), while proof, risk reversal and FAQ carry blunt honesty.
 - **Real samples from Regicore:**
@@ -206,6 +206,7 @@ The AI only sounds like you if it knows what you sound like. Updated automatical
   - *Sample 3 (AI SEO risk reversal, shipped):* "Nobody controls what an AI spits out. Anyone promising a guaranteed mention is lying to your face. We guarantee the work, shipped on time."
   - *Sample 4 (AI SEO terms, shipped):* "First 3 months up front ($3,300). Month to month after that. Leave whenever you want. Every page we build stays yours."
   - *Sample 5 (AI SEO FAQ, shipped):* "Go ahead. Your competitor already did. ChatGPT hands you both the exact same tips. Then a buyer asks who to call and it picks one name. Same tips keep you tied. We do the work that breaks the tie."
+  - *Sample 6 (Homepage, shipped):* "Your buyers are searching. They just aren't seeing you. ... Show up first. Let your rivals fight over page two." (Note: say "startups without customers yet", not "without proof yet".)
 
 The last one matters most. Two real samples of your own writing teach the AI more than any list.
 

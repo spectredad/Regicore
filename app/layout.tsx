@@ -18,14 +18,14 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.regicore.com"),
-  title: "Marketing & AI Services for Local Businesses | Regicore",
+  title: "Local SEO & AI SEO for Businesses | Regicore",
   description:
-    "Regicore helps local businesses get found in local search and answer more calls with AI intake. Start with a free market check.",
-  keywords: ["AI agents", "AI automation", "custom AI systems", "agentic studio", "AI voice callers", "lead generation AI"],
+    "Regicore puts local, B2B and B2C businesses on Google Maps and in AI search answers. Start with a free market check.",
+  keywords: ["local SEO", "Google Maps SEO", "AI SEO", "ChatGPT SEO", "Google Business Profile", "Regicore"],
   authors: [{ name: "Regicore" }],
   openGraph: {
-    title: "Marketing & AI Services for Local Businesses | Regicore",
-    description: "Regicore helps local businesses get found in local search and answer more calls with AI intake. Start with a free market check.",
+    title: "Local SEO & AI SEO for Businesses | Regicore",
+    description: "Regicore puts local, B2B and B2C businesses on Google Maps and in AI search answers. Start with a free market check.",
     url: "https://www.regicore.com",
     siteName: "Regicore",
     images: [
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Marketing & AI Services for Local Businesses | Regicore",
-    description: "Regicore helps local businesses get found in local search and answer more calls with AI intake. Start with a free market check.",
+    title: "Local SEO & AI SEO for Businesses | Regicore",
+    description: "Regicore puts local, B2B and B2C businesses on Google Maps and in AI search answers. Start with a free market check.",
     images: ["/icon-512.png"],
   },
   icons: {
@@ -72,7 +72,7 @@ const jsonLd = {
   name: "Regicore",
   url: "https://www.regicore.com",
   description:
-    "Local search and AI intake services for local businesses.",
+    "Local SEO and AI SEO services for local, B2B and B2C businesses.",
   sameAs: ["https://www.linkedin.com/company/regicore", "https://instagram.com/regicore2"],
   contactPoint: {
     "@type": "ContactPoint",

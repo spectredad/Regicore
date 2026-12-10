@@ -10,43 +10,35 @@ interface FAQItem {
 const faqList: FAQItem[] = [
   {
     q: "How is this different from Google Ads?",
-    a: "Stop paying for ads and they come down. Maps and AI answers give people another way to find you. If you already buy ads, the AI picks up those calls too.",
+    a: "Stop paying for ads and you vanish overnight. Local SEO and AI SEO build real assets on your own site that keep bringing in buyers after the work is done.",
   },
   {
     q: "What kinds of businesses do you work with?",
-    a: "Local service businesses that take calls and book appointments. Think of the plumber with both hands under a sink or the salon owner halfway through a cut. We take one business per niche in each city.",
+    a: "Local businesses, multi-location companies, B2B and B2C services with real customers. Not e-commerce shops or brand-new startups without customers yet. For Local SEO, we take one business per niche in each city.",
   },
   {
-    q: "How much of my time does this take?",
-    a: "One onboarding call in week one. After that, set aside a few minutes to approve content before it goes live. We handle setup and run the system.",
+    q: "Should I start with Maps Rank or AI SEO?",
+    a: "Want more local calls from Google Maps? Start with Maps Rank ($750/month). Want ChatGPT, Gemini and Google AI recommending your name? Go with AI SEO ($1,100/month). Both run side by side without getting in each other's way.",
   },
   {
     q: "How soon will I see results?",
-    a: "We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.",
+    a: "For Maps Rank, we work to get you on the first page of Google Search within 90 days for one agreed keyword and location. If you aren't there at day 90, we work free for up to 30 more days (stopping sooner if you hit page one). Rankings vary by search location, conditions and keyword type; extra keywords cost extra, and the third-party Maps heatmap is for tracking, not the first-page measure. For AI SEO, pages and fixes ship in month one; in a real local market, give it three months.",
   },
   {
-    q: "What does the AI say to callers?",
-    a: "It tells them it’s an AI assistant answering for your business. You approve what it says, what it asks and when it hands the call to a person.",
+    q: "What are the pricing and contract terms?",
+    a: "Maps Rank is $750 a month. AI SEO is $1,100 a month, first 3 months up front ($3,300), then month to month. Not happy with AI SEO after month one? Full refund if you tell us by day 37. Every page and fix we build stays yours.",
   },
   {
-    q: "What happens to my call recordings?",
-    a: "Your data agreement spells out how we handle recordings and transcripts. You get access to recordings when you enable them. Your intake data stays out of public AI model training.",
+    q: "How much of my time does this take?",
+    a: "Two minutes for the form, plus access to your website and Google Business Profile. Approve what we publish, or tell us to ship without waiting on you.",
   },
   {
-    q: "What if I already have a receptionist?",
-    a: "Great. They take the calls they have time for. The AI picks up when they’re already on the phone, out to lunch or home for the night.",
-  },
-  {
-    q: "What are the contract terms?",
-    a: "The Full System starts at $3,500 a month with no setup fee and a 30-day opt-out on your first term. Calls are answered in under 60 seconds or that month is free. If you leave, you keep the website and content, along with the reviews and data.",
-  },
-  {
-    q: "Do I need a new website?",
-    a: "We check the one you have first. Month one includes fixes that make it easier for people to get in touch. If you need a full rebuild, we waive the fee on a 12-month term.",
+    q: "We already have an SEO agency.",
+    a: "Keep them if they're getting results. If you want dedicated Google Maps work or AI search visibility, we handle our lane without stepping on theirs.",
   },
   {
     q: "How do I get started?",
-    a: "Send us your business name, service and city. If your market is open, we send your free check within 24 hours.",
+    a: "Send us your business name, what you sell and where your customers are. If your market is open, your free check lands within 2 working days.",
   },
 ];
 
@@ -63,7 +55,7 @@ export default function FAQ() {
         
         {/* Section Eyebrow */}
         <div className="mb-6">
-          <p className="section-label text-ink/55">08 FREQUENTLY ASKED QUESTIONS</p>
+          <p className="section-label text-ink/55">FREQUENTLY ASKED QUESTIONS</p>
         </div>
 
         {/* 2-Column Layout matching reference screenshot */}

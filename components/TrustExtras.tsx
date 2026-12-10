@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from "react";
 const leakCards = [
   {
     number: "01",
-    title: "They call whoever shows up.",
-    body: "Someone searches “emergency plumber near me.” Three businesses come up on the map. If the first one answers and has a slot today, how far down do you think that person scrolls?",
+    title: "They call the top three.",
+    body: "Someone searches “emergency plumber near me.” Three businesses show up on Google Maps. If you’re number seven, you might as well be closed.",
     // Warm Editorial Forest — Deep Signature Teal
     gradientStyle: {
       backgroundColor: "#1d635e",
@@ -19,8 +19,8 @@ const leakCards = [
   },
   {
     number: "02",
-    title: "They hear the beep.",
-    body: "It’s lunchtime. Your front desk is already on a call, and you’re with a customer. The person who wanted to book hangs up and tries the next number.",
+    title: "Your profile looks dead.",
+    body: "Old hours, three blurry photos and a handful of stale reviews. The buyer doesn’t dig deeper. They tap the competitor right above you.",
     // Warm Editorial Forest — Deep Pine
     gradientStyle: {
       backgroundColor: "#144743",
@@ -33,8 +33,8 @@ const leakCards = [
   },
   {
     number: "03",
-    title: "AI gives them somebody else’s name.",
-    body: "“Who installs heat pumps in Bristol?” That’s the whole question. If AI gives them another business to call, that business gets the shot.",
+    title: "AI names someone else.",
+    body: "“Best roofer in Austin?” That’s the whole prompt. ChatGPT picks one name, and that business gets the call.",
     // Warm Editorial Forest — Forest Charcoal
     gradientStyle: {
       backgroundColor: "#0f1d1c",
@@ -85,12 +85,12 @@ export default function TrustExtras() {
     <section className="bg-navy text-ink px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-5xl">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="section-label text-ink/55">Where the calls go</p>
+          <p className="section-label text-ink/55">Where your buyers go</p>
           <h2 className="mt-3 font-display text-balance text-3xl font-medium leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-5xl">
-            Fix voicemail before you buy another click.
+            Your buyers are searching. They just aren&apos;t seeing you.
           </h2>
           <p className="mx-auto mt-3.5 max-w-xl text-pretty text-sm leading-relaxed text-ink/65 sm:mt-4 sm:text-base">
-            You already paid to make the phone ring. What happens next?
+            Three places you lose the job before your phone even rings.
           </p>
         </div>
 

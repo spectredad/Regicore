@@ -13,7 +13,7 @@ import Footer from "@/components/Footer";
 
 const title = "Best Local and AI SEO Company in the World | Regicore";
 const description =
-  "Get found on Google Maps and in AI answers. Regicore’s AI receptionist answers calls and books appointments day and night. Start with a free market check.";
+  "Get your business into the top 3 on Google Maps and into ChatGPT's answers. Local SEO ($750/mo) and AI SEO ($1,100/mo). Start with a free market check.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ export default function Home() {
       </div>
       <FAQ />
       <CTABanner />
-      <Footer tagline="Give them a time" taglineAccent="while you’ve got them on the phone." />
+      <Footer tagline="Show up first." taglineAccent="Let your rivals fight over page two." />
     </main>
   );
 }

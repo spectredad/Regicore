@@ -6,7 +6,7 @@ const beforeMetrics = [
   ["Average Maps Rank", "20"],
   ["Market Coverage", "1%"],
   ["Calls Per Month", "5"],
-  ["Missed Calls", "35%"],
+  ["Named in AI Answers", "3 of 50"],
   ["New Customers Per Month", "1–2"],
 ];
 
@@ -14,7 +14,7 @@ const afterMetrics = [
   ["Average Maps Rank", "3"],
   ["Market Coverage", "34%"],
   ["Calls Per Month", "42"],
-  ["Missed Calls", "0%"],
+  ["Named in AI Answers", "27 of 50"],
   ["New Customers Per Month", "4–6"],
 ];
 
@@ -33,10 +33,10 @@ export default function Difference() {
         <div className="mx-auto max-w-3xl text-center">
           <p className="section-label text-ink/55">Example scenario</p>
           <h2 className="mt-5 font-display text-balance text-4xl font-medium leading-[1.08] tracking-[-0.04em] sm:text-5xl lg:text-6xl">
-            What changes when you show up and <em>pick up?</em>
+            What changes when you hit the <em>top 3?</em>
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-ink/65 sm:text-lg">
-            Same example business, two scenarios. Switch tabs to see what happens to the numbers when it ranks higher and answers more calls.
+            Same example business, before and after. Flip the tab to see what happens when you rank on Google Maps and show up in AI answers.
           </p>
         </div>
 

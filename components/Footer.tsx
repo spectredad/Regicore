@@ -3,7 +3,8 @@ const footerColumns = [
     heading: "Company",
     links: [
       { label: "About", href: "/company" },
-      { label: "Services", href: "/#services" },
+      { label: "AI SEO", href: "/services/ai-seo" },
+      { label: "Pricing", href: "/#pricing" },
       { label: "FAQs", href: "/faq" },
       { label: "LinkedIn", href: "https://linkedin.com/company/regicore", external: true },
       { label: "Instagram", href: "https://instagram.com/regicore2", external: true },
@@ -25,8 +26,8 @@ export default function Footer({ tagline, taglineAccent }: { tagline?: string; t
         <div className="grid lg:grid-cols-[1.4fr_1fr] gap-14 items-start">
           <div>
             <p className="font-display text-[24px] sm:text-[32px] font-medium leading-[1.15] tracking-[-0.02em] text-ink text-balance max-w-lg">
-              {tagline ?? "The best time to automate was last quarter."}
-              <span className="text-teal"> {taglineAccent ?? "The second best is now."}</span>
+              {tagline ?? "Show up first."}
+              <span className="text-teal"> {taglineAccent ?? "Let your rivals fight over page two."}</span>
             </p>
           </div>
 
