@@ -366,7 +366,7 @@ export default function AiSeoClient() {
             `Recommend for: ${finalAnswers.business || ""}`,
             `Customers in: ${finalAnswers.customers || ""}`,
             `Current AI winner: ${finalAnswers.blocker || ""}`,
-            `Budget fit ($750/mo): ${finalAnswers.fee || ""}`,
+            `Budget fit ($1,100/mo): ${finalAnswers.fee || ""}`,
             finalAnswers.phone ? `Phone: ${finalAnswers.phone}` : "",
           ]
             .filter(Boolean)
