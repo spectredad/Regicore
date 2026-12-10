@@ -31,7 +31,7 @@ export default function RisingSunShowcase() {
           <figure className="overflow-hidden rounded-2xl border border-line-low bg-surface">
             {/* This screenshot shows a single search, whose position can vary by location and time. */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/rising-sun-google-search.webp" alt="Google search for clocks in Bangalore showing Rising Sun Clocks and Gifts in the local results." className="block h-auto w-full" width={1400} height={850} loading="lazy" />
+            <img src="/rising-sun-google-search.webp" alt="Google search for clocks in Bangalore showing Rising Sun Clocks and Gifts in the local results." className="block h-auto w-full" width={1400} height={850} decoding="async" />
             <figcaption className="px-4 py-3 text-xs leading-relaxed text-muted">
               Google search for “clocks in Bangalore”. Results vary by location and time.
             </figcaption>
