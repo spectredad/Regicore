@@ -42,7 +42,7 @@ export default function Pricing() {
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed text-muted mb-3">
-                  We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure.
+                  We work to put you on page one of Google for one agreed keyword and city within 90 days. Not there at day 90? We keep working free for up to 30 more days.
                 </p>
               </div>
 
@@ -89,7 +89,7 @@ export default function Pricing() {
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed text-muted mb-3">
-                  We put 50 real buyer questions to ChatGPT, Gemini, Perplexity, Claude and Google AI. Then we publish the pages, fix your listings and schema, and re-check every AI each month so the answer is you.
+                  We test 50 real buyer questions across ChatGPT, Gemini, Perplexity, Claude and Google AI. Then we ship the pages and fixes every month so AI names you.
                 </p>
               </div>
 
