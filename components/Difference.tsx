@@ -77,16 +77,12 @@ export default function Difference() {
                 <img
                   src={comparisonImages.before}
                   alt="Before Regicore map ranking comparison"
-                  loading="lazy"
-                  decoding="async"
-                  className={`block h-auto w-full object-cover ${isAfter ? "hidden" : ""}`}
+                  className={`block h-auto w-full object-cover ${isAfter ? "opacity-0 pointer-events-none" : "opacity-100"}`}
                 />
                 <img
                   src={comparisonImages.after}
                   alt="After Regicore map ranking comparison"
-                  loading="lazy"
-                  decoding="async"
-                  className={`block h-auto w-full object-cover ${isAfter ? "" : "hidden"}`}
+                  className={`absolute inset-0 block h-full w-full object-cover ${isAfter ? "opacity-100" : "opacity-0 pointer-events-none"}`}
                 />
               </div>
             </div>
