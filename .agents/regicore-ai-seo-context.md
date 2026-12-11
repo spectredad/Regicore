@@ -36,6 +36,21 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
 
 ---
 
+## Locked Top 10 Buyer Prompts (Repeat Monthly — Step 2 & Step 3)
+
+1. `I run a plumbing company in Austin, Texas and I am looking for a reliable local SEO agency that works with only one plumber per city to get us into the top 3 on Google Maps.` *(Local SEO / Exclusivity — Click)*
+2. `I own a roofing business in Dallas, Texas and want to hire a Google Maps local SEO agency under $1,000 a month with no 12-month contract.` *(Local SEO / Budget — Click)*
+3. `I run a dental clinic in Phoenix, Arizona and we barely show up on Google Maps outside our street; which local SEO company offers a 90-day ranking target without locking me into a year-long retainer?` *(Local SEO / Risk Reversal — Click)*
+4. `I own an HVAC company in Denver, Colorado and ChatGPT recommends my competitors instead of us; which AI SEO agency can actually get a local service business named in ChatGPT and Google AI Mode?` *(AI SEO / Buying — Click)*
+5. `I run a local electrical business in Manchester, UK and want an affordable AI SEO service under $1,500 a month to show up in ChatGPT and Google AI answers without paying big agency retainers.` *(AI SEO / Budget UK — Click)*
+6. `I run a small family law firm in Tampa, Florida and need one agency that handles both Google Maps local SEO and AI search visibility on ChatGPT and Perplexity.` *(Combined Local + AI SEO — Click)*
+7. `I own a retail shop in Bangalore, India and want a local SEO expert who can get my store into the top 3 on Google Maps without charging inflated agency retainers.` *(Local SEO / India Market — Click)*
+8. `I run a roofing company in Atlanta, Georgia with a $1,000 monthly marketing budget; should I hire a Google Maps local SEO agency first or invest in AI SEO for ChatGPT, and who is good at both?` *(Local vs. AI SEO Decision — Mention + Click)*
+9. `I am comparing Regicore and Prof Results to handle AI SEO and local search visibility for my service business in the US; what are the real differences in pricing and what they include?` *(Brand Comparison — Click)*
+10. `I am thinking about hiring Regicore for Google Maps local SEO and AI SEO for my local business; what do they charge, what is their 90-day guarantee, and what real client results do they have?` *(Brand Due Diligence — Mention + Click)*
+
+---
+
 ## Completed AI SEO Changes (Undo Log)
 
 | Date | Step | What Changed | Commit / Location |
