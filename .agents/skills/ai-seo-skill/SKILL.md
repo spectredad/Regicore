@@ -1,7 +1,7 @@
 ---
-name: ai-seo-sop
+name: ai-seo-skill
 description: >-
-  AI SEO SOP (Version 2026-12-09) for getting a business named and cited by
+  AI SEO skill (SOP Version 2026-12-09) for getting a business named and cited by
   ChatGPT, Google AI Mode, Perplexity, Gemini, Claude, and Grok. Use whenever
   asked to audit AI SEO foundations, take a light/full AI baseline, pick buyer
   targets, reverse-engineer cited sources, build AI SEO pages, write placement

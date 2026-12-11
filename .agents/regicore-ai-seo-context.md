@@ -1,6 +1,6 @@
 # Regicore AI SEO Context & Progress Log
 
-This file stores Regicore-specific AI SEO context, baselines, and completed steps. Keep `.agents/skills/ai-seo-sop/SKILL.md` untouched and generic so it can be reused across any client website.
+This file stores Regicore-specific AI SEO context, baselines, and completed steps. Keep `.agents/skills/ai-seo-skill/SKILL.md` untouched and generic so it can be reused across any client website.
 
 ---
 
