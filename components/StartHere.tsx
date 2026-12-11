@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-const emptyForm = { name: "", email: "", company: "", practiceArea: "", city: "" };
+const emptyForm = { name: "", email: "", company: "", practiceArea: "", city: "", heardFrom: "" };
 
 export default function StartHere({ law = false }: { law?: boolean }) {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -31,7 +31,7 @@ export default function StartHere({ law = false }: { law?: boolean }) {
             full_name: form.name.trim(),
             work_email: form.email.trim(),
             firm_or_website: form.company.trim(),
-            automation_goal: `Market check\n${law ? "Practice area" : "Service"}: ${form.practiceArea.trim()}\nCity: ${form.city.trim()}`,
+            automation_goal: `Market check\n${law ? "Practice area" : "Service"}: ${form.practiceArea.trim()}\nCity: ${form.city.trim()}${form.heardFrom.trim() ? `\nHeard about us: ${form.heardFrom.trim()}` : ""}`,
         }),
       });
 
@@ -165,6 +165,19 @@ export default function StartHere({ law = false }: { law?: boolean }) {
                   />
                 </div>
 
+                <div className="flex flex-col gap-2 sm:col-span-2">
+                  <label htmlFor="heardFrom" className={labelClass}>How did you hear about us?</label>
+                  <input
+                    id="heardFrom"
+                    name="heardFrom"
+                    type="text"
+                    value={form.heardFrom}
+                    onChange={handleChange}
+                    className={inputClass}
+                    placeholder="ChatGPT, Google, Perplexity, LinkedIn, referral..."
+                  />
+                </div>
+
                 {status === "error" && (
                   <p className="sm:col-span-2 text-coral text-sm" role="alert">
                     We couldn&apos;t send your request. Try again or use the email link below.
@@ -178,7 +191,7 @@ export default function StartHere({ law = false }: { law?: boolean }) {
                 >
                   {status === "loading" ? "Sending..." : "Request my market check"}
                 </button>
-                <a className="sm:col-span-2 text-center text-sm text-teal underline" href={`mailto:varun.l@regicorehq.com?subject=Regicore%20market%20check&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n${law ? "Firm" : "Business"}: ${form.company}\n${law ? "Practice area" : "Service"}: ${form.practiceArea}\nCity and region: ${form.city}`)}`}>
+                <a className="sm:col-span-2 text-center text-sm text-teal underline" href={`mailto:varun.l@regicorehq.com?subject=Regicore%20market%20check&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n${law ? "Firm" : "Business"}: ${form.company}\n${law ? "Practice area" : "Service"}: ${form.practiceArea}\nCity and region: ${form.city}${form.heardFrom ? `\nHow did you hear about us: ${form.heardFrom}` : ""}`)}`}>
                   Email us instead
                 </a>
               </form>

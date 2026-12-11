@@ -5,15 +5,16 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/company" },
-  title: "About Regicore | Local SEO and AI Receptionists",
-  description: "Meet Regicore, a Bangalore-based team helping local service businesses get found on Google Maps and in AI answers, and book more of the calls they receive.",
+  title: "About Regicore | Local SEO & AI SEO",
+  description:
+    "Regicore is a Bangalore team run by Varun. We help local, B2B and B2C businesses rank top 3 on Google Maps ($750/month) and get named in AI search answers ($1,100/month).",
 };
 
 export default function Company() {
   return (
     <main id="main">
       <Navbar />
-      <div className="pt-24">
+      <div className="pt-20">
         <FounderTeam />
       </div>
       <Footer />

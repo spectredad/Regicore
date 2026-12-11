@@ -84,6 +84,7 @@ const STEPS: StepDef[] = [
       { id: "company", label: "Company", autocomplete: "organization", required: true },
       { id: "email", label: "Email", type: "email", autocomplete: "email", required: true },
       { id: "phone", label: "Phone", type: "tel", autocomplete: "tel", optional: true },
+      { id: "heard_from", label: "How did you hear about us?", optional: true },
     ],
   },
 ];
@@ -368,6 +369,7 @@ export default function AiSeoClient() {
             `Current AI winner: ${finalAnswers.blocker || ""}`,
             `Budget fit ($1,100/mo): ${finalAnswers.fee || ""}`,
             finalAnswers.phone ? `Phone: ${finalAnswers.phone}` : "",
+            finalAnswers.heard_from ? `Heard about us: ${finalAnswers.heard_from}` : "",
           ]
             .filter(Boolean)
             .join("\n"),
