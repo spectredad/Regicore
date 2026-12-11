@@ -376,6 +376,13 @@ export default function AiSeoClient() {
         }),
       });
       if (!res.ok) throw new Error(String(res.status));
+      if (typeof window !== "undefined") {
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.("event", "generate_lead", {
+          form_name: "ai_seo_free_check",
+          lead_source: (finalAnswers.heard_from || "").trim() || "unspecified",
+        });
+      }
       setModalStatus("sent");
     } catch {
       setModalStatus("error");

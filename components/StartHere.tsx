@@ -39,6 +39,14 @@ export default function StartHere({ law = false }: { law?: boolean }) {
         throw new Error(`Lead submission failed (${response.status})`);
       }
 
+      if (typeof window !== "undefined") {
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.("event", "generate_lead", {
+          form_name: law ? "law_market_check" : "market_check",
+          lead_source: form.heardFrom.trim() || "unspecified",
+        });
+      }
+
       setStatus("success");
       setForm(emptyForm);
     } catch (err) {
