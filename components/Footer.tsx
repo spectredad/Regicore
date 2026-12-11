@@ -69,7 +69,7 @@ export default function Footer({ tagline, taglineAccent }: { tagline?: string; t
         {/* Legal line */}
         <div className="border-t border-line mt-16 pt-6">
           <p className="text-[12px] text-muted">
-            &copy; 2026 Regicore. All rights reserved by Regicore. Legal information upon request at varun@regicorehq.com.
+            &copy; 2026 Regicore. All rights reserved by Regicore. Legal information upon request at varun.l@regicorehq.com.
           </p>
         </div>
       </div>
