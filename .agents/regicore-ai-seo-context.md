@@ -34,7 +34,13 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
 - **Bing Webmaster Tools — AI Performance:** `0` citations · `0` cited pages
 - **Light Baseline (90 runs) — Partial (`2026-12-11`):**
   - *Header:* `Light baseline (in progress): 10 prompts, 3 runs each, ChatGPT, Google AI Mode and Perplexity, 2026-12-11.`
-  - **ChatGPT (Prompts 1–6, 18 runs):** `0/18` (`0%`) non-branded mentions. Prompts 7–10 pending.
+  - **ChatGPT (All 10 prompts, 30 runs — `2026-12-11`):**
+    - *Non-branded (Prompts 1–6, 9–10):* `0/24` (`0%`).
+    - *Branded (Prompts 7–8):* `6/6` (`100%` prompted).
+      - **Prompt 7 (`Regicore vs Prof Results`):** Cited `regicore.com` in Runs 2–3 (`$750/mo` Maps Rank, `$1,100/mo` AI SEO) and picked Regicore as **"Best value on published pricing"** over Prof Results, noting the case study is self-published.
+      - **Prompt 8 (`Regicore reviews and pricing`):** **CRITICAL BUG CAUGHT:** Cited legacy `/law` copy (`$3,500/mo Full System`, `AI receptionist`) and cached `$900/mo` Maps Rank, plus LinkedIn (Bengaluru, 2–10 employees, founded 2025). All 3 runs flagged **zero third-party reviews on Trustpilot/Clutch** and warned *"Verify before purchasing"*.
+    - *Prompt 9 (US home services exclusivity):* Cited `Vello` (3/3, *Industries and exclusivity* page), `BlueForge Marketing` (2/3), `Sierra Exclusive` (2/3), `Klimbiq`, `10xSearch`.
+    - *Prompt 10 (Google Maps heatmap):* Cited `Local Falcon` (3/3), `BrightLocal` (3/3), `Whitespark` (3/3).
   - **Perplexity:** Pending (blocked by login wall in automated browser; run manually).
   - **Google AI Mode + Desktop `"Regicore"` brand check (`2026-12-11`):**
     - *Desktop Google AI Mode (`"regicore"`):* **PASS (accurate, zero stale AI receptionist copy).** Lists `1. Regicore (Local & AI SEO Agency)` #1 ahead of `regicoresolutions.com` (a Mauritius FATCA/CRS tax compliance firm sharing the name). Accurately cites Maps Rank (`$750/month`, 1 business per niche per city), AI SEO, and Rising Sun Clocks & Gifts in Bengaluru. Still missing AI SEO `$1,100/month` price (newly published `/pricing` not crawled yet) and 100% of Regicore citations come from `regicore.com` itself.
