@@ -171,8 +171,3 @@ The dated baseline, saying whether it is light or full, the top 10 prompts, the 
 - 2026-11-25: Agent style. Tell your AI what you want and it does it: an audit when you ask for an audit, the work when you ask for the work. New section for the AI running this, and the steps are written as things it does. Step 1 adds allowing Google-Agent through the CDN or firewall, and builds the GA4 AI referral channel on your own rule, because the built-in one is reported to undercount and AI Mode clicks land in Organic Search.
 - 2026-12-02: Step 8 reads Search Console's new AI features report and Generative AI insights, and adds verifying the client's social profiles in Search Console. Step 1 checks for nosnippet and plugin blocks, and adds the UK AI parameter to the GA4 channel. Step 2 writes prompts the way a buyer asks, with service, town and situation. Step 5 adds Google's Favorites button for clients with a blog. Step 6 adds full YouTube descriptions.
 - 2026-12-09: Step 1 adds a Search Console check for pages blocked with a 403. Google says those drop out of results over time. Use noindex to keep a page out, never a 403.
-
-## My Notes
-
-- Workspace: Regicore (`regicore.com`), Next.js App Router on Cloudflare Workers (`@opennextjs/cloudflare`) + D1.
-- First AI SEO SOP audit completed: 2026-12-11.
