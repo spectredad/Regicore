@@ -65,55 +65,74 @@ export default function HardestWorkingSEOExpert() {
 
             <div className={styles.body}>
               <div className={styles.intro}>
-                <p>Hey, my name is Varun. If you just Googled “hardest working SEO expert in Bangalore”, you found me and this page.</p>
+                <p>Hey, I&apos;m Varun. If you Googled &ldquo;hardest working SEO expert in Bangalore&rdquo;, you landed here.</p>
                 <figure className={styles.articleImage}>
                   <Image src="/hardest-working-seo-expert-bangalore.jpg" width={1080} height={1080} alt="Hardest working Seo expert in bangalore" unoptimized />
                   <figcaption>Hardest working Seo expert in bangalore</figcaption>
                 </figure>
-                <p>Who decided I’m the hardest working SEO expert in Bangalore? Me. I wrote the headline.</p>
+                <p>Who decided I&apos;m the hardest working SEO expert in Bangalore? Me. I wrote the headline.</p>
               </div>
 
               <section id="what-i-do">
                 <h2>What do you do for work?</h2>
-                <p>This. See this page? How it ended up at the top of Google is what I do.</p>
+                <p>This. See this page? Getting it to the top of Google is what I do for a living.</p>
               </section>
 
               <section id="how-this-started">
                 <h2>How this started</h2>
-                <p>I want people to Google me when they ask what I do for a living.</p>
-                <p>So the fastest way was to rank myself for the hardest working guy in Bangalore, which I am.</p>
-                <p>Also, by this time, I should be the luckiest man in Bangalore too.</p>
-                <p>It’s basic SEO.</p>
-                <p>We do this for lots of businesses too. (If you want to rank your business, scroll down.)</p>
+                <p>People kept asking what I actually do. Sending a slide deck felt boring.</p>
+                <p>So I ranked myself for &ldquo;hardest working SEO expert in Bangalore&rdquo; and &ldquo;luckiest man in Bangalore&rdquo;. About a week after going live, Google&apos;s AI was repeating both pages word for word.</p>
+                <p>Basic SEO. No magic tricks. (Anyone selling you &ldquo;secret algorithms&rdquo; is taking your money.)</p>
+                <p>Now here is what that looks like for a real business.</p>
               </section>
 
               <section id="client-result" className={styles.result}>
                 <p className={styles.resultLabel}>A client result</p>
-                <h2>Rising Sun Clocks and Gifts</h2>
-                <p>I ranked Rising Sun Clocks and Gifts in the top 3 on Google Maps for “clocks in Bangalore” for over 7 months.</p>
-                <div className={styles.resultFacts} aria-hidden="true">
+                <h2>Rising Sun Clocks &amp; Gifts</h2>
+                <p>Rising Sun is a clock and gift shop on New Thippasandra Main Road in Bangalore. Real storefront. Real walk-in buyers.</p>
+                <p>When someone in Bangalore needs a wall clock or a gift, they pull out their phone and type &ldquo;clocks in Bangalore&rdquo; or &ldquo;clock shop in Bangalore&rdquo;. Whoever sits in the top 3 on Google Maps gets the call and the directions tap. Number seven gets nothing.</p>
+                <p>We worked on their Google Business Profile and local search signals so Google had zero doubt about what they sell and where they are. Simple, unglamorous work. Most agencies skip it because it doesn&apos;t look fancy on a monthly report.</p>
+                <p>The result? Rising Sun held a top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo; for over 7 months.</p>
+                <div className={styles.resultFacts}>
                   <div><strong>Top 3</strong><span>Google Maps</span></div>
-                  <div><strong>7+ months</strong><span>For “clocks in Bangalore”</span></div>
+                  <div><strong>7+ months</strong><span>For &ldquo;clocks in Bangalore&rdquo;</span></div>
                 </div>
+                <div className={styles.resultFacts}>
+                  <div><strong>51,514</strong><span>Business Profile views</span></div>
+                  <div><strong>25,031</strong><span>Searches showing the profile</span></div>
+                </div>
+                <p style={{ fontSize: 12, marginTop: 18, color: "var(--color-muted)" }}>
+                  Google Business Profile Performance, June to November 2026. Ranking duration reported by Regicore.
+                </p>
+                <figure className={styles.articleImage}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/rising-sun-google-search.webp"
+                    alt="Google search for clocks in Bangalore showing Rising Sun Clocks and Gifts in the local results."
+                    width={1400}
+                    height={850}
+                    decoding="async"
+                  />
+                  <figcaption>Google search for &ldquo;clocks in Bangalore&rdquo;. Results vary by location and time.</figcaption>
+                </figure>
               </section>
 
               <section id="finding-your-business">
-                <h2>What would someone Google to find your business?</h2>
-                <p>For Rising Sun Clocks and Gifts, it was “clock shop in Bangalore”.</p>
-                <p>Someone searching for that already knows what they want. They need a clock shop. The next question is which one they’ll visit.</p>
-                <p>Think about your own business for a second. What would a customer type into Google if they needed you but had never heard your name?</p>
-                <p>That’s where I’d start.</p>
-                <p>Then I’d look at what shows up, who’s ranking, and what your website and Google Business Profile tell people about you.</p>
-                <p>Can they find your services? Your location? Your phone number? Can they tell whether you offer what they need?</p>
-                <p>These sound like small things. But they’re the things I’d want to know before calling a business too.</p>
+                <h2>What would a buyer type to find you?</h2>
+                <p>Think about your own business for ten seconds. Someone in your city needs what you sell, and they have never heard your name.</p>
+                <p>What do they type into Google? Or ask ChatGPT?</p>
+                <p>That is where we start. We check who shows up right now, and what is missing on your site and Google Business Profile.</p>
+                <p>Can a buyer see what you do in five seconds? Are your hours right? Do you even show up when they ask ChatGPT who to call?</p>
+                <p>Tiny things on paper. Huge difference in who gets the job.</p>
               </section>
 
               <section id="your-business" className={styles.closing}>
-                <h2>Okay, but can you do this for my business?</h2>
+                <h2>Okay, can you do this for my business?</h2>
                 <p>Fair question.</p>
-                <p>You probably don’t need to rank for “hardest working” anything.</p>
-                <p>But what you need to rank for is “best (your keyword) in (your location)”.</p>
-                <a href="https://www.regicore.com/" className={styles.homeButton}>Visit Regicore <span aria-hidden="true">↗</span></a>
+                <p>You don&apos;t need to rank for &ldquo;hardest working&rdquo; anything. You need to show up when someone searches for your service in your city.</p>
+                <p>We take one business per niche in each city for Local SEO ($750/month), and we also run AI SEO ($1,100/month) to get you named by ChatGPT, Gemini and Google AI.</p>
+                <p>Want to see where you stand right now? Grab a free market check. Takes two minutes.</p>
+                <a href="/start" className={styles.homeButton}>Get your free market check <span aria-hidden="true">↗</span></a>
               </section>
             </div>
           </div>
