@@ -32,7 +32,17 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
 - **Google Search Console (3 months):** `18` clicks · `248` impressions · `7.3%` CTR · `7.7` avg position
 - **Google Search Console — Generative AI features (3 months):** `3` clicks · `69` impressions · `4.3%` CTR
 - **Bing Webmaster Tools — AI Performance:** `0` citations · `0` cited pages
-- **Light Baseline (90 runs):** Pending (10 buyer prompts × 3 runs × ChatGPT, Google AI Mode, Perplexity)
+- **Light Baseline (90 runs) — Partial (`2026-12-11`):**
+  - *Header:* `Light baseline (in progress): 10 prompts, 3 runs each, ChatGPT, Google AI Mode and Perplexity, 2026-12-11.`
+  - **ChatGPT (Prompts 1–6, 18 runs):** `0/18` (`0%`) non-branded mentions. Prompts 7–10 pending.
+  - **Perplexity:** Pending (blocked by login wall in automated browser; run manually).
+  - **Google AI Mode + Desktop `"Regicore"` brand check:** Pending (`google.com` blocked in automated browser; run manually).
+  - **Step 4 Reverse-Engineered Findings from ChatGPT Prompts 1–6:**
+    - *Prompt 1 (1 business per city):* Cited small niche agencies with explicit exclusivity pages (`repute.city`, `klimbiq.com`, `ichibanseo.com`, `pulsemediaagency.ca`, `rankwise.ca`, `kingtidemarketing.com`).
+    - *Prompt 2 & 4 (Pricing / under $1,500/mo):* Cited explicit `/pricing/` pages with dollar figures (`dentalseoengine.com/pricing/`, `resultsdigitalus.com/pricing/`, `kingswooddigital.com`, `digitechnomad.com`, `Contractor-SEO.com`) plus comparison/guide sites (`gridhue.com`, `Optihole`).
+    - *Prompt 3 (Best AI SEO agency):* Cited established AI SEO agencies (`Thrive`, `Searchbloom`, `Focus Digital`, `WebFX`, `First Page Sage`, `Cited`, `Kalicube`, `Victorious`) plus `GEOboom`.
+    - *Prompt 5 (How to get recommended):* Cited `developers.openai.com` + directories (`GBP`, `Bing Places`, `Apple Business Connect`, `Yelp`, `BBB`, `Trustpilot`, `Angi`, `Nextdoor`, `Facebook`).
+    - *Prompt 6 (90-day guarantee, no 12-month contract):* Cited agencies with explicit guarantee/no-contract pages (`evergreenseo.agency`, `SEOglow`, `718Marketing`, `SEOCove Agency`, `Ranket`, `7 Figure Local`).
 
 ---
 
