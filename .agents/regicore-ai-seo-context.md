@@ -36,7 +36,9 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
   - *Header:* `Light baseline (in progress): 10 prompts, 3 runs each, ChatGPT, Google AI Mode and Perplexity, 2026-12-11.`
   - **ChatGPT (Prompts 1–6, 18 runs):** `0/18` (`0%`) non-branded mentions. Prompts 7–10 pending.
   - **Perplexity:** Pending (blocked by login wall in automated browser; run manually).
-  - **Google AI Mode + Desktop `"Regicore"` brand check:** Pending (`google.com` blocked in automated browser; run manually).
+  - **Google AI Mode + Desktop `"Regicore"` brand check (`2026-12-11`):**
+    - *Desktop Google AI Mode (`"regicore"`):* **PASS (accurate, zero stale AI receptionist copy).** Lists `1. Regicore (Local & AI SEO Agency)` #1 ahead of `regicoresolutions.com` (a Mauritius FATCA/CRS tax compliance firm sharing the name). Accurately cites Maps Rank (`$750/month`, 1 business per niche per city), AI SEO, and Rising Sun Clocks & Gifts in Bengaluru. Still missing AI SEO `$1,100/month` price (newly published `/pricing` not crawled yet) and 100% of Regicore citations come from `regicore.com` itself.
+    - *Google AI Mode Prompts 1–10:* Pending (manual).
   - **Step 4 Reverse-Engineered Findings from ChatGPT Prompts 1–6:**
     - *Prompt 1 (1 business per city):* Cited small niche agencies with explicit exclusivity pages (`repute.city`, `klimbiq.com`, `ichibanseo.com`, `pulsemediaagency.ca`, `rankwise.ca`, `kingtidemarketing.com`).
     - *Prompt 2 & 4 (Pricing / under $1,500/mo):* Cited explicit `/pricing/` pages with dollar figures (`dentalseoengine.com/pricing/`, `resultsdigitalus.com/pricing/`, `kingswooddigital.com`, `digitechnomad.com`, `Contractor-SEO.com`) plus comparison/guide sites (`gridhue.com`, `Optihole`).
