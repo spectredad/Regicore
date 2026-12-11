@@ -3,8 +3,9 @@ const footerColumns = [
     heading: "Company",
     links: [
       { label: "About", href: "/company" },
+      { label: "Local SEO", href: "/services/local-seo" },
       { label: "AI SEO", href: "/services/ai-seo" },
-      { label: "Pricing", href: "/#pricing" },
+      { label: "Pricing", href: "/pricing" },
       { label: "FAQs", href: "/faq" },
       { label: "LinkedIn", href: "https://linkedin.com/company/regicore", external: true },
       { label: "Instagram", href: "https://instagram.com/regicore2", external: true },

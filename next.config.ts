@@ -38,6 +38,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/compliance", destination: "/terms", permanent: true },
       { source: "/book", destination: "/start", permanent: true },
+      { source: "/law", destination: "/", permanent: true },
+      { source: "/law/start", destination: "/start", permanent: true },
+      { source: "/law/:path*", destination: "/", permanent: true },
     ];
   },
 };
