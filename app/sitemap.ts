@@ -4,6 +4,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     "",
     "company",
+    "pricing",
+    "local-seo-vs-ai-seo",
+    "results/rising-sun",
     "start",
     "terms",
     "law",
