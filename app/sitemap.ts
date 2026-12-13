@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "company",
     "pricing",
     "local-seo-vs-ai-seo",
+    "compare/regicore-vs-prof-results",
     "results/rising-sun",
     "start",
     "terms",
