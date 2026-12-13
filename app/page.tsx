@@ -11,7 +11,7 @@ import FAQ from "@/components/FAQ";
 import CTABanner from "@/components/CTABanner";
 import Footer from "@/components/Footer";
 
-const title = "Best Local and AI SEO Company in the World | Regicore";
+const title = "Local SEO & AI SEO for Local Businesses | Regicore";
 const description =
   "Get your business into the top 3 on Google Maps and into ChatGPT's answers. Local SEO ($750/mo) and AI SEO ($1,100/mo). Start with a free market check.";
 

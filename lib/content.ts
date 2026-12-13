@@ -9,12 +9,8 @@ export const nav = [
 ];
 
 export const services = [
-  { icon: "01", title: "Custom AI Systems and Agents", desc: "Trust documents and probate filings move through extraction, review, and routing without an associate touching them first." },
-  { icon: "02", title: "AI Email Outreach", desc: "Every inquiry gets a personalized reply in minutes instead of days later when the prospect has already moved on." },
-  { icon: "03", title: "AI Voice Callers", desc: "Every call is answered, qualified, and booked around the clock, including the late call from a family that just lost someone." },
-  { icon: "04", title: "Booking and Conversion Systems", desc: "Website visitors become booked consults. Pages are built around how people actually decide to hire a trust attorney." },
-  { icon: "05", title: "Custom CRM", desc: "Every case is tracked from intake through administration to closing so nothing falls between paralegal and partner." },
-  { icon: "06", title: "SEO ranking", desc: "Improve local search visibility for an agreed keyword and location." },
+  { icon: "01", title: "Local SEO (Maps Rank)", desc: "Google Business Profile fixes, local service pages, and Google Maps tracking for one agreed keyword and city at $750/month." },
+  { icon: "02", title: "AI SEO", desc: "Factual pages, listing fixes, and monthly 50-question checks across ChatGPT, Gemini, Perplexity, Claude, and Google AI at $1,100/month ($3,300 first 3 months up front)." },
 ];
 
 export const agents = [

@@ -23,7 +23,7 @@ export const business = {
 export const businessFaq = [
   { question: "Where is Regicore based?", answer: "Regicore is based in New Thippasandra, Bangalore, India." },
   { question: "How much does Maps Rank cost?", answer: "Maps Rank is $750 per month for one agreed keyword and location. We work to make your business visible in Google Search within 90 days for one agreed keyword and location. If it is not on the first page of Google Search after 90 days, we continue the agreed SEO work free for up to 30 additional days, stopping if it reaches the first page sooner. Free work ends after those 30 days even if the first page has not been reached. Rankings vary by search location, conditions and keyword type. Additional keywords cost extra. We also provide a Google Maps ranking heatmap using a third-party service to show ranking positions; the heatmap is not the first-page measure. Includes basic AI visibility. One business per niche in each city." },
-  { question: "How much does AI SEO cost?", answer: "AI SEO is $1,100 per month, month to month, starting with a free AI check across 20 real buyer questions." },
+  { question: "How much does AI SEO cost?", answer: "AI SEO is $1,100 per month ($3,300 first 3 months up front, then month to month), starting with a free AI check across 20 real buyer questions." },
   { question: "Can you guarantee AI mentions?", answer: "No. Search engines and AI platforms decide which sources to display. We build clear factual pages, fix business listings, and check what AI says each month." },
   { question: "How do I request a quote?", answer: "Use the market check form at regicore.com/start with your name, email, business, service and city." },
 ];
