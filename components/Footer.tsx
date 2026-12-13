@@ -6,6 +6,8 @@ const footerColumns = [
       { label: "Local SEO", href: "/services/local-seo" },
       { label: "AI SEO", href: "/services/ai-seo" },
       { label: "Pricing", href: "/pricing" },
+      { label: "Local SEO vs AI SEO", href: "/local-seo-vs-ai-seo" },
+      { label: "Regicore vs Prof Results", href: "/compare/regicore-vs-prof-results" },
       { label: "FAQs", href: "/faq" },
       { label: "LinkedIn", href: "https://linkedin.com/company/regicore", external: true },
       { label: "Instagram", href: "https://instagram.com/regicore2", external: true },
