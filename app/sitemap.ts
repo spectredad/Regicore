@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "terms",
     "faq",
     "services/local-seo",
-    "services/local-seo/bangalore",
     "services/ai-seo",
     "hardest-working-seo-expert-bangalore",
     "luckiest-man-in-bangalore",

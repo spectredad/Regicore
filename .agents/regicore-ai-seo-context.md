@@ -10,7 +10,7 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
 - **Website:** `https://www.regicore.com`
 - **Email:** `varun.l@regicorehq.com`
 - **Founder:** Varun
-- **Location:** New Thippasandra, Bangalore, India (serves US, UK, Canada, Australia, and India)
+- **Location:** New Thippasandra, Bangalore, India (serves US, UK, Canada, and Australia — no new Bangalore/India clients after Rising Sun)
 - **One-line "X does Y for Z":** Regicore provides Local SEO (Google Maps) and AI SEO for local service businesses.
 - **Active Offers (only):**
   - **Local SEO (Maps Rank):** `$750/month`, month-to-month, 1 business per niche per city, 90-day page-one target + up to 30 extra days free if missed.
@@ -82,3 +82,4 @@ This file stores Regicore-specific AI SEO context, baselines, and completed step
 | 2026-12-11 | Step 6 & 7 | Cleaned LinkedIn (`linkedin.com/company/regicore`), synced Bing Places weekly from GBP, claimed & published Trustpilot (`trustpilot.com/review/regicore.com`), submitted Clutch free profile (`under review`) | Off-site profiles |
 | 2026-12-13 | Step 1 & 5 | Aligned AI SEO billing terms in `lib/business.ts` (`/faq` + `/mcp`), replaced superlative homepage `<title>` in `app/page.tsx`, removed retired `AI Voice Callers` copy in `lib/content.ts`, built `/services/local-seo/bangalore` and added to `app/sitemap.ts` | `lib/business.ts`, `app/page.tsx`, `lib/content.ts`, `app/services/local-seo/bangalore/page.tsx`, `app/sitemap.ts` |
 | 2026-12-13 | Step 5 | Built `/compare/regicore-vs-prof-results` (Prompt #9, comparison table in first H2, verified 2026 pricing, honest tradeoffs) and added to `app/sitemap.ts` | `app/compare/regicore-vs-prof-results/page.tsx`, `app/sitemap.ts` |
+| 2026-12-13 | Step 5 | Removed `/services/local-seo/bangalore` (301 redirect to `/services/local-seo`), removed from `app/sitemap.ts`, updated target markets to exclude new Bangalore/India clients | `app/services/local-seo/bangalore`, `app/sitemap.ts`, `next.config.ts` |

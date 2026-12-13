@@ -41,6 +41,7 @@ const nextConfig: NextConfig = {
       { source: "/law", destination: "/", permanent: true },
       { source: "/law/start", destination: "/start", permanent: true },
       { source: "/law/:path*", destination: "/", permanent: true },
+      { source: "/services/local-seo/bangalore", destination: "/services/local-seo", permanent: true },
     ];
   },
 };
