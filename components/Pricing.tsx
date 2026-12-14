@@ -42,7 +42,7 @@ export default function Pricing() {
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed text-muted mb-3">
-                  We work to put you on page one of Google for one agreed keyword and city within 90 days. Not there at day 90? We keep working free for up to 30 more days.
+                  We work to push you into the top 3 on Google Maps. Our 90-day free-work guarantee is measured on page one of Google Search for one agreed keyword and city. Not there at day 90? We keep working free for up to 30 more days.
                 </p>
               </div>
 

@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "results/rising-sun",
     "start",
     "terms",
+    "privacy",
     "faq",
     "services/local-seo",
     "services/ai-seo",

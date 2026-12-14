@@ -62,12 +62,11 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": "Organization",
   "@id": "https://www.regicore.com/#business",
   telephone: "+919739690421",
   image: "https://www.regicore.com/icon-512.png",
   logo: "https://www.regicore.com/icon-512.png",
-  priceRange: "From USD 750 per month",
   address: { "@type": "PostalAddress", streetAddress: "3rd Cross, New Thippasandra", addressLocality: "Bangalore", postalCode: "560075", addressCountry: "IN" },
   name: "Regicore",
   url: "https://www.regicore.com",

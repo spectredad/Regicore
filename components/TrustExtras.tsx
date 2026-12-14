@@ -6,7 +6,7 @@ const leakCards = [
   {
     number: "01",
     title: "They call the top three.",
-    body: "Someone types “emergency plumber near me.” Three businesses show up on Google Maps. Number seven gets zero calls.",
+    body: "Someone types “emergency plumber near me.” Three businesses show up on Google Maps. Most callers never scroll down to spot seven.",
     // Warm Editorial Forest — Light Mint Teal
     gradientStyle: {
       backgroundColor: "#e7f2f0",

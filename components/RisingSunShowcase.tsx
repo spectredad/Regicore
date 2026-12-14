@@ -47,7 +47,7 @@ export default function RisingSunShowcase() {
 
         <div className="mt-8 text-center">
           <a
-            href="/hardest-working-seo-expert-bangalore#client-result"
+            href="/results/rising-sun"
             className="inline-flex items-center gap-2 border-b border-ink/30 pb-1 text-sm font-medium text-ink transition-colors hover:border-teal hover:text-teal"
           >
             <span>Read the case study</span>

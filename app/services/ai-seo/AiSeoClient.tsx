@@ -1106,7 +1106,10 @@ export default function AiSeoClient() {
 
       <footer>
         <div className="wrap">
-          <span>Regicore, Bangalore. Your answers go to Regicore only.</span>
+          <span>
+            Regicore, Bangalore. Your answers go to Regicore only.{" "}
+            <a href="/privacy">Privacy Policy</a>
+          </span>
           <span>
             Questions: <a href="mailto:varun.l@regicorehq.com">varun.l@regicorehq.com</a>
           </span>

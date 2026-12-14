@@ -202,6 +202,10 @@ export default function StartHere({ law = false }: { law?: boolean }) {
                 <a className="sm:col-span-2 text-center text-sm text-teal underline" href={`mailto:varun.l@regicorehq.com?subject=Regicore%20market%20check&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n${law ? "Firm" : "Business"}: ${form.company}\n${law ? "Practice area" : "Service"}: ${form.practiceArea}\nCity and region: ${form.city}${form.heardFrom ? `\nHow did you hear about us: ${form.heardFrom}` : ""}`)}`}>
                   Email us instead
                 </a>
+                <p className="sm:col-span-2 text-center text-xs text-muted">
+                  We only use your details to run your market check. Read our{" "}
+                  <a href="/privacy" className="underline hover:text-ink">Privacy Policy</a>.
+                </p>
               </form>
             )}
           </div>
