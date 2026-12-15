@@ -84,6 +84,10 @@ export default function FounderTeam() {
               <Link href="/hardest-working-seo-expert-bangalore" className="text-teal underline underline-offset-4">
                 regicore.com
               </Link>{" "}
+              and{" "}
+              <Link href="/luckiest-man-in-bangalore" className="text-teal underline underline-offset-4">
+                our Bangalore ranking tests
+              </Link>{" "}
               were picked up and quoted word for word in Google AI answers within about a week.
             </p>
           </div>

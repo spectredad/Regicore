@@ -1020,39 +1020,39 @@ export default function AiSeoClient() {
           <div className="wrap faq">
             <h2 className="big">Still on the fence?</h2>
             <div>
-              <details>
+              <details open>
                 <summary><span className="fi k1"><Icon id="i-msg" /></span>Can&apos;t I just ask ChatGPT how to do this?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Go ahead. Your competitor already did. ChatGPT hands you both the exact same tips. Then a buyer asks who to call and it picks one name. Same tips keep you tied. We do the work that breaks the tie.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k2"><Icon id="i-chart" /></span>How long until I see it move?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Your free check lands in 2 working days. Pages and fixes go live inside 30 days. Our own test pages shifted AI answers in about a week. Real business, real rivals: give it three months.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k3"><Icon id="i-shield" /></span>What if it doesn&apos;t work for us?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Not happy after month one, ask by day 37 and you get every dollar back. And if the audit, fixes and 15 pages aren&apos;t live by day 30, month two is free.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k1"><Icon id="i-clock" /></span>How much of my time will this eat?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Two minutes for the form. Login access to your site and Google Business Profile. Say yes before we publish, or tell us to ship without waiting on you.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k2"><Icon id="i-store" /></span>Is this built for my business?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Local businesses, multi-location companies, B2B and B2C services with real buyers. Not for e-commerce stores or brand-new startups with zero customers. And not for anyone convinced AI search is a passing trend. Best to hope they shut down the internet too.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k3"><Icon id="i-wrench" /></span>We already pay an SEO agency.<Icon id="i-plus" className="i plus" /></summary>
                 <p>Keep them. They chase blue links on Google. We work on what ChatGPT, Gemini and Google&apos;s AI say when a buyer asks who to hire. We don&apos;t step on their toes.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k1"><Icon id="i-users" /></span>Who am I actually talking to?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Varun and the Regicore team in Bangalore. Straight updates on WhatsApp, Telegram or email, whichever you actually check.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k2"><Icon id="i-cal" /></span>What happens after month three?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Month to month. Cancel any time. Everything we shipped stays on your site and keeps working for you.</p>
               </details>
-              <details>
+              <details open>
                 <summary><span className="fi k3"><Icon id="i-files" /></span>Do you do Google Maps too?<Icon id="i-plus" className="i plus" /></summary>
                 <p>Yes. Our Maps Rank offer pairs with AI SEO so buyers see you in the top 3 on Google Maps and in AI answers.</p>
               </details>

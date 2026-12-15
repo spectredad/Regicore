@@ -1,7 +1,3 @@
-"use client";
-
-import { useState } from "react";
-
 interface FAQItem {
   q: string;
   a: string;
@@ -43,12 +39,6 @@ const faqList: FAQItem[] = [
 ];
 
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0); // First item open by default like screenshot
-
-  const toggle = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
-
   return (
     <section id="faq" className="bg-paper px-5 py-20 sm:py-28 lg:py-36 text-ink border-t border-line-low">
       <div className="mx-auto max-w-6xl">
@@ -78,54 +68,18 @@ export default function FAQ() {
             </div>
           </div>
 
-          {/* Right Column (Accordion List) */}
+          {/* Right Column (Visible FAQ List) */}
           <div className="lg:col-span-8 border-t border-line-low divide-y divide-line-low">
-            {faqList.map((item, i) => {
-              const isOpen = openIndex === i;
-              return (
-                <div key={item.q} className="py-5 sm:py-6 transition-colors">
-                  <button
-                    type="button"
-                    onClick={() => toggle(i)}
-                    className="w-full flex items-center justify-between gap-4 text-left group focus:outline-none cursor-pointer"
-                    aria-expanded={isOpen}
-                    aria-controls={`faq-answer-${i}`}
-                  >
-                    <span className="font-sans text-base sm:text-lg font-semibold text-ink group-hover:text-teal transition-colors duration-200 pr-2">
-                      {item.q}
-                    </span>
-                    <div
-                      className={`flex size-7 shrink-0 items-center justify-center rounded-lg border border-line-low bg-surface transition-transform duration-300 ${
-                        isOpen ? "rotate-180 bg-surface-elevated text-teal" : "text-muted"
-                      }`}
-                    >
-                      <svg
-                        className="w-4 h-4"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                      >
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                      </svg>
-                    </div>
-                  </button>
-
-                  <div
-                    id={`faq-answer-${i}`}
-                    className={`grid transition-all duration-300 ease-in-out ${
-                      isOpen ? "grid-rows-[1fr] opacity-100 mt-4" : "grid-rows-[0fr] opacity-0 mt-0"
-                    }`}
-                  >
-                    <div className="overflow-hidden">
-                      <p className="text-sm sm:text-[15px] leading-relaxed text-muted font-body">
-                        {item.a}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
+            {faqList.map((item) => (
+              <div key={item.q} className="py-5 sm:py-6">
+                <h3 className="font-sans text-base sm:text-lg font-semibold text-ink">
+                  {item.q}
+                </h3>
+                <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-muted font-body">
+                  {item.a}
+                </p>
+              </div>
+            ))}
           </div>
 
         </div>

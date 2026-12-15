@@ -72,7 +72,11 @@ const jsonLd = {
   url: "https://www.regicore.com",
   description:
     "Local SEO and AI SEO services for local, B2B and B2C businesses.",
-  sameAs: ["https://www.linkedin.com/company/regicore", "https://instagram.com/regicore2"],
+  sameAs: [
+    "https://www.linkedin.com/company/regicore",
+    "https://instagram.com/regicore2",
+    "https://www.facebook.com/profile.php?id=61561059657211",
+  ],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",

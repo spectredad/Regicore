@@ -18,7 +18,11 @@ export const business = {
   email: "varun.l@regicorehq.com",
   telephone: "+919739690421",
   address: "3rd Cross, New Thippasandra, Bangalore 560075, India",
-  profiles: ["https://www.linkedin.com/company/regicore", "https://instagram.com/regicore2"],
+  profiles: [
+    "https://www.linkedin.com/company/regicore",
+    "https://instagram.com/regicore2",
+    "https://www.facebook.com/profile.php?id=61561059657211",
+  ],
 };
 export const businessFaq = [
   { question: "Where is Regicore based?", answer: "Regicore is based in New Thippasandra, Bangalore, India." },

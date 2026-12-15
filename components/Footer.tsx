@@ -11,6 +11,7 @@ const footerColumns = [
       { label: "FAQs", href: "/faq" },
       { label: "LinkedIn", href: "https://linkedin.com/company/regicore", external: true },
       { label: "Instagram", href: "https://instagram.com/regicore2", external: true },
+      { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61561059657211", external: true },
     ],
   },
   {
