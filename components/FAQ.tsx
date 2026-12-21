@@ -68,17 +68,25 @@ export default function FAQ() {
             </div>
           </div>
 
-          {/* Right Column (Visible FAQ List) */}
+          {/* Right Column (Collapsible FAQ List) */}
           <div className="lg:col-span-8 border-t border-line-low divide-y divide-line-low">
             {faqList.map((item) => (
-              <div key={item.q} className="py-5 sm:py-6">
-                <h3 className="font-sans text-base sm:text-lg font-semibold text-ink">
-                  {item.q}
-                </h3>
-                <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-muted font-body">
+              <details key={item.q} className="group py-5 sm:py-6">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-sans text-base sm:text-lg font-semibold text-ink select-none [&::-webkit-details-marker]:hidden">
+                  <span>{item.q}</span>
+                  <span
+                    aria-hidden="true"
+                    className="flex h-6 w-6 shrink-0 items-center justify-center text-muted transition-transform duration-200 group-open:rotate-45 group-open:text-ink"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path d="M8 3.25V12.75M3.25 8H12.75" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                    </svg>
+                  </span>
+                </summary>
+                <p className="mt-3 pr-8 text-sm sm:text-[15px] leading-relaxed text-muted font-body">
                   {item.a}
                 </p>
-              </div>
+              </details>
             ))}
           </div>
 

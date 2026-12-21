@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 const title = "Rising Sun Clocks & Gifts Case Study | Regicore";
 const description =
-  "How Rising Sun Clocks and Gifts on New Thippasandra Main Road in Bangalore reached and held a top 3 Google Maps spot for 'clocks in Bangalore' for over 7 months.";
+  "How Rising Sun Clocks and Gifts on New Thippasandra Main Road in Bangalore held a top 3 Google Maps spot for over 7 months and ranked top 3 at 81 of 81 tested points across the city.";
 
 export const metadata: Metadata = {
   title,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description,
     url: "/results/rising-sun",
     siteName: "Regicore",
-    images: [{ url: "/rising-sun-google-search.webp", width: 1200, height: 630, alt: "Rising Sun Clocks and Gifts Google Search result" }],
+    images: [{ url: "/rising-sun-heatmap-9x9.png", width: 1472, height: 641, alt: "Rising Sun Clocks and Gifts 9x9 Google Maps ranking heatmap" }],
     locale: "en_US",
     type: "article",
   },
@@ -29,12 +29,16 @@ const faqs = [
     a: "Over 7 months for the search 'clocks in Bangalore', verified directly in Google Search and Google Maps.",
   },
   {
+    q: "What does 81 of 81 points with an average rank of 1.36 mean?",
+    a: "We scanned 81 separate map locations spaced 1 km apart across Bangalore on Monday 21 December 2026 for 'Clock Shop In bangalore'. Rising Sun ranked in the top three at every single point, averaging position 1.36 across the grid.",
+  },
+  {
     q: "Did this require paid Google Ads?",
-    a: "No. The top 3 Google Maps position came strictly from organic local SEO work on the Google Business Profile, website pages, and local listings.",
+    a: "No. Every ranking and profile view came from organic local SEO work on the Google Business Profile, website pages, and local listings.",
   },
   {
     q: "Can you replicate this exact work in my city?",
-    a: "We check your city and niche first for free. If we do not already work with a competitor in your niche in your city, we show you your current heatmap and agree on one target keyword before starting.",
+    a: "We check your city and niche first for free. If we do not already work with a competitor in your niche in your city, we run your current heatmap and agree on one target keyword before starting.",
   },
 ];
 
@@ -50,13 +54,13 @@ export default function RisingSunCaseStudyPage() {
           </div>
 
           <h1 className="font-display text-balance text-4xl font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">
-            Rising Sun Clocks &amp; Gifts: Top 3 on Google Maps for over 7 months.
+            Rising Sun Clocks &amp; Gifts: Top 3 at 81 of 81 tested points across Bangalore.
           </h1>
 
           {/* Short answer in first screen */}
           <div className="mt-6 rounded-2xl border border-teal/25 bg-surface-elevated p-6">
             <p className="text-base leading-relaxed text-ink">
-              <strong>Summary:</strong> Rising Sun Clocks and Gifts is a retail clock shop on New Thippasandra Main Road in Bangalore. With Regicore&apos;s Maps Rank work ($750/month tier), the shop moved into the <strong>top 3 on Google Maps for &ldquo;clocks in Bangalore&rdquo;</strong> and has held that position for <strong>over 7 months</strong> with zero ad spend.
+              <strong>Summary:</strong> Rising Sun Clocks and Gifts is a retail clock shop on New Thippasandra Main Road in Bangalore. With Regicore&apos;s Maps Rank work ($750/month tier), the shop moved into the <strong>top 3 on Google Maps for &ldquo;clocks in Bangalore&rdquo;</strong> and has held that spot for <strong>over 7 months</strong> with zero ad spend. On Monday 21 December 2026, a 9 × 9 grid scan for <strong>&ldquo;Clock Shop In bangalore&rdquo;</strong> showed Rising Sun in the top three at <strong>81 of 81 tested points</strong>, with an average rank of <strong>1.36</strong>.
             </p>
           </div>
 
@@ -75,22 +79,80 @@ export default function RisingSunCaseStudyPage() {
             </figcaption>
           </figure>
 
+          {/* Geographical ranking coverage */}
+          <section className="mt-12 border-t border-line pt-10" aria-labelledby="geo-coverage-heading">
+            <h2 id="geo-coverage-heading" className="font-display text-2xl font-medium text-ink sm:text-3xl">
+              Geographical ranking coverage
+            </h2>
+            <div className="mt-5 space-y-4 text-[15.5px] leading-relaxed text-muted">
+              <p>
+                Search your own business from your desk and you will almost always look like #1. Google knows you are standing inside your shop. Drive two kilometres away and half of local businesses drop straight off the map.
+              </p>
+              <p>
+                A single Google Search screenshot only proves one spot. To test real coverage across the city, we scanned a 9 × 9 grid across Bangalore on Monday 21 December 2026, spaced 1 km between points, for the query &ldquo;Clock Shop In bangalore&rdquo;.
+              </p>
+              <p>
+                Rising Sun ranked in the top three at <strong className="text-ink">81 of 81 tested points</strong> for &ldquo;Clock Shop In bangalore&rdquo; on the scan date. The dashboard reports an <strong className="text-ink">average rank of 1.36</strong> (ARP 1.36, ATRP 1.36) across 130 businesses that appeared in the top 20 at one or more spots.
+              </p>
+              <p>
+                Most local agencies hide this map because it exposes weak pockets two streets over. Green pins across all 81 points are hard to fake.
+              </p>
+            </div>
+
+            {/* Clean heatmap - uncropped so map attribution stays fully visible */}
+            <figure className="mt-8 rounded-2xl border border-line bg-surface-elevated p-2.5 sm:p-4">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/rising-sun-heatmap-9x9.png"
+                alt="Clean 9 by 9 local ranking heatmap for Rising Sun Clocks and Gifts showing top 3 pins across all 81 tested points in Bangalore"
+                width={1472}
+                height={641}
+                className="block h-auto w-full"
+                decoding="async"
+              />
+              <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
+                &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026. Map attribution: Leaflet | © OpenStreetMap.
+              </figcaption>
+            </figure>
+
+            {/* Supporting evidence: full dashboard view with scan details */}
+            <figure className="mt-6 rounded-2xl border border-line bg-surface-elevated p-2.5 sm:p-4">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/rising-sun-heatmap-dashboard.png"
+                alt="Full heatmap scan dashboard for Risingsun Clocks and Gifts showing 9x9 grid, 1 km apart, zoom 13z, scanned 2026-12-21, top 3 at 81 of 81 points, ARP 1.36 and ATRP 1.36"
+                width={1905}
+                height={937}
+                className="block h-auto w-full"
+                decoding="async"
+              />
+              <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
+                Supporting scan dashboard (2026-12-21): 9 × 9 grid, 1 km apart, zoom 13z, top 3 at 81 of 81 points (100%), ARP 1.36, ATRP 1.36, and 130 businesses seen in the top 20.
+              </figcaption>
+            </figure>
+          </section>
+
           {/* Key facts strip */}
-          <section className="mt-10 grid gap-4 sm:grid-cols-3">
+          <section className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div className="rounded-2xl border border-line bg-surface p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Client</p>
               <p className="mt-1.5 font-display text-xl font-medium text-ink">Rising Sun Clocks &amp; Gifts</p>
               <p className="mt-1 text-xs text-muted">New Thippasandra Main Road, Bangalore</p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Target Keyword</p>
-              <p className="mt-1.5 font-display text-xl font-medium text-ink">&ldquo;clocks in Bangalore&rdquo;</p>
-              <p className="mt-1 text-xs text-muted">Google Maps Top 3 Local Pack</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Grid Scan (21 Dec 2026)</p>
+              <p className="mt-1.5 font-display text-xl font-medium text-teal">81 of 81 Top 3</p>
+              <p className="mt-1 text-xs text-muted">&ldquo;Clock Shop In bangalore&rdquo; · Avg rank 1.36</p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Result Held</p>
-              <p className="mt-1.5 font-display text-xl font-medium text-teal">7+ months</p>
-              <p className="mt-1 text-xs text-muted">Organic Maps ranking, zero ad spend</p>
+              <p className="mt-1.5 font-display text-xl font-medium text-ink">7+ months</p>
+              <p className="mt-1 text-xs text-muted">Top 3 for &ldquo;clocks in Bangalore&rdquo;, zero ads</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Profile Views (Jun to Nov 2026)</p>
+              <p className="mt-1.5 font-display text-xl font-medium text-ink">51,514</p>
+              <p className="mt-1 text-xs text-muted">25,031 searches · Google Business Profile</p>
             </div>
           </section>
 
@@ -102,10 +164,10 @@ export default function RisingSunCaseStudyPage() {
                 Basic SEO. No magic tricks. (Anyone selling you &ldquo;secret algorithms&rdquo; is taking your money.)
               </p>
               <p>
-                We fixed the shop&apos;s Google Business Profile categories, opening hours, service descriptions, and photos so Google knew exactly what the store sold and where it sat.
+                First, we fixed the shop&apos;s Google Business Profile categories, opening hours, service descriptions, and photos so Google knew what the store sold and where it sat. Most shops leave half of this blank and wonder why Google picks the competitor down the road.
               </p>
               <p>
-                We cleaned up inconsistent business listings across local directories and aligned the shop&apos;s name, address, and phone details everywhere. Then we tracked pin positions across Bangalore using a local ranking heatmap each month and kept the profile active.
+                Next, we cleaned up inconsistent business listings across local directories and aligned the shop&apos;s name, address, and phone details everywhere. Then we tracked pin positions across Bangalore using a local ranking heatmap each month, spotted weak edges early, and kept the profile active.
               </p>
               <p>
                 Simple, unglamorous work. Most agencies skip it because it does not look fancy on a monthly report.
@@ -113,15 +175,25 @@ export default function RisingSunCaseStudyPage() {
             </div>
           </section>
 
-          {/* Visible FAQ */}
+          {/* Collapsible FAQ */}
           <section className="mt-12 border-t border-line pt-10">
             <h2 className="font-display text-2xl font-medium text-ink sm:text-3xl">Questions about this result</h2>
             <div className="mt-6 divide-y divide-line border-y border-line">
               {faqs.map((item) => (
-                <div key={item.q} className="py-5">
-                  <h3 className="font-display text-lg font-medium text-ink">{item.q}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{item.a}</p>
-                </div>
+                <details key={item.q} className="group py-5">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-medium text-ink select-none [&::-webkit-details-marker]:hidden">
+                    <span>{item.q}</span>
+                    <span
+                      aria-hidden="true"
+                      className="flex h-6 w-6 shrink-0 items-center justify-center text-muted transition-transform duration-200 group-open:rotate-45 group-open:text-ink"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 3.25V12.75M3.25 8H12.75" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <p className="mt-2 pr-8 text-sm leading-relaxed text-muted">{item.a}</p>
+                </details>
               ))}
             </div>
           </section>

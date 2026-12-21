@@ -12,36 +12,36 @@ export default function RisingSunShowcase() {
           </p>
         </div>
 
-        <div className="mx-auto mt-10 grid max-w-2xl grid-cols-3 divide-x divide-line border-y border-line py-6 text-center">
+        <div className="mx-auto mt-10 grid max-w-3xl grid-cols-1 gap-6 border-y border-line py-6 text-center sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line">
           <div className="px-2 sm:px-6">
             <p className="font-display text-2xl font-medium tracking-tight text-ink sm:text-4xl">Top 3</p>
             <p className="mt-1 text-xs text-muted sm:text-sm">Google Maps</p>
           </div>
           <div className="px-2 sm:px-6">
-            <p className="font-display text-2xl font-medium tracking-tight text-ink sm:text-4xl">51,514</p>
-            <p className="mt-1 text-xs text-muted sm:text-sm">Profile views</p>
+            <p className="font-display text-2xl font-medium tracking-tight text-ink sm:text-4xl">81 of 81</p>
+            <p className="mt-1 text-xs text-muted sm:text-sm">tested locations ranked in the top 3.</p>
           </div>
           <div className="px-2 sm:px-6">
             <p className="font-display text-2xl font-medium tracking-tight text-ink sm:text-4xl">25,031</p>
-            <p className="mt-1 text-xs text-muted sm:text-sm">Searches</p>
+            <p className="mt-1 text-xs text-muted sm:text-sm">Searches (Jun to Nov 2026)</p>
           </div>
         </div>
 
         <figure className="mt-10">
-          <div className="overflow-hidden rounded-2xl border border-line-low">
-            {/* This screenshot shows a single search, whose position can vary by location and time. */}
+          <div className="rounded-2xl border border-line-low bg-surface-elevated p-2 sm:p-3">
+            {/* Full uncropped 9x9 heatmap preserving Leaflet and OpenStreetMap attribution in the bottom-right corner. */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/rising-sun-google-search.webp"
-              alt="Google search for clocks in Bangalore showing Rising Sun Clocks and Gifts in the local results."
+              src="/rising-sun-heatmap-9x9.png"
+              alt="9 by 9 Google Maps ranking heatmap for Rising Sun Clocks and Gifts showing top 3 rankings at all 81 tested locations across Bangalore for Clock Shop In bangalore."
               className="block h-auto w-full"
-              width={1400}
-              height={850}
+              width={1472}
+              height={641}
               decoding="async"
             />
           </div>
-          <figcaption className="mt-3 text-center text-xs text-muted">
-            Google Business Profile Performance, June to November 2026. Results vary by location and time.
+          <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
+            &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026.
           </figcaption>
         </figure>
 
