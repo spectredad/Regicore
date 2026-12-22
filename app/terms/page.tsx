@@ -17,7 +17,7 @@ export default function TermsPage() {
         <h1 className="mt-5 font-display text-4xl sm:text-5xl leading-tight tracking-tight text-ink">
           Terms of Service
         </h1>
-        <p className="mt-4 text-sm text-muted">Last updated: December 11, 2026</p>
+        <p className="mt-4 text-sm text-muted">Last updated: December 22, 2026</p>
 
         <div className="mt-10 space-y-10 text-[15.5px] leading-relaxed text-muted">
           <section className="space-y-3">
@@ -63,7 +63,7 @@ export default function TermsPage() {
               <a href="/services/ai-seo" className="text-ink underline underline-offset-4 hover:text-teal">
                 AI SEO page
               </a>
-              : 50 buyer questions checked across ChatGPT, Gemini, Perplexity, Claude and Google AI, 20 articles, 10 comparison or &ldquo;best in your city&rdquo; pages, site and schema fixes, directory listings, outside mentions, weekly rival notes and a one-page monthly re-check.
+              : 50 buyer questions checked across 5 AI platforms (ChatGPT, Gemini, Perplexity, Claude and Google AI), 20 articles, 10 comparison or &ldquo;best in your city&rdquo; pages, site and schema fixes, directory listings, outside mentions, weekly rival notes and a one-page monthly re-check.
             </p>
             <p>
               AI SEO is built for local businesses, multi-location companies, B2B and B2C services with real customers. It is not for e-commerce stores or startups without customers yet.
@@ -72,7 +72,7 @@ export default function TermsPage() {
               <strong className="font-semibold text-ink">Month-one refund guarantee:</strong> If you are not happy after month one, email us by day 37 from your start date and we refund your full $3,300 upfront payment.
             </p>
             <p>
-              <strong className="font-semibold text-ink">30-day delivery guarantee:</strong> If your audit, technical fixes and first 15 pages are not live within 30 days of receiving your access, month two is free.
+              <strong className="font-semibold text-ink">30-day delivery guarantee:</strong> If your audit, technical fixes and first 15 pages are not live within 30 days of receiving your access, we add one extra month of AI SEO free to the end of your prepaid 3-month term (4 months of work for your $3,300 payment).
             </p>
           </section>
 

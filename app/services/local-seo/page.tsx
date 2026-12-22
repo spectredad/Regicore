@@ -6,7 +6,7 @@ import RisingSunShowcase from "@/components/RisingSunShowcase";
 import CTABanner from "@/components/CTABanner";
 import Footer from "@/components/Footer";
 
-const title = "Local SEO & Google Maps Ranking ($750/mo, 1 Business Per City) | Regicore";
+const title = "Local SEO & Google Maps Ranking Services | Regicore";
 const description =
   "Regicore provides Local SEO (Google Maps) for local service businesses. $750/month, month to month, 1 business per niche per city, 90-day page-one target or up to 30 extra days free.";
 
@@ -155,7 +155,7 @@ export default function LocalSeoPage() {
 
           <h1 className="font-display text-balance text-4xl font-medium leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl md:text-6xl">
             Rank top 3 on Google Maps.{" "}
-            <span className="text-teal">One business per city.</span>
+            <span className="text-teal">One business per niche per city.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">

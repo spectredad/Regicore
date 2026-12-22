@@ -92,7 +92,7 @@ export default function HardestWorkingSEOExpert() {
                 <p>Rising Sun is a clock and gift shop on New Thippasandra Main Road in Bangalore. Real storefront. Real walk-in buyers.</p>
                 <p>When someone in Bangalore needs a wall clock or a gift, they pull out their phone and type &ldquo;clocks in Bangalore&rdquo; or &ldquo;clock shop in Bangalore&rdquo;. Whoever sits in the top 3 on Google Maps gets the call and the directions tap. Number seven gets nothing.</p>
                 <p>We worked on their Google Business Profile and local search signals so Google had zero doubt about what they sell and where they are. Simple, unglamorous work. Most agencies skip it because it doesn&apos;t look fancy on a monthly report.</p>
-                <p>The result? Rising Sun held a top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo; for over 7 months.</p>
+                <p>The result? Rising Sun held a top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo; for over 7 months. <a href="/results/rising-sun">Read the full Rising Sun case study</a>.</p>
                 <div className={styles.resultFacts}>
                   <div><strong>Top 3</strong><span>Google Maps</span></div>
                   <div><strong>7+ months</strong><span>For &ldquo;clocks in Bangalore&rdquo;</span></div>

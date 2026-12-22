@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 const LEAD_ENDPOINT = "/api/leads";
 
-const AI_NAMES = ["ChatGPT", "Gemini", "Google", "Perplexity", "Claude", "Copilot"];
+const AI_NAMES = ["ChatGPT", "Gemini", "Google", "Perplexity", "Claude"];
 const ASK_EXAMPLES = [
   "best roofer in Austin",
   "accountant for my small business in Dallas",
@@ -39,7 +39,7 @@ const MONTH_DATA: Record<
       ["ChatGPT", 4],
       ["Perplexity", 1],
       ["Gemini", 1],
-      ["Copilot", 0],
+      ["Claude", 0],
     ],
     leads: 6,
   },
@@ -55,7 +55,7 @@ const MONTH_DATA: Record<
       ["ChatGPT", 61],
       ["Perplexity", 18],
       ["Gemini", 14],
-      ["Copilot", 7],
+      ["Claude", 7],
     ],
     leads: 23,
   },
@@ -534,14 +534,13 @@ export default function AiSeoClient() {
               </button>
             </div>
             <div className="ais">
-              <p>We check all six. Free.</p>
+              <p>We check all five. Free.</p>
               <ul>
                 <li>ChatGPT</li>
                 <li>Gemini</li>
                 <li>Google AI Mode</li>
                 <li>Perplexity</li>
                 <li>Claude</li>
-                <li>Copilot</li>
               </ul>
             </div>
           </div>
@@ -612,7 +611,7 @@ export default function AiSeoClient() {
                       <i style={{ width: `${(cur.named / 50) * 100}%` }} />
                     </div>
                     <div className="chips">
-                      {["ChatGPT", "Gemini", "Google AI", "Perplexity", "Claude", "Copilot"].map((c, i) => (
+                      {["ChatGPT", "Gemini", "Google AI", "Perplexity", "Claude"].map((c, i) => (
                         <span key={c} className={i < cur.chips ? "on" : ""}>
                           {c}
                         </span>
@@ -863,7 +862,7 @@ export default function AiSeoClient() {
                   <span className="ln" />
                 </div>
                 <span className="mono">Every month</span>
-                <h3 style={{ color: "var(--cream)" }}>We test all six again</h3>
+                <h3 style={{ color: "var(--cream)" }}>We test all five again</h3>
                 <p>50 buyer questions, every AI, every month. One page showing where you won, where you missed and what ships next.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
@@ -1005,7 +1004,7 @@ export default function AiSeoClient() {
               </div>
               <div>
                 <h3>Audit, fixes and 15 pages not live in 30 days?</h3>
-                <p>Month two is on us.</p>
+                <p>We add an extra month free to your 3-month prepaid term.</p>
               </div>
               <div>
                 <h3>What we won&apos;t lie about</h3>
@@ -1026,11 +1025,18 @@ export default function AiSeoClient() {
               </details>
               <details open>
                 <summary><span className="fi k2"><Icon id="i-chart" /></span>How long until I see it move?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Your free check lands in 2 working days. Pages and fixes go live inside 30 days. Our own test pages shifted AI answers in about a week. Real business, real rivals: give it three months.</p>
+                <p>
+                  Your free check lands in 2 working days. Pages and fixes go live inside 30 days. Our own test pages (
+                  <a href="/hardest-working-seo-expert-bangalore">hardest working SEO expert in Bangalore</a> and{" "}
+                  <a href="/luckiest-man-in-bangalore">luckiest man in Bangalore</a>) shifted AI answers in about a week. Real business, real rivals: give it three months.
+                </p>
               </details>
               <details open>
                 <summary><span className="fi k3"><Icon id="i-shield" /></span>What if it doesn&apos;t work for us?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Not happy after month one, ask by day 37 and you get every dollar back. And if the audit, fixes and 15 pages aren&apos;t live by day 30, month two is free.</p>
+                <p>
+                  Not happy after month one, ask by day 37 and you get every dollar back. And if the audit, fixes and 15 pages aren&apos;t live by day 30, you get an extra month free added to your 3-month prepaid term. Full details are in our{" "}
+                  <a href="/terms">Terms of Service</a> and <a href="/pricing">Pricing</a>.
+                </p>
               </details>
               <details open>
                 <summary><span className="fi k1"><Icon id="i-clock" /></span>How much of my time will this eat?<Icon id="i-plus" className="i plus" /></summary>
@@ -1108,7 +1114,7 @@ export default function AiSeoClient() {
         <div className="wrap">
           <span>
             Regicore, Bangalore. Your answers go to Regicore only.{" "}
-            <a href="/privacy">Privacy Policy</a>
+            <a href="/pricing">Pricing</a> · <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a>
           </span>
           <span>
             Questions: <a href="mailto:varun.l@regicorehq.com">varun.l@regicorehq.com</a>

@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Did this require paid Google Ads?",
-    a: "No. Every ranking and profile view came from organic local SEO work on the Google Business Profile, website pages, and local listings.",
+    a: "No paid Google Ads were run. The visibility and profile activity shown here are organic, alongside our local SEO work on the Google Business Profile, website pages, and local listings.",
   },
   {
     q: "Can you replicate this exact work in my city?",
@@ -86,7 +86,7 @@ export default function RisingSunCaseStudyPage() {
             </h2>
             <div className="mt-5 space-y-4 text-[15.5px] leading-relaxed text-muted">
               <p>
-                Search your own business from your desk and you will almost always look like #1. Google knows you are standing inside your shop. Drive two kilometres away and half of local businesses drop straight off the map.
+                Search your own business from your desk and you will almost always look like #1. Google knows you are standing inside your shop.
               </p>
               <p>
                 A single Google Search screenshot only proves one spot. To test real coverage across the city, we scanned a 9 × 9 grid across Bangalore on Monday 21 December 2026, spaced 1 km between points, for the query &ldquo;Clock Shop In bangalore&rdquo;.
@@ -132,12 +132,12 @@ export default function RisingSunCaseStudyPage() {
             </figure>
           </section>
 
-          {/* Key facts strip */}
+          {/* Key facts strip - four separate, dated measurements */}
           <section className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div className="rounded-2xl border border-line bg-surface p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Client</p>
-              <p className="mt-1.5 font-display text-xl font-medium text-ink">Rising Sun Clocks &amp; Gifts</p>
-              <p className="mt-1 text-xs text-muted">New Thippasandra Main Road, Bangalore</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Historical Ranking</p>
+              <p className="mt-1.5 font-display text-xl font-medium text-ink">7+ months Top 3</p>
+              <p className="mt-1 text-xs text-muted">&ldquo;clocks in Bangalore&rdquo; · Reported by Regicore</p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Grid Scan (21 Dec 2026)</p>
@@ -145,14 +145,14 @@ export default function RisingSunCaseStudyPage() {
               <p className="mt-1 text-xs text-muted">&ldquo;Clock Shop In bangalore&rdquo; · Avg rank 1.36</p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Result Held</p>
-              <p className="mt-1.5 font-display text-xl font-medium text-ink">7+ months</p>
-              <p className="mt-1 text-xs text-muted">Top 3 for &ldquo;clocks in Bangalore&rdquo;, zero ads</p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Profile Views (Jun to Nov 2026)</p>
               <p className="mt-1.5 font-display text-xl font-medium text-ink">51,514</p>
-              <p className="mt-1 text-xs text-muted">25,031 searches · Google Business Profile</p>
+              <p className="mt-1 text-xs text-muted">Google Business Profile Performance</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Searches (Jun to Nov 2026)</p>
+              <p className="mt-1.5 font-display text-xl font-medium text-ink">25,031</p>
+              <p className="mt-1 text-xs text-muted">Google Business Profile Performance</p>
             </div>
           </section>
 
@@ -223,6 +223,9 @@ export default function RisingSunCaseStudyPage() {
               Documented by <strong className="text-ink">Varun</strong>, Regicore (New Thippasandra, Bangalore). Updated December 2026.
             </p>
             <div className="flex flex-wrap gap-4">
+              <Link href="/services/local-seo" className="text-teal hover:underline">
+                Local SEO service →
+              </Link>
               <Link href="/pricing" className="text-teal hover:underline">
                 See pricing →
               </Link>

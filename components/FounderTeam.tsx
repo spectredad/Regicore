@@ -77,7 +77,11 @@ export default function FounderTeam() {
           </div>
           <div className="space-y-4 text-[15.5px] leading-relaxed text-muted">
             <p>
-              <strong className="font-semibold text-ink">Rising Sun Clocks and Gifts</strong> is a clock shop on New Thippasandra Main Road in Bangalore. They have held a top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo; for over 7 months. Basic SEO. Accurate listings, clean pages, and steady work most agencies skip because it does not look fancy on a PDF report.
+              <strong className="font-semibold text-ink">Rising Sun Clocks and Gifts</strong> is a clock shop on New Thippasandra Main Road in Bangalore. They have held a top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo; for over 7 months. Basic SEO. Accurate listings, clean pages, and steady work most agencies skip because it does not look fancy on a PDF report.{" "}
+              <Link href="/results/rising-sun" className="text-teal underline underline-offset-4">
+                Read the Rising Sun case study
+              </Link>
+              .
             </p>
             <p>
               We also test AI search on our own domain before selling it to anyone. Pages we published on{" "}
