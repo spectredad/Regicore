@@ -32,7 +32,5 @@ Thumbs.db
 *.tsbuildinfo
 next-env.d.ts
 
-# Local-only SOPs (never push to GitHub)
-.agents/skills/ai-seo-skill/
-.agents/skills/general-seo/
-.agents/regicore-ai-seo-context.md
+# Local-only agent skills & SOPs (never push to GitHub)
+.agents/
