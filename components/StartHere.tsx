@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { classifyLeadSource } from "@/lib/leadSource";
 
 const emptyForm = { name: "", email: "", company: "", practiceArea: "", city: "", heardFrom: "" };
 
@@ -43,7 +44,7 @@ export default function StartHere({ law = false }: { law?: boolean }) {
         const w = window as unknown as { gtag?: (...args: unknown[]) => void };
         w.gtag?.("event", "generate_lead", {
           form_name: law ? "law_market_check" : "market_check",
-          lead_source: form.heardFrom.trim() || "unspecified",
+          lead_source: classifyLeadSource(form.heardFrom),
         });
       }
 

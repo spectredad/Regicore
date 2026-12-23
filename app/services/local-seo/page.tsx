@@ -108,7 +108,7 @@ const jsonLd = {
         url: "https://www.regicore.com",
       },
       description,
-      areaServed: ["US", "GB", "CA", "AU", "IN"],
+      areaServed: ["US", "GB", "CA", "AU"],
       offers: {
         "@type": "Offer",
         price: "750",
@@ -207,7 +207,7 @@ export default function LocalSeoPage() {
                 Most agencies take five plumbers in the same town and collect five retainers. We lock your niche and city the day you start. If your rival calls us the next morning, we say no.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted">
-                We work with local service businesses across the US, UK, Canada, Australia, and India.
+                We work with local service businesses across the US, UK, Canada, and Australia.
               </p>
             </div>
 

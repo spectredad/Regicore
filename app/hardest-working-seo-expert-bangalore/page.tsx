@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 
 const title = "Hardest Working SEO Expert in Bangalore | Regicore";
 const description =
-  "Varun has been called the hardest working SEO expert in Bangalore. Here’s the proof.";
+  "A self-run SEO ranking test by Varun at Regicore to show how basic SEO gets a page to the top of Google and AI answers.";
 const url = "https://www.regicore.com/hardest-working-seo-expert-bangalore";
 
 export const metadata: Metadata = {
@@ -130,7 +130,7 @@ export default function HardestWorkingSEOExpert() {
                 <h2>Okay, can you do this for my business?</h2>
                 <p>Fair question.</p>
                 <p>You don&apos;t need to rank for &ldquo;hardest working&rdquo; anything. You need to show up when someone searches for your service in your city.</p>
-                <p>We take one business per niche in each city for Local SEO ($750/month), and we also run AI SEO ($1,100/month) to get you named by ChatGPT, Gemini and Google AI.</p>
+                <p>We take one business per niche in each city for <a href="/services/local-seo">Local SEO</a> ($750/month), and we also run AI SEO ($1,100/month) to get you named by ChatGPT, Gemini and Google AI.</p>
                 <p>Want to see where you stand right now? Grab a free market check. Takes two minutes.</p>
                 <a href="/start" className={styles.homeButton}>Get your free market check <span aria-hidden="true">↗</span></a>
               </section>

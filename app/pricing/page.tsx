@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Are there long-term 12-month contracts?",
-    a: "No. Maps Rank is month to month from day one. AI SEO requires the first 3 months up front ($3,300) because AI search takes 60 to 90 days to shift, then moves month to month. Stop whenever you want.",
+    a: "No. Maps Rank is month to month from day one. AI SEO requires the first 3 months up front ($3,300) so the pages and citations have time to compound, then moves month to month. Stop whenever you want.",
   },
   {
     q: "What happens if we want more than one keyword or city?",
@@ -152,7 +152,7 @@ export default function PricingGuidePage() {
               <div className="rounded-2xl border border-line bg-surface p-5">
                 <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Save your money</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-muted">
-                  Brand-new businesses with zero customers yet, or anyone expecting page one by next Friday. Search compounds over 60 to 90 days.
+                  Brand-new businesses with zero customers yet, or anyone expecting page one by next Friday. Search takes months of steady work to compound.
                 </p>
               </div>
             </div>

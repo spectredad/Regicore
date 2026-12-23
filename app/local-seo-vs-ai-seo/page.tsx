@@ -98,7 +98,7 @@ export default function LocalSeoVsAiSeoPage() {
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-muted">Typical timeline</td>
                     <td className="px-4 py-3.5">90-day page-one target (+ up to 30 extra days free)</td>
-                    <td className="px-4 py-3.5">Pages live in month 1; competitive AI answers shift in ~90 days</td>
+                    <td className="px-4 py-3.5">First 15 pages live within 30 days; we ask for 3 months up front so the work has time to compound</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-muted">Exclusivity</td>

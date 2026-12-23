@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const rows = [
   {
     feature: "Base location",
-    regicore: "New Thippasandra, Bangalore, India (serves US, UK, Canada, Australia, India)",
+    regicore: "New Thippasandra, Bangalore, India (serves US, UK, Canada, Australia)",
     profResults: "Amsterdam, Netherlands (serves Netherlands and English-speaking markets)",
   },
   {

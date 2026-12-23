@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { classifyLeadSource } from "@/lib/leadSource";
 
 const LEAD_ENDPOINT = "/api/leads";
 
@@ -380,7 +381,7 @@ export default function AiSeoClient() {
         const w = window as unknown as { gtag?: (...args: unknown[]) => void };
         w.gtag?.("event", "generate_lead", {
           form_name: "ai_seo_free_check",
-          lead_source: (finalAnswers.heard_from || "").trim() || "unspecified",
+          lead_source: classifyLeadSource(finalAnswers.heard_from),
         });
       }
       setModalStatus("sent");
@@ -516,6 +517,25 @@ export default function AiSeoClient() {
           </div>
 
           <div className="wrap">
+            <p
+              className="mono"
+              style={{
+                position: "relative",
+                zIndex: 2,
+                display: "inline-block",
+                marginBottom: 20,
+                padding: "5px 12px",
+                borderRadius: 999,
+                border: "1px solid var(--line2)",
+                background: "var(--panel)",
+                color: "var(--blue)",
+                textTransform: "uppercase",
+                letterSpacing: "0.08em",
+                fontWeight: 600,
+              }}
+            >
+              AI SEO
+            </p>
             <h1>
               Be the business
               <br />
@@ -527,6 +547,19 @@ export default function AiSeoClient() {
                 <span className="caret" aria-hidden="true" />
               </span>
             </h1>
+            <p
+              className="muted"
+              style={{
+                position: "relative",
+                zIndex: 2,
+                margin: "22px auto 0",
+                maxWidth: 680,
+                fontSize: 15,
+                lineHeight: 1.55,
+              }}
+            >
+              For local and service businesses · 50 buyer prompts + 30 pages/mo across 5 AI platforms · $1,100/mo · $3,300 first 3 months up front · One business per niche per city
+            </p>
             <div className="row">
               <button className="btn" type="button" onClick={() => openModal()}>
                 Check what AI says
@@ -549,10 +582,26 @@ export default function AiSeoClient() {
         {/* MONTH 1 / MONTH 6 */}
         <section className="pad" id="results" ref={resultsRef}>
           <div className="wrap">
+            <p
+              className="mono rv"
+              style={{
+                display: "inline-block",
+                marginBottom: 14,
+                padding: "4px 10px",
+                borderRadius: 999,
+                border: "1px solid var(--line2)",
+                background: "var(--panel)",
+                color: "var(--muted)",
+                textTransform: "uppercase",
+                letterSpacing: "0.06em",
+              }}
+            >
+              Illustrative example · Sample simulation
+            </p>
             <h2 className="big rv">
               Today, AI names your rival.
               <br />
-              In 6 months, it names you.
+              Here is what 6 months of steady work targets.
             </h2>
             <div className="res">
               <div className="window rv">

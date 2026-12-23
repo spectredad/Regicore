@@ -30,15 +30,22 @@ export default function RisingSunShowcase() {
         <figure className="mt-10">
           <div className="rounded-2xl border border-line-low bg-surface-elevated p-2 sm:p-3">
             {/* Full uncropped 9x9 heatmap preserving Leaflet and OpenStreetMap attribution in the bottom-right corner. */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/rising-sun-heatmap-9x9.png"
-              alt="9 by 9 Google Maps ranking heatmap for Rising Sun Clocks and Gifts showing top 3 rankings at all 81 tested locations across Bangalore for Clock Shop In bangalore."
-              className="block h-auto w-full"
-              width={1472}
-              height={641}
-              decoding="async"
-            />
+            <picture>
+              <source
+                type="image/webp"
+                srcSet="/rising-sun-heatmap-9x9-360.webp 360w, /rising-sun-heatmap-9x9-720.webp 720w, /rising-sun-heatmap-9x9-1472.webp 1472w"
+                sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1024px) 720px, 864px"
+              />
+              <img
+                src="/rising-sun-heatmap-9x9.png"
+                alt="9 by 9 Google Maps ranking heatmap for Rising Sun Clocks and Gifts showing top 3 rankings at all 81 tested locations across Bangalore for Clock Shop In bangalore."
+                className="block h-auto w-full"
+                width={1472}
+                height={641}
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </div>
           <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
             &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026.

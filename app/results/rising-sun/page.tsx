@@ -92,7 +92,7 @@ export default function RisingSunCaseStudyPage() {
                 A single Google Search screenshot only proves one spot. To test real coverage across the city, we scanned a 9 × 9 grid across Bangalore on Monday 21 December 2026, spaced 1 km between points, for the query &ldquo;Clock Shop In bangalore&rdquo;.
               </p>
               <p>
-                Rising Sun ranked in the top three at <strong className="text-ink">81 of 81 tested points</strong> for &ldquo;Clock Shop In bangalore&rdquo; on the scan date. The dashboard reports an <strong className="text-ink">average rank of 1.36</strong> (ARP 1.36, ATRP 1.36) across 130 businesses that appeared in the top 20 at one or more spots.
+                Rising Sun ranked in the top three at <strong className="text-ink">81 of 81 tested points</strong> for &ldquo;Clock Shop In bangalore&rdquo; on the scan date. The dashboard reports an <strong className="text-ink">average rank of 1.36</strong> across the 81 tested points (ARP 1.36, ATRP 1.36). In total, 130 businesses appeared in the top 20 at one or more spots.
               </p>
               <p>
                 Most local agencies hide this map because it exposes weak pockets two streets over. Green pins across all 81 points are hard to fake.
@@ -101,35 +101,71 @@ export default function RisingSunCaseStudyPage() {
 
             {/* Clean heatmap - uncropped so map attribution stays fully visible */}
             <figure className="mt-8 rounded-2xl border border-line bg-surface-elevated p-2.5 sm:p-4">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/rising-sun-heatmap-9x9.png"
-                alt="Clean 9 by 9 local ranking heatmap for Rising Sun Clocks and Gifts showing top 3 pins across all 81 tested points in Bangalore"
-                width={1472}
-                height={641}
-                className="block h-auto w-full"
-                decoding="async"
-              />
+              <picture>
+                <source
+                  type="image/webp"
+                  srcSet="/rising-sun-heatmap-9x9-360.webp 360w, /rising-sun-heatmap-9x9-720.webp 720w, /rising-sun-heatmap-9x9-1472.webp 1472w"
+                  sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1024px) 720px, 864px"
+                />
+                <img
+                  src="/rising-sun-heatmap-9x9.png"
+                  alt="Clean 9 by 9 local ranking heatmap for Rising Sun Clocks and Gifts showing top 3 pins across all 81 tested points in Bangalore"
+                  width={1472}
+                  height={641}
+                  loading="lazy"
+                  decoding="async"
+                  className="block h-auto w-full"
+                />
+              </picture>
               <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
                 &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026. Map attribution: Leaflet | © OpenStreetMap.
               </figcaption>
             </figure>
 
-            {/* Supporting evidence: full dashboard view with scan details */}
-            <figure className="mt-6 rounded-2xl border border-line bg-surface-elevated p-2.5 sm:p-4">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/rising-sun-heatmap-dashboard.png"
-                alt="Full heatmap scan dashboard for Risingsun Clocks and Gifts showing 9x9 grid, 1 km apart, zoom 13z, scanned 2026-12-21, top 3 at 81 of 81 points, ARP 1.36 and ATRP 1.36"
-                width={1905}
-                height={937}
-                className="block h-auto w-full"
-                decoding="async"
-              />
-              <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
-                Supporting scan dashboard (2026-12-21): 9 × 9 grid, 1 km apart, zoom 13z, top 3 at 81 of 81 points (100%), ARP 1.36, ATRP 1.36, and 130 businesses seen in the top 20.
-              </figcaption>
-            </figure>
+            {/* Supporting evidence: full dashboard view behind a toggle so browsers defer the 2 MB image until opened */}
+            <details className="group mt-6 rounded-2xl border border-line bg-surface-elevated p-4 sm:p-5">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-medium text-ink select-none [&::-webkit-details-marker]:hidden">
+                <span>View full scan dashboard (supporting evidence)</span>
+                <span
+                  aria-hidden="true"
+                  className="flex h-6 w-6 shrink-0 items-center justify-center text-muted transition-transform duration-200 group-open:rotate-45 group-open:text-ink"
+                >
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.25V12.75M3.25 8H12.75" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                  </svg>
+                </span>
+              </summary>
+              <figure className="mt-4">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcSet="/rising-sun-heatmap-dashboard-360.webp 360w, /rising-sun-heatmap-dashboard-720.webp 720w, /rising-sun-heatmap-dashboard-1905.webp 1905w"
+                    sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1024px) 720px, 864px"
+                  />
+                  <img
+                    src="/rising-sun-heatmap-dashboard.png"
+                    alt="Full heatmap scan dashboard for Risingsun Clocks and Gifts showing 9x9 grid, 1 km apart, zoom 13z, scanned 2026-12-21, top 3 at 81 of 81 points, ARP 1.36 and ATRP 1.36"
+                    width={1905}
+                    height={937}
+                    loading="lazy"
+                    decoding="async"
+                    className="block h-auto w-full"
+                  />
+                </picture>
+                <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
+                  Supporting scan dashboard (2026-12-21): 9 × 9 grid, 1 km apart, zoom 13z, top 3 at 81 of 81 points (100%), ARP 1.36, ATRP 1.36, and 130 businesses seen in the top 20.{" "}
+                  <a
+                    href="/rising-sun-heatmap-dashboard.png"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-teal underline underline-offset-4"
+                  >
+                    Open full PNG in new tab
+                  </a>
+                  .
+                </figcaption>
+              </figure>
+            </details>
           </section>
 
           {/* Key facts strip - four separate, dated measurements */}
@@ -167,7 +203,11 @@ export default function RisingSunCaseStudyPage() {
                 First, we fixed the shop&apos;s Google Business Profile categories, opening hours, service descriptions, and photos so Google knew what the store sold and where it sat. Most shops leave half of this blank and wonder why Google picks the competitor down the road.
               </p>
               <p>
-                Next, we cleaned up inconsistent business listings across local directories and aligned the shop&apos;s name, address, and phone details everywhere. Then we tracked pin positions across Bangalore using a local ranking heatmap each month, spotted weak edges early, and kept the profile active.
+                Next, we cleaned up inconsistent business listings across local directories and aligned the shop&apos;s name, address, and phone details everywhere. Then we tracked pin positions across Bangalore with our{" "}
+                <Link href="/services/local-seo" className="text-teal underline underline-offset-4">
+                  Local SEO
+                </Link>{" "}
+                heatmap each month, spotted weak edges early, and kept the profile active.
               </p>
               <p>
                 Simple, unglamorous work. Most agencies skip it because it does not look fancy on a monthly report.

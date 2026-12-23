@@ -31,7 +31,7 @@ export default function FounderTeam() {
               Search works the other way around. Fix a business&apos;s Google Business Profile, publish clear pages about what it sells and where it works, and get its facts right across the sites AI reads. Those pages keep bringing in calls months later.
             </p>
             <p>
-              We work out of 3rd Cross, New Thippasandra, Bangalore 560075, and serve clients across the United States, the United Kingdom, Singapore, and India. You talk directly to Varun and the team doing the work. No account managers reading off a slide deck.
+              We work out of 3rd Cross, New Thippasandra, Bangalore 560075, and serve clients across the United States, the United Kingdom, Canada, and Australia. You talk directly to Varun and the team doing the work. No account managers reading off a slide deck.
             </p>
           </div>
         </section>

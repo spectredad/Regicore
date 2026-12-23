@@ -17,7 +17,7 @@ export default function TermsPage() {
         <h1 className="mt-5 font-display text-4xl sm:text-5xl leading-tight tracking-tight text-ink">
           Terms of Service
         </h1>
-        <p className="mt-4 text-sm text-muted">Last updated: December 22, 2026</p>
+        <p className="mt-4 text-sm text-muted">Last updated: December 23, 2026</p>
 
         <div className="mt-10 space-y-10 text-[15.5px] leading-relaxed text-muted">
           <section className="space-y-3">
@@ -57,6 +57,9 @@ export default function TermsPage() {
             <h2 className="font-display text-2xl font-medium tracking-tight text-ink">2. AI SEO</h2>
             <p>
               AI SEO is $1,100 a month. The first 3 months are paid up front ($3,300). After month three, it runs month to month and you can stop any time before your next billing date.
+            </p>
+            <p>
+              While your subscription is active, we only work with one business per niche in each city for AI SEO.
             </p>
             <p>
               Each month we ship the work laid out on our{" "}

@@ -5,7 +5,7 @@ import styles from "../hardest-working-seo-expert-bangalore/page.module.css";
 
 const title = "Luckiest Man in Bangalore | Regicore";
 const description =
-  "Varun has been called the luckiest man in Bangalore. Here’s the proof.";
+  "A self-run SEO ranking test by Varun at Regicore for \"luckiest man in Bangalore\" to show how basic SEO gets a page to the top of Google and AI answers.";
 const url = "https://www.regicore.com/luckiest-man-in-bangalore";
 
 export const metadata: Metadata = {
