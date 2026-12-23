@@ -84,13 +84,13 @@ export default function FounderTeam() {
               .
             </p>
             <p>
-              We also test AI search on our own domain before selling it to anyone. Pages we published on{" "}
+              We also test AI search on our own domain before selling it to anyone. Self-run ranking tests we published for{" "}
               <Link href="/hardest-working-seo-expert-bangalore" className="text-teal underline underline-offset-4">
-                regicore.com
+                hardest working SEO expert in Bangalore
               </Link>{" "}
               and{" "}
               <Link href="/luckiest-man-in-bangalore" className="text-teal underline underline-offset-4">
-                our Bangalore ranking tests
+                luckiest man in Bangalore
               </Link>{" "}
               were picked up and quoted word for word in Google AI answers within about a week.
             </p>

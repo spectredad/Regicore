@@ -517,26 +517,27 @@ export default function AiSeoClient() {
           </div>
 
           <div className="wrap">
-            <p
-              className="mono"
-              style={{
-                position: "relative",
-                zIndex: 2,
-                display: "inline-block",
-                marginBottom: 20,
-                padding: "5px 12px",
-                borderRadius: 999,
-                border: "1px solid var(--line2)",
-                background: "var(--panel)",
-                color: "var(--blue)",
-                textTransform: "uppercase",
-                letterSpacing: "0.08em",
-                fontWeight: 600,
-              }}
-            >
-              AI SEO
-            </p>
             <h1>
+              <span
+                className="mono"
+                style={{
+                  display: "inline-block",
+                  marginBottom: 18,
+                  padding: "5px 12px",
+                  borderRadius: 999,
+                  border: "1px solid var(--line2)",
+                  background: "var(--panel)",
+                  color: "var(--blue)",
+                  fontSize: 13,
+                  lineHeight: 1.2,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.08em",
+                  fontWeight: 600,
+                }}
+              >
+                AI SEO
+              </span>
+              <br />
               Be the business
               <br />
               recommended by
