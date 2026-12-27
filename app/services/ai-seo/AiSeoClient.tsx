@@ -584,22 +584,6 @@ export default function AiSeoClient() {
         {/* MONTH 1 / MONTH 6 */}
         <section className="pad" id="results" ref={resultsRef}>
           <div className="wrap">
-            <p
-              className="mono rv"
-              style={{
-                display: "inline-block",
-                marginBottom: 14,
-                padding: "4px 10px",
-                borderRadius: 999,
-                border: "1px solid var(--line2)",
-                background: "var(--panel)",
-                color: "var(--muted)",
-                textTransform: "uppercase",
-                letterSpacing: "0.06em",
-              }}
-            >
-              Illustrative example · Sample simulation
-            </p>
             <h2 className="big rv">
               Today, AI names your rival.
               <br />
