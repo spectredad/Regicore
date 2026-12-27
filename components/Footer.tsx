@@ -1,3 +1,5 @@
+import { CookieSettingsButton } from "@/components/AnalyticsConsent";
+
 const footerColumns = [
   {
     heading: "Company",
@@ -54,6 +56,11 @@ export default function Footer({ tagline, taglineAccent }: { tagline?: string; t
                       </a>
                     </li>
                   ))}
+                  {col.heading === "Legal" && (
+                    <li>
+                      <CookieSettingsButton />
+                    </li>
+                  )}
                 </ul>
               </div>
             ))}

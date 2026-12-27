@@ -64,13 +64,19 @@ export default function Pricing() {
             </div>
 
             {/* Bottom Action */}
-            <div className="mt-8 pt-2">
+            <div className="mt-8 pt-2 space-y-3">
               <a
                 href="/start"
                 className="flex items-center justify-center gap-2 w-full rounded-xl bg-ink text-paper font-sans text-sm font-semibold uppercase tracking-wider py-4 px-6 shadow hover:bg-teal transition-colors duration-200 text-center"
               >
                 <span>Get your free market check</span>
                 <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="/services/local-seo"
+                className="block text-center text-xs font-medium text-muted underline underline-offset-4 hover:text-teal transition-colors"
+              >
+                See full Local SEO details →
               </a>
             </div>
           </div>
@@ -122,6 +128,16 @@ export default function Pricing() {
             </div>
           </div>
 
+        </div>
+
+        <div className="mt-8 text-center">
+          <a
+            href="/pricing"
+            className="inline-flex items-center gap-2 border-b border-ink/30 pb-1 text-sm font-medium text-ink transition-colors hover:border-teal hover:text-teal"
+          >
+            <span>See full pricing guide and terms</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
 
       </div>

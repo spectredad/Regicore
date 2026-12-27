@@ -26,15 +26,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How long has Rising Sun held a top 3 spot on Google Maps?",
-    a: "Over 7 months for the search 'clocks in Bangalore', verified directly in Google Search and Google Maps.",
+    a: "Regicore tracks and reports over 7 months in the top 3 for 'clocks in Bangalore' on Google Search and Google Maps. Rankings vary by search location and date.",
   },
   {
     q: "What does 81 of 81 points with an average rank of 1.36 mean?",
-    a: "We scanned 81 separate map locations spaced 1 km apart across Bangalore on Monday 21 December 2026 for 'Clock Shop In bangalore'. Rising Sun ranked in the top three at every single point, averaging position 1.36 across the grid.",
+    a: "We scanned 81 separate map locations spaced 1 km apart across Bangalore on Monday 21 December 2026 for 'Clock Shop In bangalore'. Rising Sun ranked in the top three at every single point, averaging position 1.36 across the grid, with 130 businesses appearing in the top 20 at one or more spots.",
   },
   {
     q: "Did this require paid Google Ads?",
-    a: "No paid Google Ads were run. The visibility and profile activity shown here are organic, alongside our local SEO work on the Google Business Profile, website pages, and local listings.",
+    a: "As reported by Regicore and the client, no paid Google Ads were run during this period. The visibility and Google Business Profile activity shown here came alongside organic local SEO work on the profile, website pages, and local listings.",
   },
   {
     q: "Can you replicate this exact work in my city?",
@@ -60,7 +60,7 @@ export default function RisingSunCaseStudyPage() {
           {/* Short answer in first screen */}
           <div className="mt-6 rounded-2xl border border-teal/25 bg-surface-elevated p-6">
             <p className="text-base leading-relaxed text-ink">
-              <strong>Summary:</strong> Rising Sun Clocks and Gifts is a retail clock shop on New Thippasandra Main Road in Bangalore. With Regicore&apos;s Maps Rank work ($750/month tier), the shop moved into the <strong>top 3 on Google Maps for &ldquo;clocks in Bangalore&rdquo;</strong> and has held that spot for <strong>over 7 months</strong> with zero ad spend. On Monday 21 December 2026, a 9 × 9 grid scan for <strong>&ldquo;Clock Shop In bangalore&rdquo;</strong> showed Rising Sun in the top three at <strong>81 of 81 tested points</strong>, with an average rank of <strong>1.36</strong>.
+              <strong>Summary:</strong> Rising Sun Clocks and Gifts is a retail clock shop on New Thippasandra Main Road in Bangalore. Regicore reports that with Maps Rank ($750/month tier) and no paid Google Ads, the shop held a <strong>top 3 spot on Google Maps for &ldquo;clocks in Bangalore&rdquo;</strong> for <strong>over 7 months</strong>. Separately, on Monday 21 December 2026, a 9 × 9 grid scan (1 km between points) for <strong>&ldquo;Clock Shop In bangalore&rdquo;</strong> showed Rising Sun in the top three at <strong>81 of 81 tested points</strong>, with an average rank of <strong>1.36</strong> and 130 businesses seen in the top 20.
             </p>
           </div>
 
@@ -104,8 +104,8 @@ export default function RisingSunCaseStudyPage() {
               <picture>
                 <source
                   type="image/webp"
-                  srcSet="/rising-sun-heatmap-9x9-360.webp 360w, /rising-sun-heatmap-9x9-720.webp 720w, /rising-sun-heatmap-9x9-1472.webp 1472w"
-                  sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1024px) 720px, 864px"
+                  srcSet="/rising-sun-heatmap-9x9-720.webp 720w, /rising-sun-heatmap-9x9-1472.webp 1472w"
+                  sizes="(max-width: 1024px) calc(100vw - 48px), 864px"
                 />
                 <img
                   src="/rising-sun-heatmap-9x9.png"
@@ -118,11 +118,20 @@ export default function RisingSunCaseStudyPage() {
                 />
               </picture>
               <figcaption className="mt-3 text-center text-xs text-muted sm:text-sm">
-                &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026. Map attribution: Leaflet | © OpenStreetMap.
+                &ldquo;Clock Shop In bangalore&rdquo; · 9 × 9 grid · 1 km between points · Scanned Monday 21 December 2026. Map attribution: Leaflet | © OpenStreetMap.{" "}
+                <a
+                  href="/rising-sun-heatmap-9x9.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-teal underline underline-offset-4"
+                >
+                  Open full-size heatmap (PNG)
+                </a>
+                .
               </figcaption>
             </figure>
 
-            {/* Supporting evidence: full dashboard view behind a toggle so browsers defer the 2 MB image until opened */}
+            {/* Supporting evidence: full dashboard view behind a toggle so browsers defer the image until opened */}
             <details className="group mt-6 rounded-2xl border border-line bg-surface-elevated p-4 sm:p-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-medium text-ink select-none [&::-webkit-details-marker]:hidden">
                 <span>View full scan dashboard (supporting evidence)</span>
@@ -139,8 +148,8 @@ export default function RisingSunCaseStudyPage() {
                 <picture>
                   <source
                     type="image/webp"
-                    srcSet="/rising-sun-heatmap-dashboard-360.webp 360w, /rising-sun-heatmap-dashboard-720.webp 720w, /rising-sun-heatmap-dashboard-1905.webp 1905w"
-                    sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1024px) 720px, 864px"
+                    srcSet="/rising-sun-heatmap-dashboard-720.webp 720w, /rising-sun-heatmap-dashboard-1905.webp 1905w"
+                    sizes="(max-width: 1024px) calc(100vw - 48px), 864px"
                   />
                   <img
                     src="/rising-sun-heatmap-dashboard.png"

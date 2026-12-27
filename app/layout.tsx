@@ -1,6 +1,7 @@
 import Script from "next/script";
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
+import AnalyticsConsent from "@/components/AnalyticsConsent";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -91,23 +92,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${fraunces.variable} ${inter.variable} bg-paper scroll-smooth`}
       suppressHydrationWarning
     >
-      <head>
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-C1WCJ6N6FZ" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-C1WCJ6N6FZ');`,
-          }}
-        />
-      </head>
       <body className="font-body antialiased">
-        <Script id="microsoft-clarity" strategy="lazyOnload">
-          {`(function(c,l,a,r,i,t,y){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-          })(window, document, "clarity", "script", "zg4jhr1fsc");`}
-        </Script>
         {children}
+        <AnalyticsConsent />
         <Script src="/webmcp.js" strategy="afterInteractive" />
         <script
           type="application/ld+json"

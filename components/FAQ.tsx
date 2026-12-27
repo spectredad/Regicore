@@ -18,7 +18,7 @@ const faqList: FAQItem[] = [
   },
   {
     q: "How soon will I see results?",
-    a: "For Maps Rank, we work to get you on the first page of Google Search within 90 days for one agreed keyword and location. If you aren't there at day 90, we work free for up to 30 more days (stopping sooner if you hit page one). Rankings vary by search location, conditions and keyword type; extra keywords cost extra, and the third-party Maps heatmap is for tracking, not the first-page measure. For AI SEO, pages and fixes ship in month one; in a real local market, give it three months.",
+    a: "For Maps Rank, we work to get you on the first page of Google Search within 90 days for one agreed keyword and location. If you aren't there at day 90, we work free for up to 30 more days (stopping sooner if you hit page one). Rankings vary by search location, conditions and keyword type; extra keywords cost extra, and the third-party Maps heatmap is for tracking, not the first-page measure. For AI SEO, your audit, fixes, and first 15 pages ship inside 30 days. Nobody controls when AI tools update their answers, so we do not promise a fixed date. The first 3 months up front cover the build, monthly content, and 50-question re-checks.",
   },
   {
     q: "What are the pricing and contract terms?",

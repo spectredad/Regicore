@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         <h1 className="mt-5 font-display text-4xl sm:text-5xl leading-tight tracking-tight text-ink">
           Privacy Policy
         </h1>
-        <p className="mt-4 text-sm text-muted">Last updated: December 14, 2026</p>
+        <p className="mt-4 text-sm text-muted">Last updated: December 27, 2026</p>
 
         <div className="mt-10 space-y-10 text-[15.5px] leading-relaxed text-muted">
           <section className="space-y-3">
@@ -31,10 +31,16 @@ export default function PrivacyPage() {
           </section>
 
           <section className="space-y-3 border-t border-line-low pt-8">
-            <h2 className="font-display text-2xl font-medium tracking-tight text-ink">Analytics</h2>
+            <h2 className="font-display text-2xl font-medium tracking-tight text-ink">Analytics and consent</h2>
             <p>
               We use Google Analytics 4 and Microsoft Clarity to see which pages visitors read and where enquiries come
-              from. Neither tool receives your private client deliverables.
+              from. Both tools stay off until you click Accept on the analytics banner. If you decline, our site and
+              enquiry forms still work normally without analytics cookies.
+            </p>
+            <p>
+              When analytics are enabled, form submission events only send a predefined source category (such as Google
+              Search, ChatGPT, or referral), never free-text personal details. You can change your analytics choice at
+              any time using the Cookie settings button in the footer.
             </p>
           </section>
 

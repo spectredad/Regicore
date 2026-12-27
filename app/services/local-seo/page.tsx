@@ -159,7 +159,7 @@ export default function LocalSeoPage() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
-            Search your business from your office desk and you look like #1. Drive three miles down the road and you disappear to spot 14. Maps Rank fixes the unglamorous basics so buyers across your whole city see you first and call you.
+            Search your business from your office desk and you look like #1. Drive three miles down the road and you drop to spot 14. Google Maps shifts based on where your customer is standing. Maps Rank cleans up your Google Business Profile, local listings, and site pages for one agreed keyword and city, with a 90-day page-one target on Google Search.
           </p>
 
           {/* Short answer block for buyers & AI */}

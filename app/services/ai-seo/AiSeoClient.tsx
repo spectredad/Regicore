@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { classifyLeadSource } from "@/lib/leadSource";
+import { CookieSettingsButton } from "@/components/AnalyticsConsent";
 
 const LEAD_ENDPOINT = "/api/leads";
 
@@ -1020,7 +1021,6 @@ export default function AiSeoClient() {
               <div className="rv">
                 <div className="launch">
                   <span className="tag">AI SEO on its own</span>
-                  <s>$2,500 a month</s>
                 </div>
                 <div className="amount">
                   <span className="currency">$</span>
@@ -1076,9 +1076,9 @@ export default function AiSeoClient() {
               <details open>
                 <summary><span className="fi k2"><Icon id="i-chart" /></span>How long until I see it move?<Icon id="i-plus" className="i plus" /></summary>
                 <p>
-                  Your free check lands in 2 working days. Pages and fixes go live inside 30 days. Our own test pages (
+                  Your free check lands in 2 working days. Your audit, technical fixes, and first 15 pages go live inside 30 days. Our own low-competition test pages (
                   <a href="/hardest-working-seo-expert-bangalore">hardest working SEO expert in Bangalore</a> and{" "}
-                  <a href="/luckiest-man-in-bangalore">luckiest man in Bangalore</a>) shifted AI answers in about a week. Real business, real rivals: give it three months.
+                  <a href="/luckiest-man-in-bangalore">luckiest man in Bangalore</a>) showed up in Google AI answers in about a week. Real commercial markets move at different speeds depending on your rivals and how often AI tools refresh their sources, so we do not promise a fixed ranking date. The 3-month upfront term covers the full build, monthly pages, and 50-question re-checks.
                 </p>
               </details>
               <details open>
@@ -1110,7 +1110,10 @@ export default function AiSeoClient() {
               </details>
               <details open>
                 <summary><span className="fi k3"><Icon id="i-files" /></span>Do you do Google Maps too?<Icon id="i-plus" className="i plus" /></summary>
-                <p>Yes. Our Maps Rank offer pairs with AI SEO so buyers see you in the top 3 on Google Maps and in AI answers.</p>
+                <p>
+                  Yes. Our <a href="/services/local-seo">Maps Rank Local SEO</a> ($750/month) pairs with AI SEO so you build visibility on Google Maps and in AI answers together. Not sure which to buy first? Read{" "}
+                  <a href="/local-seo-vs-ai-seo">Local SEO vs AI SEO</a>.
+                </p>
               </details>
             </div>
           </div>
@@ -1164,7 +1167,8 @@ export default function AiSeoClient() {
         <div className="wrap">
           <span>
             Regicore, Bangalore. Your answers go to Regicore only.{" "}
-            <a href="/pricing">Pricing</a> · <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a>
+            <a href="/pricing">Pricing</a> · <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a> ·{" "}
+            <CookieSettingsButton className="cursor-pointer bg-transparent border-0 p-0 font-inherit text-inherit underline underline-offset-4" />
           </span>
           <span>
             Questions: <a href="mailto:varun.l@regicorehq.com">varun.l@regicorehq.com</a>

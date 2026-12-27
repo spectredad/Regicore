@@ -41,6 +41,19 @@ const serviceSchema = {
   description,
   url: "https://www.regicore.com/services/ai-seo",
   provider: { "@id": "https://www.regicore.com/#business" },
+  areaServed: ["US", "GB", "CA", "AU"],
+  offers: {
+    "@type": "Offer",
+    price: "1100",
+    priceCurrency: "USD",
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price: "1100",
+      priceCurrency: "USD",
+      unitCode: "MON",
+    },
+    url: "https://www.regicore.com/services/ai-seo",
+  },
 };
 
 export default function AiSeoPage() {

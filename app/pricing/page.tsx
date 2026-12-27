@@ -88,13 +88,21 @@ export default function PricingGuidePage() {
                   <li>One business per niche in each city</li>
                 </ul>
               </div>
-              <Link
-                href="/start"
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-ink px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-teal"
-              >
-                <span>Get your free market check</span>
-                <span aria-hidden="true">→</span>
-              </Link>
+              <div className="mt-6 flex flex-col gap-3">
+                <Link
+                  href="/start"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-ink px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-teal"
+                >
+                  <span>Get your free market check</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+                <Link
+                  href="/services/local-seo"
+                  className="text-center text-xs font-medium text-teal underline underline-offset-4 hover:text-ink"
+                >
+                  See full Local SEO details →
+                </Link>
+              </div>
             </div>
 
             <div className="flex flex-col justify-between rounded-2xl border border-teal/30 bg-surface-elevated p-6 sm:p-7">
@@ -131,7 +139,16 @@ export default function PricingGuidePage() {
             <h2 className="font-display text-2xl font-medium text-ink sm:text-3xl">What changes the price</h2>
             <div className="mt-5 space-y-4 text-[15.5px] leading-relaxed text-muted">
               <p>
-                Most local SEO agencies in the US and Europe charge $1,500 to $4,000 a month and lock you into a 6 or 12 month contract. We keep Regicore lean in New Thippasandra, Bangalore so the base price stays flat.
+                In Ahrefs&apos;{" "}
+                <a
+                  href="https://ahrefs.com/blog/seo-pricing/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-teal underline underline-offset-4"
+                >
+                  SEO pricing survey
+                </a>{" "}
+                (439 SEO professionals polled, updated August 2024), local SEO averaged $1,557 a month overall and $1,819 a month for agencies. We keep Regicore lean in New Thippasandra, Bangalore, so Maps Rank stays flat at $750 a month with no 12-month lock-in.
               </p>
               <p>
                 Only three things increase the monthly fee: adding extra target keywords on Maps Rank, adding extra physical locations or cities, or running both Maps Rank and AI SEO at the same time. Every extra cost is agreed in writing before work starts.
@@ -182,6 +199,9 @@ export default function PricingGuidePage() {
               </Link>
               <Link href="/results/rising-sun" className="text-teal hover:underline">
                 Rising Sun case study →
+              </Link>
+              <Link href="/terms" className="text-teal hover:underline">
+                Terms of Service →
               </Link>
               <Link href="/company" className="text-teal hover:underline">
                 About Regicore →

@@ -1,9 +1,16 @@
 # Regicore
 
-Marketing and AI services for local businesses, based in Bangalore, India.
+Local SEO (Google Maps) and AI SEO services for local, B2B, and B2C service businesses across the US, UK, Canada, and Australia. Based in Bangalore, India.
 
-- [Business](https://www.regicore.com/company)
-- [Services](https://www.regicore.com/#services)
+- [About Regicore](https://www.regicore.com/company)
+- [Local SEO (Maps Rank - $750/month)](https://www.regicore.com/services/local-seo)
+- [AI SEO ($1,100/month, $3,300 first 3 months up front)](https://www.regicore.com/services/ai-seo)
+- [Pricing Guide](https://www.regicore.com/pricing)
+- [Local SEO vs AI SEO](https://www.regicore.com/local-seo-vs-ai-seo)
+- [Rising Sun Case Study](https://www.regicore.com/results/rising-sun)
+- [Regicore vs Prof Results](https://www.regicore.com/compare/regicore-vs-prof-results)
 - [FAQs](https://www.regicore.com/faq)
+- [Terms of Service](https://www.regicore.com/terms)
+- [Privacy Policy](https://www.regicore.com/privacy)
 - [Quote request: user submission required](https://www.regicore.com/start)
 - [MCP endpoint](https://www.regicore.com/mcp): Streamable HTTP POST, protocol 2025-03-26.
