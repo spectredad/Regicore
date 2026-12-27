@@ -832,7 +832,7 @@ export default function AiSeoClient() {
                 </div>
                 <span className="mono">Within 2 working days</span>
                 <h3>Your free AI check</h3>
-                <p>We ask every major AI 20 real questions your buyers ask. You see who gets named instead of you.</p>
+                <p>We ask ChatGPT, Gemini, Google AI, Perplexity, and Claude 20 real questions your buyers ask. You see who gets named instead of you.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Buyer questions <span className="mono muted">20</span>
@@ -914,7 +914,7 @@ export default function AiSeoClient() {
                 </div>
                 <span className="mono">Every month</span>
                 <h3 style={{ color: "var(--cream)" }}>We test all five again</h3>
-                <p>50 buyer questions, every AI, every month. One page showing where you won, where you missed and what ships next.</p>
+                <p>50 buyer questions across all five AI platforms, every month. One page showing where you won, where you missed and what ships next.</p>
                 <div className="mock" style={{ color: "var(--cream)" }}>
                   <div className="mh">
                     Monthly re-check <span className="mono muted">50 questions</span>
@@ -1006,7 +1006,7 @@ export default function AiSeoClient() {
                 <h3>Measure what moved</h3>
                 <span className="mono">Every month</span>
                 <ul>
-                  <li><Icon id="i-refresh" /><span><b>All <span className="num">50</span> questions re-run</b> across every AI</span></li>
+                  <li><Icon id="i-refresh" /><span><b>All <span className="num">50</span> questions re-run</b> across all five AI platforms</span></li>
                   <li><Icon id="i-chart" /><span><b>One-page report:</b> where you got named, and what we ship next</span></li>
                 </ul>
               </div>

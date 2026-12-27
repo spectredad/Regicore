@@ -71,7 +71,7 @@ export default function Footer({ tagline, taglineAccent }: { tagline?: string; t
                 <span className="block">3rd Cross, New Thippasandra,</span>
                 <span className="block">Bangalore 560075, India.</span>
                 <a className="block mt-2 hover:text-ink transition-colors duration-300" href="tel:+919739690421">
-                  91 9739690421
+                  +91 97396 90421
                 </a>
               </address>
             </div>

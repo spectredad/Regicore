@@ -11,14 +11,35 @@ const CLARITY_ID = "zg4jhr1fsc";
 
 type StoredConsent = "loading" | "unset" | "accepted" | "declined";
 
-function getClientConsentSnapshot(): StoredConsent {
+// In-memory fallback so Accept/Decline still work when browser storage is blocked.
+let memoryConsent: "accepted" | "declined" | null = null;
+
+function readStorageConsent(): "accepted" | "declined" | null {
   try {
     const raw = window.localStorage.getItem(CONSENT_KEY);
     if (raw === "accepted" || raw === "declined") return raw;
-    return "unset";
   } catch {
-    return "unset";
+    // Storage blocked (e.g. strict privacy mode)
   }
+  return null;
+}
+
+function writeStorageConsent(value: "accepted" | "declined"): boolean {
+  try {
+    window.localStorage.setItem(CONSENT_KEY, value);
+    return window.localStorage.getItem(CONSENT_KEY) === value;
+  } catch {
+    return false;
+  }
+}
+
+function getClientConsentSnapshot(): StoredConsent {
+  const persisted = readStorageConsent();
+  if (persisted) {
+    memoryConsent = persisted;
+    return persisted;
+  }
+  return memoryConsent ?? "unset";
 }
 
 function getServerConsentSnapshot(): StoredConsent {
@@ -78,6 +99,11 @@ function disableAnalytics() {
   if (typeof window === "undefined") return;
   const w = window as unknown as Record<string, unknown>;
   w[`ga-disable-${GA_ID}`] = true;
+  delete w.gtag;
+  delete w.clarity;
+
+  document.getElementById("regicore-ga4-script")?.remove();
+  document.getElementById("regicore-clarity-script")?.remove();
 
   const host = window.location.hostname;
   const rootDomain = host.startsWith("www.") ? host.slice(3) : `.${host}`;
@@ -138,11 +164,8 @@ export default function AnalyticsConsent() {
   }, []);
 
   const handleAccept = () => {
-    try {
-      window.localStorage.setItem(CONSENT_KEY, "accepted");
-    } catch {
-      // ignore storage errors
-    }
+    memoryConsent = "accepted";
+    writeStorageConsent("accepted");
     setManualOpen(false);
     window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
     loadAnalyticsScripts();
@@ -150,15 +173,12 @@ export default function AnalyticsConsent() {
 
   const handleDecline = () => {
     const wasAccepted = consent === "accepted";
-    try {
-      window.localStorage.setItem(CONSENT_KEY, "declined");
-    } catch {
-      // ignore storage errors
-    }
+    memoryConsent = "declined";
+    const persisted = writeStorageConsent("declined");
     setManualOpen(false);
     window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
     disableAnalytics();
-    if (wasAccepted) {
+    if (wasAccepted && persisted) {
       window.location.reload();
     }
   };
